@@ -1,0 +1,1021 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+<language id="portuguese">
+<!--Quirks, Fetishes, Pregnancies-->
+<!--General-->
+<entry id="str_quirk_new"><![CDATA[Novo Fetiche!]]></entry>
+<entry id="str_quirk_removed"><![CDATA[Fetiche Removido:]]></entry>
+<entry id="str_quirk_replaces"><![CDATA[Substituído: %s]]></entry>
+
+<!--Names-->
+<entry id="str_quirk_name_accurate"><![CDATA[Esgotadora de Paus]]></entry>
+<entry id="str_quirk_name_anemic"><![CDATA[Boceta Frouxa]]></entry>
+<entry id="str_quirk_name_armor_haggler"><![CDATA[Vestido de Vadia]]></entry>
+<entry id="str_quirk_name_automatonophobia"><![CDATA[Automatonofilia]]></entry>
+<entry id="str_quirk_name_autophobia"><![CDATA[Autofilia]]></entry>
+<entry id="str_quirk_name_bad_humours"><![CDATA[Embrião Debilitante]]></entry>
+<entry id="str_quirk_name_bloodthirsty"><![CDATA[Sádica]]></entry>
+<entry id="str_quirk_name_bulimic"><![CDATA[Gosma Sugadora]]></entry>
+<entry id="str_quirk_name_calm"><![CDATA[Confiante]]></entry>
+<entry id="str_quirk_name_claustrophobia"><![CDATA[Claustrofilia]]></entry>
+<entry id="str_quirk_name_clotter"><![CDATA[Boceta Apertada]]></entry>
+<entry id="str_quirk_name_clumsy"><![CDATA[Quadris Incontroláveis]]></entry>
+<entry id="str_quirk_name_clutch_hitter"><![CDATA[Boceta Apertadora]]></entry>
+<entry id="str_quirk_name_corvids_appetite"><![CDATA[Luxúria do Corvo]]></entry>
+<entry id="str_quirk_name_corvids_blindness"><![CDATA[Masochismo do Corvo]]></entry>
+<entry id="str_quirk_name_corvids_curiosity"><![CDATA[Desejo do Corvo]]></entry>
+<entry id="str_quirk_name_corvids_eye"><![CDATA[Sensualidade do Corvo]]></entry>
+<entry id="str_quirk_name_corvids_grace"><![CDATA[Lascívia do Corvo]]></entry>
+<entry id="str_quirk_name_corvids_resilience"><![CDATA[Confiança do Corvo]]></entry>
+<entry id="str_quirk_name_cove_adventurer"><![CDATA[Amadora da Enseada]]></entry>
+<entry id="str_quirk_name_cove_explorer"><![CDATA[Vadia da Enseada]]></entry>
+<entry id="str_quirk_name_cove_master"><![CDATA[Senhora da Enseada]]></entry>
+<entry id="str_quirk_name_cove_phobe"><![CDATA[Brinquedo Sexual da Enseada]]></entry>
+<entry id="str_quirk_name_cove_scrounger"><![CDATA[Puta da Enseada]]></entry>
+<entry id="str_quirk_name_cove_survivor"><![CDATA[Dama da Enseada]]></entry>
+<entry id="str_quirk_name_cove_tactician"><![CDATA[Madame da Enseada]]></entry>
+<entry id="str_quirk_name_creeping_cough"><![CDATA[Tentáculo Debilitante]]></entry>
+<entry id="str_quirk_name_cruelty_conscious"><![CDATA[Consciente da Crueldade]]></entry>
+<entry id="str_quirk_name_curious"><![CDATA[Pesquisadora de Objetos Sexuais]]></entry>
+<entry id="str_quirk_name_dacnomania"><![CDATA[Coração Submisso]]></entry>
+<entry id="str_quirk_name_dark_temptation"><![CDATA[Tentação Sombria]]></entry>
+<entry id="str_quirk_name_darkest_dungeon_adventurer"><![CDATA[Amadora do Covil Mais Perverso]]></entry>
+<entry id="str_quirk_name_darkest_dungeon_explorer"><![CDATA[Vadia do Covil Mais Perverso]]></entry>
+<entry id="str_quirk_name_darkest_dungeon_master"><![CDATA[Senhora do Covil Mais Perverso]]></entry>
+<entry id="str_quirk_name_darkest_dungeon_phobe"><![CDATA[Brinquedo Sexual do Covil Mais Perverso]]></entry>
+<entry id="str_quirk_name_darkest_dungeon_scrounger"><![CDATA[Puta do Covil Mais Perverso]]></entry>
+<entry id="str_quirk_name_darkest_dungeon_survivor"><![CDATA[Dama do Covil Mais Perverso]]></entry>
+<entry id="str_quirk_name_darkest_dungeon_tactician"><![CDATA[Senhora do Covil Mais Perverso]]></entry>
+<entry id="str_quirk_name_demonomania"><![CDATA[Demonofilia]]></entry>
+<entry id="str_quirk_name_devout"><![CDATA[Religiófila]]></entry>
+<entry id="str_quirk_name_dipsomania"><![CDATA[Sommeliê de Porra]]></entry>
+<entry id="str_quirk_name_disorganized"><![CDATA[Vadia Boba]]></entry>
+<entry id="str_quirk_name_diurnal"><![CDATA[Domadora de Pau Matinal]]></entry>
+<entry id="str_quirk_name_double_vision"><![CDATA[Amantes de Espeto]]></entry>
+<entry id="str_quirk_name_dud_hitter"><![CDATA[Sensibilidade Pós-Sexo]]></entry>
+<entry id="str_quirk_name_eagle_eye"><![CDATA[Mestre do Peitinho]]></entry>
+<entry id="str_quirk_name_early_riser"><![CDATA[Corpo Bronzeado Erótico]]></entry>
+<entry id="str_quirk_name_egomania"><![CDATA[Egofilia]]></entry>
+<entry id="str_quirk_name_ennui"><![CDATA[Ovos Eldritch]]></entry>
+<entry id="str_quirk_name_evasive"><![CDATA[Boceta Escorregadia]]></entry>
+<entry id="str_quirk_name_faithless"><![CDATA[Vadia Impenitente]]></entry>
+<entry id="str_quirk_name_fast_healer"><![CDATA[Língua Matadora de Boceta]]></entry>
+<entry id="str_quirk_name_fated"><![CDATA[Boceta Inescapável]]></entry>
+<entry id="str_quirk_name_fear_of_beast"><![CDATA[Luxúria por Bestas]]></entry>
+<entry id="str_quirk_name_fear_of_eldritch"><![CDATA[Luxúria por Eldritch]]></entry>
+<entry id="str_quirk_name_fear_of_man"><![CDATA[Luxúria por Homens]]></entry>
+<entry id="str_quirk_name_fear_of_unholy"><![CDATA[Luxúria pelo Profano]]></entry>
+<entry id="str_quirk_name_flawed_release"><![CDATA[Manuseadora Inexperiente de Pau]]></entry>
+<entry id="str_quirk_name_fragile"><![CDATA[Joelhos Trêmulos]]></entry>
+<entry id="str_quirk_name_gave_it_all"><![CDATA[Deu Tudo]]></entry>
+<entry id="str_quirk_name_gift_of_the_healer"><![CDATA[Profissional em Lamber Boceta]]></entry>
+<entry id="str_quirk_name_god_fearing"><![CDATA[Vadia da Devoção]]></entry>
+<entry id="str_quirk_name_hagiomania"><![CDATA[Engolidora de Pecados]]></entry>
+<entry id="str_quirk_name_hard_noggin"><![CDATA[Clitóris Insaciável]]></entry>
+<entry id="str_quirk_name_hard_skinned"><![CDATA[Boceta Elástica]]></entry>
+<entry id="str_quirk_name_hatred_of_beast"><![CDATA[Amantes de Bestas]]></entry>
+<entry id="str_quirk_name_hatred_of_eldritch"><![CDATA[Amantes de Eldritch]]></entry>
+<entry id="str_quirk_name_hatred_of_man"><![CDATA[Amantes da Humanidade]]></entry>
+<entry id="str_quirk_name_hatred_of_unholy"><![CDATA[Amantes do Profano]]></entry>
+<entry id="str_quirk_name_hylomania"><![CDATA[Hilofilia]]></entry>
+<entry id="str_quirk_name_hysterical_blindness"><![CDATA[Embrião Profano]]></entry>
+<entry id="str_quirk_name_improved_balance"><![CDATA[Cavalgadora de Pau Equilibrada]]></entry>
+<entry id="str_quirk_name_in_the_zone"><![CDATA[Na Zona]]></entry>
+<entry id="str_quirk_name_inaccurate"><![CDATA[Erra o Pau]]></entry>
+<entry id="str_quirk_name_inspired"><![CDATA[Orgásmica Anal]]></entry>
+<entry id="str_quirk_name_irrepressible"><![CDATA[Mestre do Esguicho]]></entry>
+<entry id="str_quirk_name_kleptomaniac"><![CDATA[Kleptofilia]]></entry>
+<entry id="str_quirk_name_known_cheat"><![CDATA[Ordenhadora Incansável de Paus]]></entry>
+<entry id="str_quirk_name_last_gasp"><![CDATA[Limpadora de Pau]]></entry>
+<entry id="str_quirk_name_lazy_eye"><![CDATA[Ordenhadora Tímida de Paus]]></entry>
+<entry id="str_quirk_name_lethargy"><![CDATA[Oósporo Fúngico]]></entry>
+<entry id="str_quirk_name_light_sleeper"><![CDATA[Dorminhoca Safada]]></entry>
+<entry id="str_quirk_name_love_interest"><![CDATA[Interesse Amoroso]]></entry>
+<entry id="str_quirk_name_lurker"><![CDATA[Manga Ambulante]]></entry>
+<entry id="str_quirk_name_lygophobia"><![CDATA[Ligofilia]]></entry>
+<entry id="str_quirk_name_meditator"><![CDATA[Vadia do Altar]]></entry>
+<entry id="str_quirk_name_mercurial"><![CDATA[Deviant]]></entry>
+<entry id="str_quirk_name_natural_eye"><![CDATA[Olhar Erótico]]></entry>
+<entry id="str_quirk_name_natural_swing"><![CDATA[Balanço Erótico de Quadril]]></entry>
+<entry id="str_quirk_name_necromania"><![CDATA[Sonofilia]]></entry>
+<entry id="str_quirk_name_necrophobia"><![CDATA[Osso-fílica]]></entry>
+<entry id="str_quirk_name_nervous"><![CDATA[Lasciva]]></entry>
+<entry id="str_quirk_name_night_blindness"><![CDATA[Cegueira Noturna]]></entry>
+<entry id="str_quirk_name_night_owl"><![CDATA[Engolidora Noturna]]></entry>
+<entry id="str_quirk_name_nocturnal"><![CDATA[Emissora Noturna]]></entry>
+<entry id="str_quirk_name_nymphomania"><![CDATA[Puta Feliz]]></entry>
+<entry id="str_quirk_name_off_guard"><![CDATA[Desligada]]></entry>
+<entry id="str_quirk_name_on_guard"><![CDATA[Ligada]]></entry>
+<entry id="str_quirk_name_organized"><![CDATA[Mamilos Empinados]]></entry>
+<entry id="str_quirk_name_pack_mule"><![CDATA[Peitos Abundantes]]></entry>
+<entry id="str_quirk_name_paranormania"><![CDATA[Paranormofilia]]></entry>
+<entry id="str_quirk_name_phengophobia"><![CDATA[Fengofilia]]></entry>
+<entry id="str_quirk_name_photomania"><![CDATA[Fotofilia]]></entry>
+<entry id="str_quirk_name_plutomania"><![CDATA[Plutofilia]]></entry>
+<entry id="str_quirk_name_precision_striker"><![CDATA[Lábios Macios]]></entry>
+<entry id="str_quirk_name_predator"><![CDATA[Predadora]]></entry>
+<entry id="str_quirk_name_quick_reflexes"><![CDATA[Chupadora Rápida de Pau]]></entry>
+<entry id="str_quirk_name_quickdraw"><![CDATA[Despir Rápido]]></entry>
+<entry id="str_quirk_name_rabies"><![CDATA[Filhote de Cão Nó]]></entry>
+<entry id="str_quirk_name_resilient"><![CDATA[Erogênica]]></entry>
+<entry id="str_quirk_name_resolution"><![CDATA[Modesta]]></entry>
+<entry id="str_quirk_name_robust"><![CDATA[Controle de Natalidade]]></entry>
+<entry id="str_quirk_name_ruins_adventurer"><![CDATA[Amadora das Ruínas]]></entry>
+<entry id="str_quirk_name_ruins_explorer"><![CDATA[Vadia das Ruínas]]></entry>
+<entry id="str_quirk_name_ruins_master"><![CDATA[Senhora das Ruínas]]></entry>
+<entry id="str_quirk_name_ruins_phobe"><![CDATA[Amantes das Ruínas]]></entry>
+<entry id="str_quirk_name_ruins_scrounger"><![CDATA[Puta das Ruínas]]></entry>
+<entry id="str_quirk_name_ruins_survivor"><![CDATA[Dama das Ruínas]]></entry>
+<entry id="str_quirk_name_ruins_tactician"><![CDATA[Madame das Ruínas]]></entry>
+<entry id="str_quirk_name_ruminator"><![CDATA[Sensual]]></entry>
+<entry id="str_quirk_name_satanophobia"><![CDATA[Satanofilia]]></entry>
+<entry id="str_quirk_name_scattering"><![CDATA[Mãos Fracas]]></entry>
+<entry id="str_quirk_name_second_wind"><![CDATA[Êxtase Pós-Orgásmico]]></entry>
+<entry id="str_quirk_name_sensitive_to_light"><![CDATA[Sensível à Luz]]></entry>
+<entry id="str_quirk_name_shocker"><![CDATA[Clitóris Sensível]]></entry>
+<entry id="str_quirk_name_sickly"><![CDATA[Objeto Sexual Conveniente]]></entry>
+<entry id="str_quirk_name_sitiomania"><![CDATA[Viciada em Porra]]></entry>
+<entry id="str_quirk_name_skilled_gambler"><![CDATA[Depósito Profissional de Esperma]]></entry>
+<entry id="str_quirk_name_slayer_of_beast"><![CDATA[Ordenhadora de Paus de Bestas]]></entry>
+<entry id="str_quirk_name_slayer_of_eldritch"><![CDATA[Ordenhadora de Paus Eldritch]]></entry>
+<entry id="str_quirk_name_slayer_of_man"><![CDATA[Ordenhadora de Paus Humanos]]></entry>
+<entry id="str_quirk_name_slayer_of_unholy"><![CDATA[Ordenhadora de Paus Profanos]]></entry>
+<entry id="str_quirk_name_slow_reflexes"><![CDATA[Ânus Cheio]]></entry>
+<entry id="str_quirk_name_slowdraw"><![CDATA[Bêbada]]></entry>
+<entry id="str_quirk_name_slugger"><![CDATA[Punhetadora de Pau]]></entry>
+<entry id="str_quirk_name_soft"><![CDATA[Boceta Macia]]></entry>
+<entry id="str_quirk_name_spotted_fever"><![CDATA[Tentáculos Abultados]]></entry>
+<entry id="str_quirk_name_steady"><![CDATA[Sexualmente Satisfeita]]></entry>
+<entry id="str_quirk_name_stout"><![CDATA[Amantes da Madrugada]]></entry>
+<entry id="str_quirk_name_stress_eater"><![CDATA[Comedora de Tesão]]></entry>
+<entry id="str_quirk_name_stress_faster"><![CDATA[Tesão Mais Rápido]]></entry>
+<entry id="str_quirk_name_suicidal"><![CDATA[Submissa]]></entry>
+<entry id="str_quirk_name_survivalist"><![CDATA[Sobrevivencialista]]></entry>
+<entry id="str_quirk_name_tapeworm"><![CDATA[Wyrm Juvenil]]></entry>
+<entry id="str_quirk_name_tetanus"><![CDATA[Ovos Espinhosos]]></entry>
+<entry id="str_quirk_name_the_ague"><![CDATA[Prole Crustácea]]></entry>
+<entry id="str_quirk_name_the_black_plague"><![CDATA[O Tentáculo Negro]]></entry>
+<entry id="str_quirk_name_the_fits"><![CDATA[Tentáculo Extático]]></entry>
+<entry id="str_quirk_name_the_red_plague"><![CDATA[Ova Pelágica]]></entry>
+<entry id="str_quirk_name_the_runs"><![CDATA[Gravidez Esquelética]]></entry>
+<entry id="str_quirk_name_the_worries"><![CDATA[Embrião Zumbi]]></entry>
+<entry id="str_quirk_name_the_yips"><![CDATA[Porra no Olho]]></entry>
+<entry id="str_quirk_name_thick_blooded"><![CDATA[Tolerante ao Êxtase]]></entry>
+<entry id="str_quirk_name_thin_blooded"><![CDATA[Viciada]]></entry>
+<entry id="str_quirk_name_tither"><![CDATA[Orgulho em Ruínas]]></entry>
+<entry id="str_quirk_name_too_boastful"><![CDATA[Muito Lasciva]]></entry>
+<entry id="str_quirk_name_tootheache"><![CDATA[Dor de Boceta]]></entry>
+<entry id="str_quirk_name_torn_rotator_cuff"><![CDATA[Joelhos Dormentes]]></entry>
+<entry id="str_quirk_name_tough"><![CDATA[Buracos Transáveis]]></entry>
+<entry id="str_quirk_name_tuckered_out"><![CDATA[Sobreestimulada]]></entry>
+<entry id="str_quirk_name_unerring"><![CDATA[Carícia Infalível]]></entry>
+<entry id="str_quirk_name_unyielding"><![CDATA[Dominadora]]></entry>
+<entry id="str_quirk_name_vampiric_spirits"><![CDATA[Prole Não-Viva]]></entry>
+<entry id="str_quirk_name_vertigo"><![CDATA[Filhotes de Porco Mutantes]]></entry>
+<entry id="str_quirk_name_warren_adventurer"><![CDATA[Amantes de Porcos]]></entry>
+<entry id="str_quirk_name_warren_explorer"><![CDATA[Transadora de Porcos]]></entry>
+<entry id="str_quirk_name_warren_master"><![CDATA[Vadia de Porcos]]></entry>
+<entry id="str_quirk_name_warren_phobe"><![CDATA[Brinquedo Sexual de Porcos]]></entry>
+<entry id="str_quirk_name_warren_scrounger"><![CDATA[Puta dos Esgotos]]></entry>
+<entry id="str_quirk_name_warren_survivor"><![CDATA[Dama dos Esgotos]]></entry>
+<entry id="str_quirk_name_warren_tactician"><![CDATA[Senhora dos Esgotos]]></entry>
+<entry id="str_quirk_name_warrior_of_light"><![CDATA[Dama da Luz]]></entry>
+<entry id="str_quirk_name_wasting_sickness"><![CDATA[Tentáculos Contorcidos]]></entry>
+<entry id="str_quirk_name_weak_grip"><![CDATA[Chupadora Tímida de Pau]]></entry>
+<entry id="str_quirk_name_weald_adventurer"><![CDATA[Amadora da Floresta]]></entry>
+<entry id="str_quirk_name_weald_explorer"><![CDATA[Vadia da Floresta]]></entry>
+<entry id="str_quirk_name_weald_master"><![CDATA[Senhora da Floresta]]></entry>
+<entry id="str_quirk_name_weald_phobe"><![CDATA[Brinquedo Sexual da Floresta]]></entry>
+<entry id="str_quirk_name_weald_scrounger"><![CDATA[Puta da Floresta]]></entry>
+<entry id="str_quirk_name_weald_survivor"><![CDATA[Dama da Floresta]]></entry>
+<entry id="str_quirk_name_weald_tactician"><![CDATA[Madame da Floresta]]></entry>
+<entry id="str_quirk_name_weapons_haggler"><![CDATA[Connoisseur de Brinquedos Sexuais]]></entry>
+<entry id="str_quirk_name_winded"><![CDATA[Superaquecida]]></entry>
+<entry id="str_quirk_name_zoophobia"><![CDATA[Zoofilia]]></entry>
+
+<!--Descriptions-->
+<entry id="str_quirk_description_bloodthirsty"><![CDATA[Fascinada por ferimentos, punição e tortura.]]></entry>
+<entry id="str_quirk_description_calm"><![CDATA[Dano reduzido nas duas primeiras rodadas de uma orgia.]]></entry>
+<entry id="str_quirk_description_claustrophobia"><![CDATA[Fica extremamente excitada em lugares fechados.]]></entry>
+<entry id="str_quirk_description_clotter"><![CDATA[Consegue segurar muito bem o sêmen dentro da boceta.]]></entry>
+<entry id="str_quirk_description_corvids_appetite"><![CDATA[Luxúria insaciável por mortos-vivos.]]></entry>
+<entry id="str_quirk_description_corvids_curiosity"><![CDATA[Não resiste ao chamariz de coisas eróticas.]]></entry>
+<entry id="str_quirk_description_curious"><![CDATA[Obcecada pela aquisição de conhecimento erótico.]]></entry>
+<entry id="str_quirk_description_dacnomania"><![CDATA[Obcecada por ser dominada sexualmente.]]></entry>
+<entry id="str_quirk_description_dark_temptation"><![CDATA[Propensa a investigar as Artes Proibidas do Tesão.]]></entry>
+<entry id="str_quirk_description_demonomania"><![CDATA[Acredita ser uma vadia para demônios.]]></entry>
+<entry id="str_quirk_description_devout"><![CDATA[Rejeita atividades que não honrem O Esperma.]]></entry>
+<entry id="str_quirk_description_dipsomania"><![CDATA[Desejo intenso por fluidos lascivos.]]></entry>
+<entry id="str_quirk_description_egomania"><![CDATA[Obcecada pela auto-satisfação.]]></entry>
+<entry id="str_quirk_description_faithless"><![CDATA[Não purificará pênis profanos no confessionário nem será punida para alívio de luxúria.]]></entry>
+<entry id="str_quirk_description_fated"><![CDATA[Chance de transformar qualquer ERRO em ACERTO]]></entry>
+<entry id="str_quirk_description_god_fearing"><![CDATA[Na cidade, só aliviará homens de seus pecados para alívio de luxúria.]]></entry>
+<entry id="str_quirk_description_hagiomania"><![CDATA[Obcecada pela santidade.]]></entry>
+<entry id="str_quirk_description_hylomania"><![CDATA[Obcecada por coisas materiais.]]></entry>
+<entry id="str_quirk_description_improved_balance"><![CDATA[Chance de resistir a ser arrastada ou empurrada por um pau durante uma orgia.]]></entry>
+<entry id="str_quirk_description_kleptomaniac"><![CDATA[Propensa a roubar itens.]]></entry>
+<entry id="str_quirk_description_known_cheat"><![CDATA[Não é permitida no gloryhole, pois não para de ordenhar paus mesmo depois que as bolas estão vazias.]]></entry>
+<entry id="str_quirk_description_leprosy"><![CDATA[Lepra...]]></entry>
+<entry id="str_quirk_description_love_interest"><![CDATA[Na cidade, só trabalhará como prostituta para ser fudida pelo seu cliente favorito.]]></entry>
+<entry id="str_quirk_description_lurker"><![CDATA[Fica mais safada no escuro.]]></entry>
+<entry id="str_quirk_description_meditator"><![CDATA[Redução de tesão melhorada ao trabalhar na igreja como vadia favorita do altar do Padre ou salvando homens pecadores no confessionário.]]></entry>
+<entry id="str_quirk_description_necromania"><![CDATA[Fascinada por estar inconsciente.]]></entry>
+<entry id="str_quirk_description_necrophobia"><![CDATA[Medo intenso de corpos inconscientes.]]></entry>
+<entry id="str_quirk_description_paranormania"><![CDATA[Obcecada pelo paranormal.]]></entry>
+<entry id="str_quirk_description_plutomania"><![CDATA[Louca por dinheiro.]]></entry>
+<entry id="str_quirk_description_resolution"><![CDATA[Na cidade, nunca mais se apresentará no palco.]]></entry>
+<entry id="str_quirk_description_sitiomania"><![CDATA[Obcecada por beber porra.]]></entry>
+<entry id="str_quirk_description_skilled_gambler"><![CDATA[Maior chance de ganhar gorjetas no gloryhole.]]></entry>
+<entry id="str_quirk_description_tither"><![CDATA[Paga ouro extra por todas as atividades da Abadia.]]></entry>
+<entry id="str_quirk_description_wasting_sickness"><![CDATA[O útero tem fome de esperma a cada passo...]]></entry>
+<entry id="str_quirk_description_zoophobia"><![CDATA[Ganha tesão aumentado ao ser coberta por animais.]]></entry>
+
+<!--Cursed Child-->
+<entry id="str_gambling_add_quirk_ll_tentacle_witch_curse_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} foi seduzida por uma prostituta que exalava uma aura sobrenatural, mas como luxúria e bebidas haviam nublado sua percepção, ela não pensou nada disso. Nova Maldição: {?disease_name}%s]]></entry>
+<entry id="str_brothel_add_quirk_ll_tentacle_witch_curse_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} não notou o tentáculo peculiar que se infiltrou em sua boceta enquanto trabalhava, implantando algo sobrenatural em seu útero. Nova Maldição: {?disease_name}%s]]></entry>
+
+<!--The Witch's Curse-->
+<entry id="str_quirk_name_ll_tentacle_witch_curse"><![CDATA[{colour_start|living_armor}Maldição da Condenada{colour_end}]]></entry>
+<entry id="str_quirk_description_ll_tentacle_witch_curse"><![CDATA[Luxúria que permanece insatisfeita pode prosperar eternamente...]]></entry>
+<entry id="buff_rule_data_tooltip_ll_tentacle_witch_curse"><![CDATA[A dama tem a {colour_start|living_armor}Maldição da Condenada{colour_end}]]></entry>
+
+<!--Slaver Quirks-->
+<!--Demon Seed-->
+<entry id="str_quirk_name_ll_demonseed"><![CDATA[{colour_start|ll_slaver_queen_color}Semente da Demônia{colour_end}]]></entry>
+<entry id="str_quirk_description_ll_demonseed"><![CDATA[Tem um desejo insaciável de engolir esperma para nutrir a demônia que cresce dentro dela.]]></entry>
+<entry id="trigger_curio_quirk_ll_demonseed"><![CDATA[{colour_start|ll_slaver_queen_color}Minhas irmãs... Vou deixar uma dessas vadias aqui para vocês.{colour_end}]]></entry>
+<entry id="trigger_curio_quirk_ll_demonseed"><![CDATA[{colour_start|ll_slaver_queen_color}Eu... eu não pertenço aqui!{colour_end}]]></entry>
+<entry id="trigger_curio_quirk_ll_demonseed"><![CDATA[{colour_start|ll_slaver_queen_color}Eu sinto... um chamado...{colour_end}]]></entry>
+<entry id="trigger_curio_quirk_ll_demonseed"><![CDATA[{colour_start|ll_slaver_queen_color}Minhas irmãs! Onde estão vocês?!{colour_end}]]></entry>
+<entry id="trigger_curio_quirk_ll_demonseed"><![CDATA[{colour_start|ll_slaver_queen_color}Venham cá, vadias. Preciso levar uma oferenda para minhas irmãs...{colour_end}]]></entry>
+<entry id="trigger_curio_quirk_ll_demonseed"><![CDATA[{colour_start|ll_slaver_queen_color}Aqui. Vou deixar uma de vocês neste lugar para minhas irmãs.{colour_end}]]></entry>
+
+<!--Quirk Transition-->
+<entry id="quirk_transition_ll_demonseed_to_ll_demon_mark"><![CDATA[{colour_start|ll_slaver_queen_color}O-o que está acontecendo com meu corpo? Haa... meu clitóris... que sensação poderosa é essa?!{colour_end}]]></entry>
+
+<!--Demoness Mark-->
+<entry id="str_quirk_name_ll_demon_mark"><![CDATA[{colour_start|ll_slaver_queen_color}Marca da Demônia{colour_end}]]></entry>
+<entry id="str_quirk_description_ll_demon_mark"><![CDATA[Uma marca ominosa pode ser vista brilhando no quadril dessa mulher de tempos em tempos.]]></entry>
+
+<!--Bitch Queen Quirk-->
+<entry id="str_quirk_name_ll_biotch_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Vadia Dominadora{colour_end}]]></entry>
+<entry id="str_quirk_description_ll_biotch_queen"><![CDATA[Seu encontro com a {colour_start|ll_slaver_queen_color}Rainha Escravocrata{colour_end} a deixou mais forte e confiante.]]></entry>
+
+<!--Bitch Queen Barks-->
+<entry id="str_heal_self_ll_biotch_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Patético.{colour_end}]]></entry>
+<entry id="str_heal_self_ll_biotch_queen"><![CDATA[{colour_start|ll_slaver_queen_color}É o melhor que essas bestas patéticas conseguem fazer?{colour_end}]]></entry>
+<entry id="str_heal_self_ll_biotch_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Elas nem valem o peso das bolas.{colour_end}]]></entry>
+<entry id="str_heal_self_ll_biotch_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Eu deveria estar impressionada?{colour_end}]]></entry>
+<entry id="str_heal_self_ll_biotch_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Essas criaturas só servem para uma trepada esquecível.{colour_end}]]></entry>
+<entry id="str_heal_self_ll_biotch_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Por que elas sequer apareceram?{colour_end}]]></entry>
+<entry id="str_heal_self_ll_biotch_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Vamos lá. Me fodam logo.{colour_end}]]></entry>
+<entry id="str_heal_self_ll_biotch_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Preciso mostrar a vocês, vadias patéticas, como se faz?{colour_end}]]></entry>
+
+<!--Sex Queen Quirk-->
+<entry id="str_quirk_name_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Boca Provocante{colour_end}]]></entry>
+<entry id="str_quirk_description_ll_sex_queen"><![CDATA[Após o encontro com a {colour_start|ll_slaver_queen_color}Rainha Escravocrata{colour_end}, as palavras que saem de sua boca ficaram ainda mais safadas.]]></entry>
+
+<!--Sex Queen Barks-->
+<entry id="str_buff_party_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Aceitem essas bestas e transformem nosso desejo em arma.{colour_end}]]></entry>
+<entry id="str_buff_party_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Vamos vencer elas no jogo delas.{colour_end}]]></entry>
+<entry id="str_buff_party_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Todo o nosso treinamento sexual foi para isso!{colour_end}]]></entry>
+<entry id="str_buff_party_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Abra bem essas bocetas, irmãs!{colour_end}]]></entry>
+<entry id="str_buff_party_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Vamos foder como o inferno, irmãs!{colour_end}]]></entry>
+
+<!--Stress Heal Party-->
+<entry id="str_stress_heal_party_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Olha! Eles estão quase acabados!{colour_end}]]></entry>
+<entry id="str_stress_heal_party_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Aguentem só mais um pouco, suas vadias lindas.{colour_end}]]></entry>
+<entry id="str_stress_heal_party_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Olha como as virilhas deles tremem! Não falta muito!{colour_end}]]></entry>
+<entry id="str_stress_heal_party_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Nascemos praticamente para procriar! Podia ser muito pior.{colour_end}]]></entry>
+<entry id="str_stress_heal_party_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Já derrubamos paus duas vezes maiores que esses idiotas!{colour_end}]]></entry>
+
+<!--Ally is attacked-->
+<entry id="str_comment_ally_hit_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Como é? Aposto que sua boceta está gostando.{colour_end}]]></entry>
+<entry id="str_comment_ally_hit_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Sua boceta engole tudo, hein~!{colour_end}]]></entry>
+<entry id="str_comment_ally_hit_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Sua boceta aguenta qualquer coisa, né?!{colour_end}]]></entry>
+<entry id="str_comment_ally_hit_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Devríamos estar implorando por mais porra grossa!{colour_end}]]></entry>
+<entry id="str_comment_ally_hit_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Não negue sua vadia interior. Você quer isso!{colour_end}]]></entry>
+<entry id="str_comment_ally_hit_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Mmmm... olha como essa boceta pinga! O corpo de uma vadia não mente.{colour_end}]]></entry>
+<entry id="str_comment_ally_hit_ll_sex_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Sua boceta está sendo honesta, só aproveite como as putas que somos.{colour_end}]]></entry>
+
+<!--Dick Hunter Quirk-->
+<entry id="str_quirk_name_ll_penus_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Caçadora de Paus da Demônia{colour_end}]]></entry>
+
+<!--Masoqueen Quirk-->
+<entry id="str_quirk_name_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Masochista Extasiada{colour_end}]]></entry>
+<entry id="str_quirk_description_ll_pain_queen"><![CDATA[Seu encontro com a {colour_start|ll_slaver_queen_color}Rainha Escravocrata{colour_end} despertou os desejos masochistas dessa dama.]]></entry>
+
+<!--Gets Hit Bark-->
+<entry id="str_comment_self_hit_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color]Vocês conseguem DOER de verdade da próxima vez?{colour_end}]]></entry>
+<entry id="str_comment_self_hit_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color]Não foi suficiente! Me machuquem mais!{colour_end}]]></entry>
+<entry id="str_comment_self_hit_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color]Pooor favor, me castiguem~{colour_end}]]></entry>
+<entry id="str_comment_self_hit_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color]Vamos lá! Não me tratem como sua amante!{colour_end}]]></entry>
+<entry id="str_comment_self_hit_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Fui uma vadia muito má! Preciso ser punida!{colour_end}]]></entry>
+<entry id="str_comment_self_hit_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color]O que preciso dizer pra vocês me MACHUCAREM de verdade???{colour_end}]]></entry>
+<entry id="str_comment_self_hit_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color]Só isso...? Sério? SÓ ISSO?!{colour_end}]]></entry>
+
+<!--Gets Missed Bark-->
+<entry id="str_comment_self_missed_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color}(suspira) Como sinto falta da dor do chicote da Senhora...{colour_end}]]></entry>
+<entry id="str_comment_self_missed_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color]Estava tão perto... por favor...{colour_end}]]></entry>
+<entry id="str_comment_self_missed_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color}(geme)... e estava tão perto de me machucar de verdade...{colour_end}]]></entry>
+<entry id="str_comment_self_missed_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Tenta de novo, prometo que não vou me esquivar!{colour_end}]]></entry>
+
+<!--Marks Self Bark-->
+<entry id="str_mark_self_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Olhem essas marcas!{colour_end}]]></entry>
+<entry id="str_mark_self_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Olhem isso... minha bunda está tão vermelha...{colour_end}]]></entry>
+<entry id="str_mark_self_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Me batam...(dá um tapa no clitóris)... bem aqui.{colour_end} ]]></entry>
+<entry id="str_mark_self_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Olhem como está rosa... não querem foder isso tudo?{colour_end} ]]></entry>
+<entry id="str_mark_self_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Mmm... está praticamente babando... implorando pra ser castigada...{colour_end} ]]></entry>
+
+<!--Blocks Retreat Bark-->
+<entry id="str_block_combat_retreat_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Uma verdadeira masochista não foge de um pouco de castigo.{colour_end}]]></entry>
+<entry id="str_block_combat_retreat_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Não tirem isso de mim!{colour_end}]]></entry>
+<entry id="str_block_combat_retreat_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Poxa! Minha bunda nem está perto de doer!{colour_end}]]></entry>
+
+<!--Interacts with Curio-->
+<entry id="trigger_curio_quirk_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Haa.. nada dói tão bem quanto o chicote dela...{colour_end}]]></entry>
+<entry id="trigger_curio_quirk_ll_pain_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Curioso... será que isso seria bom com uma coleira no pescoço...{colour_end}]]></entry>
+
+<!--Sperm Black Hole-->
+<entry id="str_quirk_name_ll_size_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Buraco Negro de Porra{colour_end}]]></entry>
+
+<!--Uncontrollable Urges-->
+<entry id="str_quirk_name_ll_selfish_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Impulsos Incontroláveis{colour_end}]]></entry>
+
+<!--Interacts with Curio-->
+<entry id="trigger_curio_quirk_ll_selfish_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Mmm... não consigo me controlar...{colour_end}]]></entry>
+<entry id="trigger_curio_quirk_ll_selfish_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Por que eu sou assim..?{colour_end}]]></entry>
+<entry id="trigger_curio_quirk_ll_selfish_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Minhas pernas não param de tremer... vou cair...{colour_end}]]></entry>
+<entry id="trigger_curio_quirk_ll_selfish_queen"><![CDATA[{colour_start|ll_slaver_queen_color}É demais... minha boceta está tomando conta de mim...{colour_end}]]></entry>
+<entry id="trigger_curio_quirk_ll_selfish_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Minha mente está ficando em branco... o que há de errado comigo?{colour_end}]]></entry>
+<entry id="trigger_curio_quirk_ll_selfish_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Não consigo pensar direito... o que um pauzão está fazendo aqui...?{colour_end}]]></entry>
+<entry id="trigger_curio_quirk_ll_selfish_queen"><![CDATA[{colour_start|ll_slaver_queen_color}Isso é... o que eu estou pensando...?{colour_end}]]></entry>
+
+<!--Mommy Pregnancy-->
+<!--Egg Preggies-->
+<entry id="str_quirk_name_ll_tentacle_egg_pregnancy"><![CDATA[Ovos Pegajosos]]></entry>
+<entry id="str_quirk_description_ll_tentacle_egg_pregnancy"><![CDATA[Algo maligno se agita dentro...]]></entry>
+
+<!--Block Retreat-->
+<entry id="str_block_combat_retreat_ll_tentacle_egg_pregnancy"><![CDATA[Hnnngh... não consigo me mexer... parece que vou dar à luz...]]></entry>
+
+<!--Gets hit-->
+<entry id="str_comment_self_hit_ll_tentacle_egg_pregnancy"><![CDATA[OoooOoOoh! Esses ovos estão saindo tããão gostoso~]]></entry>
+<entry id="str_comment_self_hit_ll_tentacle_egg_pregnancy"><![CDATA[Ooooh! Esses ovos estão deslizando pra fora de mim tão bem!!]]></entry>
+<entry id="str_comment_self_hit_ll_tentacle_egg_pregnancy"><![CDATA[Hnnn... vou ser uma mamãe orgulhosa~!]]></entry>
+
+<!--Gets missed-->
+<entry id="str_comment_self_missed_ll_tentacle_egg_pregnancy"><![CDATA[Haaa... meu corpo não aguenta mais... vou gozar dando à luz~!]]></entry>
+<entry id="str_comment_self_missed_ll_tentacle_egg_pregnancy"><![CDATA[Ooooh! Esses ovos estão deslizando pra fora de mim tão bem!!]]></entry>
+
+<!--Block Move-->
+<entry id="str_block_move_ll_tentacle_egg_pregnancy"><![CDATA[Hnnngh... não consigo me mexer... parece que vou dar à luz...]]></entry>
+<entry id="str_block_move_ll_tentacle_egg_pregnancy"><![CDATA[Haaa... parece que mais ovos vão sair!!]]></entry>
+
+<!--Block Heal-->
+<entry id="str_block_heal_ll_tentacle_egg_pregnancy"><![CDATA[{colour_start|hentai_summoner}Este corpo é bem maleável. Observe.{colour_end}]]></entry>
+
+<!--Block Buff-->
+<entry id="str_block_buff_ll_tentacle_egg_pregnancy"><![CDATA[{colour_start|hentai_summoner}Este corpo pode simplesmente ser reutilizado. Veja esta.{colour_end}]]></entry>
+
+<!--Forbidden Theology-->
+<entry id="str_quirk_name_ll_forbidden_sister"><![CDATA[{colour_start|lewd_sister}Conhecimento Sacrilego{colour_end}]]></entry>
+<entry id="str_quirk_description_ll_forbidden_sister"><![CDATA[Foi submetida ao conhecimento carnal proibido da Sperminidade e tem maior eficácia no Miasma.]]></entry>
+<entry id="buff_rule_data_tooltip_ll_forbidden_sister"><![CDATA[A dama tem {colour_start|lewd_sister}Conhecimento Sacrilego{colour_end}]]></entry>
+
+<!--Gargoyle Baby-->
+<entry id="str_quirk_name_ll_gargoyle_baby"><![CDATA[Filho do Simulacro]]></entry>
+<entry id="str_quirk_description_ll_gargoyle_baby"><![CDATA[Ela sente algo radiante crescendo dentro do seu útero.]]></entry>
+
+<!--Quirk Transition-->
+<entry id="quirk_transition_ll_gargoyle_baby_to_ll_sperminity_vessel"><![CDATA[{colour_start|lewd_sister}Agora entendo... minha boceta está destinada a servir um propósito divino.{colour_end}]]></entry>
+
+<!--Sperminity Vessel-->
+<entry id="str_quirk_name_ll_sperminity_vessel"><![CDATA[{colour_start|lewd_sister}Vasilha da Sperminidade{colour_end}]]></entry>
+<entry id="str_quirk_description_ll_sperminity_vessel"><![CDATA[+50% Resistência a Movimentação, +100% SP MÁX. Se a dama tiver a {colour_start|ll_slaver_queen_color}Marca da Demônia{colour_end}: Habilidades de Buff desativadas, +69% Chance de Virtude, e 33% Reflexão de Dano Sexual.]]></entry>
+
+<!--Etc.-->
+<entry id="str_keep_loot_string"><![CDATA[Vou ficar com isso... preciso comprar um pouco de pau quando voltar...]]></entry>
+<entry id="str_keep_loot_string"><![CDATA[Pau bom não é barato, né?]]></entry>
+<entry id="str_keep_loot_string"><![CDATA[Parece que não vou ficar com sede de porra por semanas!]]></entry>
+
+<!--Hallowed Pussy-->
+<entry id="str_meditation_add_quirk_hallowed_pussy_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} teve sua boceta abençoada pelo Padre, dando-lhe uma divindade apertada capaz de espremer qualquer homem até um orgasmo arrebatador. Novo Fetiche: {?quirk_name}%s]]></entry>
+<entry id="str_quirk_description_hallowed_pussy"><![CDATA[Quando abrigada no refúgio da luz, o aroma de sua boceta aumenta sua capacidade de aliviar luxúria.]]></entry>
+<entry id="str_quirk_name_hallowed_pussy"><![CDATA[Boceta Abençoada]]></entry>
+
+<!--Benevolent Onahole-->
+<entry id="str_meditation_add_quirk_benevolent_onahole_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} passou a semana inteira no banheiro masculino da igreja, vendada e amarrada no mictório, todos os dias sendo alimentada com porra grossa e lavada com mijada quente como lição de piedade. Novo Fetiche: {?quirk_name}%s]]></entry>
+<entry id="str_quirk_name_benevolent_onahole"><![CDATA[Onahole Benevolente]]></entry>
+
+<!--Comfort Nun-->
+<entry id="str_meditation_add_quirk_comfort_nun_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} passou a semana como missionária numa colônia próxima cheia de fome. Lá aprendeu várias técnicas eróticas para confortar homens mesmo nas situações mais desesperadoras. Novo Fetiche: {?quirk_name}%s]]></entry>
+<entry id="str_quirk_name_comfort_nun"><![CDATA[Freira Consoladora]]></entry>
+
+<!--Sinful Sister-->
+<entry id="str_meditation_add_quirk_sinful_sister_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} ficou lasciva além da redenção e enlouquece de tesão sempre que alivia paus amaldiçoados de seus pecados. Novo Fetiche: {?quirk_name}%s]]></entry>
+<entry id="str_quirk_name_sinful_sister"><![CDATA[Irmã Pecadora]]></entry>
+
+<!--Horsecock Lover-->
+<entry id="str_flagellation_add_quirk_horsecock_lover_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} desenvolveu um apreço por pica de besta depois que o Torturador trouxe o garanhão mais safado da igreja para enchê-la até desmaiar. Novo Fetiche: {?quirk_name}%s]]></entry>
+<entry id="str_quirk_name_horsecock_lover"><![CDATA[Amantes de Pica de Besta]]></entry>
+<entry id="str_quirk_description_horsecock_lover"><![CDATA[Desenvolveu uma luxúria insaciável por ser fodida por cavalos, cães e todo tipo de besta.]]></entry>
+
+<!--Curio Triggers-->
+<entry id="trigger_curio_quirk_horsecock_lover"><![CDATA[Talvez tenha algo que estique minha boceta tão largo quanto uma pica de cavalo..]]></entry>
+<entry id="trigger_curio_quirk_horsecock_lover"><![CDATA[Preciso de algo que me penetre... tão fundo quanto um garanhão poderia..]]></entry>
+<entry id="trigger_curio_quirk_horsecock_lover"><![CDATA[Eu sou só uma égua suja que precisa ser fodida pelo pauzão grosso do seu garanhão!]]></entry>
+
+bg<!--Combat Triggers-->
+<entry id="str_stress_heal_self_horsecock_lover"><![CDATA[Mmm... preciso da pica grossa de uma besta~!]]></entry>
+<entry id="str_stress_heal_self_horsecock_lover"><![CDATA[Oooh, tem algum cão-nó precisando de alívio?]]></entry>
+<entry id="str_stress_heal_self_horsecock_lover"><![CDATA[Haaa... por favor me deem uma pica de cavalo grossa pra alargar minha boceta~]]></entry>
+<entry id="str_stress_heal_self_horsecock_lover"><![CDATA[Tsk tsk tsk. Minha boceta está tão solitária sem um nó grosso.]]></entry>
+<entry id="str_stress_heal_self_horsecock_lover"><![CDATA[Mmmm... sou tão degenerada por querer acasalar com animais!]]></entry>
+
+<!--Slutty Sister-->
+<entry id="str_prayer_add_quirk_ll_slutty_sister_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} não consegue diferenciar o consolo de salvar almas amaldiçoadas do êxtase orgásmico de ter sua boceta fodida por um exército de homens tarados. Novo Fetiche: {?quirk_name}%s]]></entry>
+<entry id="str_quirk_name_ll_slutty_sister"><![CDATA[Irmã Vadia]]></entry>
+<entry id="str_quirk_description_ll_slutty_sister"><![CDATA[Acredita ser a segunda vinda de Santa Onahole e alivia luxúria com mais eficácia.]]></entry>
+<entry id="trigger_curio_quirk_ll_slutty_sister"><![CDATA[Deixem passar, infiéis! Como a segunda vinda do Esperma, este é meu dever de vadia.]]></entry>
+<entry id="trigger_curio_quirk_ll_slutty_sister"><![CDATA[Estou em Ordens Sagradas do Esperma para santificar todos os objetos sagrados com minha boceta.]]></entry>
+<entry id="trigger_curio_quirk_ll_slutty_sister"><![CDATA[(geme, esfregando o clitóris) Haa.. é meu dever divino ungir esta relíquia com meus fluidos sagrados!]]></entry>
+
+<!--Under Its Gaze-->
+<entry id="str_quirk_name_ll_under_its_gaze"><![CDATA[{colour_start|living_armor}Sob Seu Olhar{colour_end}]]></entry>
+<entry id="str_quirk_description_ll_under_its_gaze"><![CDATA[Tentáculos lascivos ondulam das sombras, pingando fluidos vis. Uma besta luxuriosa observa com expectativa...]]></entry>
+
+<!--Tentacle Bait-->
+<entry id="str_quirk_name_ll_tentacle_bait"><![CDATA[{colour_start|living_armor}Isaca de Tentáculos{colour_end}]]></entry>
+<entry id="str_quirk_description_ll_tentacle_bait"><![CDATA[Esta mulher azarada parece ser assombrada por bestas tentaculares que não param até ela servir como ninho de sementes.]]></entry>
+<entry id="str_flagellation_add_quirk_ll_tentacle_bait_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} após ser violada por dias pela besta tentacular sob a capela, o ser sobrenatural parece ter tomado interesse especial por esta. Novo Fetiche: {?quirk_name}%s]]></entry>
+
+<!--Goblin Bait-->
+<entry id="str_quirk_name_ll_goblin_bait"><![CDATA[{colour_start|goblin}Marcada pelos Goblins{colour_end}]]></entry>
+<entry id="str_quirk_description_ll_goblin_bait"><![CDATA[Tendo escapado por pouco da captura pelos goblins, seu útero foi marcado com uma marca mágica. Goblins a perseguirão sem descanso, e a mera visão de um causará excitação incrível. (+20% Estresse Recebido vs. Goblin)]]></entry>
+
+<!--Milkmaiden-->
+<entry id="str_quirk_name_ll_deluxe_milk_quirk"><![CDATA[{colour_start|ll_milk}Leiteira{colour_end}]]></entry>
+<entry id="str_quirk_description_ll_deluxe_milk_quirk"><![CDATA[Um fluxo interminável de leite pinga de seus mamilos eretos enquanto sua roupa luta para conter seus peitos aumentados.]]></entry>
+<entry id="str_mark_self_ll_deluxe_milk_quirk"><![CDATA[{colour_start|ll_milk}Haa.. olhem esses peitos eróticos! Precisam ser ordenhados!{colour_end}]]></entry>
+<entry id="str_mark_self_ll_deluxe_milk_quirk"><![CDATA[{colour_start|ll_milk}Oooh, por favor ordenhem esses peitos safados!{colour_end}]]></entry>
+<entry id="str_mark_self_ll_deluxe_milk_quirk"><![CDATA[{colour_start|ll_milk}P-por favor, ordenhem esses peitos lascivos o quanto quiserem.{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_deluxe_milk_quirk"><![CDATA[{colour_start|ll_milk}Haaa... isssso! Bebam todo o leite dos meus peitos que quiserem!{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_deluxe_milk_quirk"><![CDATA[{colour_start|ll_milk}Oooh~! Sou uma vadia! Gozando só de ter meus peitos ordenhados~{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_deluxe_milk_quirk"><![CDATA[{colour_start|ll_milk}Ahhhn... por favor... bebam todo o meu leite~{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_deluxe_milk_quirk"><![CDATA[{colour_start|ll_milk}Haahnn.. que erótico.. o leite dessa vaca safada tem um gosto tão bom?{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_deluxe_milk_quirk"><![CDATA[{colour_start|ll_milk}E-eu.. acho que vou gozar só de vocês chuparem meus peitos...{colour_end}]]></entry>
+<entry id="str_comment_self_hit_ll_deluxe_milk_quirk"><![CDATA[{colour_start|ll_milk}Ahhhnnn! Não consigo evitar esguichar leite pra todo lado!{colour_end}]]></entry>
+<entry id="str_comment_self_hit_ll_deluxe_milk_quirk"><![CDATA[{colour_start|ll_milk}Ooooo... não apertem meus peitos tão forte~ estão me ordenhando demais!{colour_end}]]></entry>
+<entry id="str_comment_self_hit_ll_deluxe_milk_quirk"><![CDATA[{colour_start|ll_milk}Mmmm... se continuarem apertando meus peitos assim vou esguichar mais que leite~{colour_end}]]></entry>
+<entry id="str_comment_self_hit_ll_deluxe_milk_quirk"><![CDATA[{colour_start|ll_milk}Haa.. n-não pode ser.. meus peitos fizeram isso?! E-e foi tão bom...{colour_end}]]></entry>
+<entry id="str_block_camping_meal_ll_deluxe_milk_quirk"><![CDATA[{colour_start|ll_milk}(Aperta seus peitos enormes, esguichando leite na garrafa) Mmm.. consigo me virar muito bem..{colour_end}]]></entry>
+<entry id="str_block_camping_meal_ll_deluxe_milk_quirk"><![CDATA[{colour_start|ll_milk}Não, obrigada, meus peitos me dão bastante pra beber agora~{colour_end}]]></entry>
+<entry id="str_block_camping_meal_ll_deluxe_milk_quirk"><![CDATA[{colour_start|ll_milk}(Chupa seus próprios peitos pingando){colour_end}]]></entry>
+
+<!--Monster-->
+<entry id="str_monstername_ll_milk_monster_A"><![CDATA[Amálgama Leitoso]]></entry>
+
+<!--Brothel's V.I.Pussy-->
+<entry id="str_quirk_name_ll_quirk_slut_training"><![CDATA[{colour_start|purple}V.I.Boceta do Bordel{colour_end}]]></entry>
+<entry id="str_quirk_description_ll_quirk_slut_training"><![CDATA[Nem homens nem monstros conseguem evitar te compensar generosamente pelos seus "serviços". Aumenta a quantidade de ouro recebida em expedições.]]></entry>
+
+<!--Multiple Potential Fathers-->
+<entry id="str_quirk_name_ll_multidad"><![CDATA[Múltiplos Pais Potenciais]]></entry>
+<entry id="str_quirk_description_ll_multidad"><![CDATA[Não participará mais de atividades que envolvam sexo anônimo.]]></entry>
+
+<!--Story in Multiple Fathers-->
+<entry id="str_gambling_add_quirk_ll_multidad_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} está tendo segundas intenções sobre seu estilo de vida devasso de deixar homens sem rosto gozarem dentro dela à vontade. Novo Fetiche: {?quirk_name}%s]]></entry>
+<entry id="str_prayer_add_quirk_ll_multidad_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} o mistério de qual homem pode engravidá-la próximo despertou uma nova apreensão dentro dela. Novo Fetiche: {?quirk_name}%s]]></entry>
+
+<!--Activity Rejection-->
+<entry id="str_ll_multidad_gambling_rejection"><![CDATA[Não sou mais esse tipo de mulher!]]></entry>
+<entry id="str_ll_multidad_prayer_rejection"><![CDATA[(suspira) Embora honre O Esperma... não posso permitir que me gozem dentro aleatoriamente!]]></entry>
+
+<!--Cum Squirting Pussy-->
+<entry id="str_quirk_name_ll_cum_squirter"><![CDATA[Boceta Esguichadora de Porra]]></entry>
+<entry id="str_quirk_description_ll_cum_squirter"><![CDATA[Reduz a duração de creampies e diminui a chance de engravidar.]]></entry>
+
+<!--Kegel Exerciser-->
+<entry id="str_quirk_name_ll_stronk_pussy"><![CDATA[Exercitadora de Kegel]]></entry>
+
+<!--Cum Sucking Pussy-->
+<entry id="str_quirk_name_ll_cock_queen"><![CDATA[Boceta Sugadora de Porra]]></entry>
+<entry id="str_quirk_description_ll_cock_queen"><![CDATA[Aumenta dramaticamente sua eficácia sexual enquanto sua boceta está vazando porra e aumenta a duração de creampies recebidos.]]></entry>
+
+<!--Vanilla Quirk Renames/Reworks-->
+<entry id="str_quirk_name_hippocratic"><![CDATA[Estagiária de Ginecologia]]></entry>
+
+<!--Compulsive Masturbator-->
+<entry id="str_quirk_name_compulsive"><![CDATA[Imaginações Hipereróticas]]></entry>
+<entry id="str_quirk_description_compulsive"><![CDATA[Sofre uma necessidade intensa de se masturbar.]]></entry>
+<entry id="trigger_curio_quirk_compulsive"><![CDATA[Talvez eu encontre algo pra encher minha boceta...]]></entry>
+<entry id="trigger_curio_quirk_compulsive"><![CDATA[Se pelo menos isso ajudasse meu desejo de ser nodada...]]></entry>
+<entry id="trigger_curio_quirk_compulsive"><![CDATA[Quero ver que segredos estão dentro. Minha boceta dói de expectativa.]]></entry>
+
+<!--Start Replacer-->
+<entry id="str_quirk_name_ll_erotic_imagination"><![CDATA[Imaginações Hipereróticas]]></entry>
+<entry id="str_quirk_description_ll_erotic_imagination"><![CDATA[Sofre uma necessidade intensa de se masturbar.]]></entry>
+
+<!--Curio Triggers-->
+<entry id="trigger_curio_quirk_ll_erotic_imagination"><![CDATA[Talvez eu encontre algo pra encher minha boceta...]]></entry>
+<entry id="trigger_curio_quirk_ll_erotic_imagination"><![CDATA[Se pelo menos isso ajudasse meu desejo de ser nodada...]]></entry>
+<entry id="trigger_curio_quirk_ll_erotic_imagination"><![CDATA[Quero ver que segredos estão dentro. Minha boceta dói de expectativa.]]></entry>
+
+<!--Combat Triggers-->
+<entry id="str_stress_heal_self_ll_erotic_imagination"><![CDATA[Mmm... só de pensar em como eles nos violariam... nnghh.. eu só quero GOZAR!!!]]></entry>
+<entry id="str_stress_heal_self_ll_erotic_imagination"><![CDATA[Haaa! Estou me fazendo gozar com meu clitóris pervertido!]]></entry>
+<entry id="str_stress_heal_self_ll_erotic_imagination"><![CDATA[Meus dedos não são suficientes... preciso punhetar um pau com minha boceta~!]]></entry>
+<entry id="str_stress_heal_self_ll_erotic_imagination"><![CDATA[Olhem quanto cabe na minha boceta... é só um buraco pra paus gordos!]]></entry>
+<entry id="str_stress_heal_self_ll_erotic_imagination"><![CDATA[Tanta porra deliciosa... me dá vontade de dedar minha boceta safada!]]></entry>
+<entry id="str_stress_heal_self_ll_erotic_imagination"><![CDATA[Mmm... sou uma pervertida que não vive sem esfregar o clitóris!]]></entry>
+<entry id="str_stress_heal_self_ll_erotic_imagination"><![CDATA[(Dá tapas furiosos no clitóris)]]></entry>
+
+<!--Alcoholism-->
+<entry id="str_quirk_name_alcoholism"><![CDATA[Viciada em Exposição]]></entry>
+<entry id="str_quirk_description_alcoholism"><![CDATA[Na cidade, só se apresentará no palco.]]></entry>
+<entry id="str_quirk_name_ll_exposure_addict"><![CDATA[Viciada em Exposição]]></entry>
+<entry id="str_quirk_description_ll_exposure_addict"><![CDATA[Viciada em exibicionismo; só fará shows eróticos na cidade.]]></entry>
+
+<!--Story in Dancing-->
+<entry id="str_bar_add_quirk_ll_exposure_addict_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} teve suas bebidas batizadas durante uma apresentação e desenvolveu um novo vício. Novo Fetiche: {?quirk_name}%s]]></entry>
+
+<!--Activity Rejection-->
+<entry id="str_ll_exposure_addict_gambling_rejection"><![CDATA[Preciso que homens estranhos VEJAM meu corpo safado~]]></entry>
+<entry id="str_ll_exposure_addict_brothel_rejection"><![CDATA[Por que fazer um show safado pra plateia de apenas uma pessoa?]]></entry>
+<entry id="str_ll_exposure_addict_meditation_rejection"><![CDATA[Por favor, os pecados que tenho em mente fariam o Padre corar.]]></entry>
+<entry id="str_ll_exposure_addict_prayer_rejection"><![CDATA[Qual o sentido de esconder meu corpo nu num cubículo pequeno!]]></entry>
+<entry id="str_ll_exposure_addict_flagellation_rejection"><![CDATA[Por que não alargar meus buracos na frente de uma plateia?]]></entry>
+
+<!--Mark Self Barks-->
+<entry id="str_mark_self_ll_exposure_addict"><![CDATA[Mmm... banquetear os olhos nesse show lascivo!]]></entry>
+<entry id="str_mark_self_ll_exposure_addict"><![CDATA[Haa... olhem como rebolo os quadris e me masturbo pra mim!]]></entry>
+<entry id="str_mark_self_ll_exposure_addict"><![CDATA[(rebola os quadris de forma safada)]]></entry>
+<entry id="str_mark_self_ll_exposure_addict"><![CDATA[(balança os peitos de forma safada)]]></entry>
+<entry id="str_mark_self_ll_exposure_addict"><![CDATA[Quero que vocês depositem o leite do pau...(aponta pra boca).. bem aqui.]]></entry>
+
+<!--Gloryhole Addict-->
+<entry id="str_quirk_name_bad_gambler"><![CDATA[Viciada em Gloryhole]]></entry>
+<entry id="str_quirk_description_bad_gambler"><![CDATA[Maior chance de ser roubada no Gloryhole; pode precisar recuperar perdas nas expedições.]]></entry>
+
+<!--Story-->
+<entry id="str_gambling_add_quirk_bad_gambler_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} não sabe quando parar de ordenhar paus; frequentemente passa a noite afogada em porra. Novo Fetiche: {?quirk_name}%s]]></entry>
+
+<!--Curio Triggers-->
+<entry id="trigger_curio_quirk_bad_gambler"><![CDATA[Desculpem meninas... parece que continuo perdendo dinheiro no gloryhole.]]></entry>
+<entry id="trigger_curio_quirk_bad_gambler"><![CDATA[Bom, todo meu ouro está coberto de porra, então...]]></entry>
+<entry id="trigger_curio_quirk_bad_gambler"><![CDATA[Afinal... aqueles homens enfiaram os espólios da última expedição bem fundo dentro de mim...]]></entry>
+
+<!--Deviant Tastes-->
+<entry id="str_quirk_name_deviant_tastes"><![CDATA[Gostos Deviantes]]></entry>
+<entry id="str_quirk_description_deviant_tastes"><![CDATA[Não tem permissão para visitar o Bordel. Por motivos que é melhor não mencionar.]]></entry>
+
+<!--Story-->
+<entry id="str_brothel_add_quirk_deviant_tastes_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} foi pega fazendo pedidos proibidos.]]></entry>
+
+<!--Activity Rejections-->
+<entry id="str_deviant_tastes_brothel_rejection"><![CDATA[Não me deixam entrar lá desde o..."incidente".]]></entry>
+<entry id="str_deviant_tastes_brothel_rejection"><![CDATA[Estou proibida de entrar lá. Só um mal-entendido, juro.]]></entry>
+
+<!--Curio Triggers-->
+<entry id="trigger_curio_quirk_deviant_tastes"><![CDATA[Monstros tentaculares são bem amigáveis. Aqui. Vou mostrar!]]></entry>
+<entry id="trigger_curio_quirk_deviant_tastes"><![CDATA[Monstros tentaculares também precisam ejacular... vamos ver se lembro como é o ritual...]]></entry>
+<entry id="trigger_curio_quirk_deviant_tastes"><![CDATA[Deixem passar! Bestas Eldritch têm os paus mais deliciosos!]]></entry>
+
+<!--Masturbation Material/Enlightened-->
+<entry id="str_quirk_name_enlightened"><![CDATA[Material de Punheta]]></entry>
+<entry id="str_quirk_description_enlightened"><![CDATA[Convencida de que seu erotismo é sagrado; só servirá como garota do altar do Padre.]]></entry>
+
+<!--Story-->
+<entry id="str_meditation_add_quirk_enlightened_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} recebeu um orgasmo arrebatador do Padre e atingiu a iluminação. Novo Fetiche: {?quirk_name}%s]]></entry>
+
+<!--Rejections-->
+<entry id="str_enlightened_bar_rejection"><![CDATA[Estou atrasada! O Padre não abençoa minha boceta há semanas!]]></entry>
+<entry id="str_enlightened_gambling_rejection"><![CDATA[O Padre precisa da minha boca, sua porra precisa ser engolida. Está escrito.]]></entry>
+<entry id="str_enlightened_brothel_rejection"><![CDATA[Por favor, me levem até o Padre; só servirei a ele. E de graça.]]></entry>
+<entry id="str_enlightened_prayer_rejection"><![CDATA[Por mais que trabalhar no confessionário o agrade, o Padre precisa dos meus lábios em seu pau.]]></entry>
+<entry id="str_enlightened_flagellation_rejection"><![CDATA[Só sendo abençoada pelo esperma do Padre minha ascensão estará completa.]]></entry>
+
+<!--Curio Triggers-->
+<entry id="trigger_curio_quirk_enlightened"><![CDATA[Preciso me masturbar diante deste altar sagrado! O Padre exige!]]></entry>
+<entry id="trigger_curio_quirk_enlightened"><![CDATA[Preciso me livrar do pecado esguichando neste ídolo!]]></entry>
+<entry id="trigger_curio_quirk_enlightened"><![CDATA[Vejam como limpo este corpo erótico de desejo e impureza!]]></entry>
+<entry id="trigger_curio_quirk_enlightened"><![CDATA[Deixem os pecados dos meus companheiros fluírem pela minha boceta e sobre este ícone!]]></entry>
+<entry id="trigger_curio_quirk_enlightened"><![CDATA[Vejam como esguicho neste eidolon! Meus fluidos serão abençoados!]]></entry>
+
+<!--Spank Marks/Flagellant-->
+<entry id="str_quirk_name_flagellant"><![CDATA[Viciada em Humilhação]]></entry>
+<entry id="str_quirk_description_flagellant"><![CDATA[Uma masochista total; só obterá alívio sexual sendo torturada.]]></entry>
+
+<!--Story-->
+<entry id="str_flagellation_add_quirk_flagellant_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} se viciou na onda de dor. Novo Fetiche: {?quirk_name}%s]]></entry>
+
+<!--Rejections-->
+<entry id="str_flagellant_bar_rejection"><![CDATA[Deixem alargar minha boceta até quebrar!]]></entry>
+<entry id="str_flagellant_gambling_rejection"><![CDATA[Preciso da minha boceta recheada até quebrar!]]></entry>
+<entry id="str_flagellant_brothel_rejection"><![CDATA[Quero olhar para poças da minha gozada de menina!]]></entry>
+<entry id="str_flagellant_meditation_rejection"><![CDATA[Dêem dor à minha boceta, deem-me salvação!]]></entry>
+<entry id="str_flagellant_prayer_rejection"><![CDATA[Torturem minha boca suja! Quero minha garganta esticada!]]></entry>
+
+<!--Curio Trigger-->
+<entry id="trigger_curio_quirk_flagellant"><![CDATA[Minha bundinha safada precisa ser castigada tanto!]]></entry>
+<entry id="trigger_curio_quirk_flagellant"><![CDATA[Deixem passar, minha bunda precisa ser castigada!]]></entry>
+<entry id="trigger_curio_quirk_flagellant"><![CDATA[Haa... por favor me deixem passar! Quero minha bunda virar uma bagunça trêmula!]]></entry>
+<entry id="trigger_curio_quirk_flagellant"><![CDATA[Oooh!! Espero que esse dispositivo deixe minha bunda vermelha!]]></entry>
+
+<!--Secret Slut/Gambler-->
+<entry id="str_quirk_name_gambler"><![CDATA[Vadia Secreta]]></entry>
+<entry id="str_quirk_description_gambler"><![CDATA[Secretamente uma vadia enorme, mas prefere esconder sua degeneração; só participará de orgias no gloryhole.]]></entry>
+
+<!--Story-->
+<entry id="str_gambling_add_quirk_gambler_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} é viciada na emoção de fazer sexo procriativo com homens anônimos. Novo Fetiche: {?quirk_name}%s]]></entry>
+
+<!--Rejections-->
+<entry id="str_gambler_bar_rejection"><![CDATA[Prefiro não ver as caras desses homens.. só quero os paus deles!]]></entry>
+<entry id="str_gambler_brothel_rejection"><![CDATA[E deixar o homem que goza dentro de mim ver minha cara?!]]></entry>
+<entry id="str_gambler_meditation_rejection"><![CDATA[Tenho certeza que ele nunca me perdoaria por todos os homens que deixei me engravidarem...]]></entry>
+<entry id="str_gambler_prayer_rejection"><![CDATA[Uma oferta tentadora, mas isso exige que eu revele minha identidade à igreja...]]></entry>
+<entry id="str_gambler_flagellation_rejection"><![CDATA[Nada supera a emoção de ser um receptáculo de sêmen para homens estranhos!]]></entry>
+
+<!--Cock Cleaner/Ablutomania-->
+<entry id="str_quirk_name_ablutomania"><![CDATA[Limpadora Profissional de Pau]]></entry>
+<entry id="str_quirk_description_ablutomania"><![CDATA[Obcecada por limpar paus sujos; especialmente no gloryhole.]]></entry>
+<entry id="trigger_curio_quirk_ablutomania"><![CDATA[Saiam da frente! Estou imunda de porra, preciso me limpar...]]></entry>
+<entry id="trigger_curio_quirk_ablutomania"><![CDATA[Haa... estou uma bagunça depois de limpar tantos paus~]]></entry>
+<entry id="trigger_curio_quirk_ablutomania"><![CDATA[Deixem limpar minha garganta... está grossa de esperma!]]></entry>
+
+<!--Sex Friend Finder/Back Tracker-->
+<entry id="str_quirk_name_back_tracker"><![CDATA[Procuradora de Amigos de Foda]]></entry>
+<entry id="str_quirk_description_back_tracker"><![CDATA[Amada no Bordel; também não recebe penalidade de luxúria ao andar de costas.]]></entry>
+
+<!--Cumbloated/Hemophilia-->
+<entry id="str_quirk_name_hemophilia"><![CDATA[Simbionte de Porra]]></entry>
+<entry id="str_quirk_description_hemophilia"><![CDATA[Chance dramaticamente aumentada de engravidar.]]></entry>
+
+<!--Erotic Conscience/Guilty-->
+<entry id="str_quirk_name_guilty_conscience"><![CDATA[Consciência Erótica]]></entry>
+<entry id="str_quirk_description_guilty_conscience"><![CDATA[Rememora fantasias insaciáveis de feitos reais e imaginados.]]></entry>
+<entry id="trigger_curio_quirk_guilty_conscience"><![CDATA[Pequei tanto... tudo que consigo pensar são paus...]]></entry>
+
+<!--New-->
+<entry id="str_quirk_name_ll_erotic_conscience"><![CDATA[Consciência Erótica]]></entry>
+<entry id="str_quirk_description_ll_erotic_conscience"><![CDATA[Rememora fantasias insaciáveis de feitos reais e imaginados.]]></entry>
+
+<!--Curio Interaction-->
+<entry id="trigger_curio_quirk_ll_erotic_conscience"><![CDATA[Ah, como sinto falta de servir no Coro Lascivo...]]></entry>
+<entry id="trigger_curio_quirk_ll_erotic_conscience"><![CDATA[Preciso deixar O Esperma saber que meus buracos ainda estão aqui para servir!]]></entry>
+
+<!--Combat Barks-->
+<entry id="str_bark_stress_ll_erotic_conscience"><![CDATA[Isto é igual aquela vez no acampamento do coral...]]></entry>
+<entry id="str_bark_stress_ll_erotic_conscience"><![CDATA[...e ele não achava que caberia. Aí eu peguei a trupe inteira...]]></entry>
+<entry id="str_bark_stress_ll_erotic_conscience"><![CDATA[...então expliquei pra eles, um pau é só mais um instrumento...]]></entry>
+<entry id="str_bark_stress_ll_erotic_conscience"><![CDATA[...não acreditava que tínhamos um, mas aí o cavalo da banda entrou na brincadeira...]]></entry>
+<entry id="str_bark_stress_ll_erotic_conscience"><![CDATA[...e é por isso que não consigo parar de me masturbar enquanto rezo.]]></entry>
+
+<!--Hierophilia/Hieromania-->
+<entry id="str_quirk_name_hieromania"><![CDATA[Hierofilia]]></entry>
+<entry id="str_quirk_description_hieromania"><![CDATA[Experimenta fantasias e delírios religiosos.]]></entry>
+<entry id="trigger_curio_quirk_hieromania"><![CDATA[Este é um chamado do alto. Como sua Vadia Escolhida, aceito!]]></entry>
+
+<!--New-->
+<entry id="str_quirk_name_ll_hierophilia"><![CDATA[Hierofilia]]></entry>
+<entry id="str_quirk_description_ll_hierophilia"><![CDATA[Experimenta fantasias e delírios religiosos.]]></entry>
+
+<!--Curio Trigger-->
+<entry id="trigger_curio_quirk_ll_hierophilia"><![CDATA[Este é um chamado do alto. Como sua Vadia Escolhida, aceito!]]></entry>
+
+<!--Combat Reactions-->
+<entry id="str_bark_stress_ll_hierophilia"><![CDATA[Hoje conduzirei o culto com "Gozo-Toilet 3:16"...]]></entry>
+<entry id="str_bark_stress_ll_hierophilia"><![CDATA[...pois assim a Vadia recebeu esperma em abundância...]]></entry>
+<entry id="str_bark_stress_ll_hierophilia"><![CDATA[...e com peitos pesados e vagina escancarada, seu útero foi preenchido...]]></entry>
+<entry id="str_bark_stress_ll_hierophilia"><![CDATA[...coberta pelos fluidos abençoados dos humilhados da vila...]]></entry>
+<entry id="str_bark_stress_ll_hierophilia"><![CDATA[...e todos os desejos dos homens foram libertos naquele dia pelas obras sensuais da Irmã Onahole.]]></entry>
+
+<!--Witness/Voyeur-->
+<entry id="str_quirk_name_witness"><![CDATA[Voyeur]]></entry>
+<entry id="str_quirk_description_witness"><![CDATA[Não participará da "purificação" de pecadores na cidade após testemunhar um encontro sexual peculiar.]]></entry>
+<entry id="trigger_curio_quirk_witness"><![CDATA[Preciso limpar meus olhos... tudo que vi... foi lascivo demais!]]></entry>
+<entry id="trigger_curio_quirk_witness"><![CDATA[O que aquelas sacerdotisas fizeram com aquele apóstata... não consigo esquecer!]]></entry>
+
+<!--Unquiet Mind/Unworthy Sister-->
+<entry id="str_quirk_name_unquiet_mind"><![CDATA[Irmã Indigna]]></entry>
+<entry id="str_quirk_description_unquiet_mind"><![CDATA[Não pode trabalhar como Garota do Altar na cidade.]]></entry>
+<entry id="trigger_curio_quirk_unquiet_mind"><![CDATA[Se o Padre me considera indigna... talvez eu possa provar meu valor de outras formas...]]></entry>
+<entry id="trigger_curio_quirk_unquiet_mind"><![CDATA[Muito bem. Honrarei O Esperma do meu jeito...]]></entry>
+
+<!--Thanatophobia/Painslut-->
+<entry id="str_quirk_name_thanatophobia"><![CDATA[Masochista]]></entry>
+<entry id="str_quirk_description_thanatophobia"><![CDATA[Excita-se sendo abusada.]]></entry>
+<entry id="trigger_curio_quirk_thanatophobia"><![CDATA[Por favor! Me machuquem mais!]]></entry>
+<entry id="trigger_curio_quirk_thanatophobia"><![CDATA[Minha boceta precisa ser castigada tanto!]]></entry>
+
+<!--Diseases, Pregnancies-->
+<!--Post Pregnancy Stages-->
+<!--Beast Breeder-->
+<entry id="str_quirk_name_ll_stallion_pregnancy_beast_breeder"><![CDATA[Mãe de Bestas]]></entry>
+<entry id="str_quirk_description_ll_stallion_pregnancy_beast_breeder"><![CDATA[Tendo dado à luz sua cria nos esgotos, ela agora sente uma conexão profunda com as bestas que moram sob o solar. Seu útero se dedicou ao dilatado e nodado, rejeitando o esperma da humanidade. Se não tratada, seus instintos zoofílicos podem dominá-la.]]></entry>
+
+<!--Breeder Barks-->
+<!--Getting Hit Barks-->
+<entry id="str_comment_self_hit_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut}Isso vai me engravidar? Selva, por favor faça acontecer...{colour_end}]]></entry>
+<entry id="str_comment_self_hit_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut}Oh, seu pau me lembra meu filho mais velho... não pare... continue.{colour_end}]]></entry>
+<entry id="str_comment_self_hit_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut]Não me alarguem demais, preciso ficar bem apertadinha pro meu bando.{colour_end}]]></entry>
+<entry id="str_comment_self_hit_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut]As bestas vão gostar de limpar minha boceta com os paus depois...{colour_end}]]></entry>
+
+<!--Buff Party Barks-->
+<entry id="str_buff_party_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut]A maternidade será boa pra vocês, minhas éguas. Abracem!{colour_end}]]></entry>
+<entry id="str_buff_party_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut]Esse desejo de ser coberta não deve ser resistido, irmãs.{colour_end}]]></entry>
+<entry id="str_buff_party_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut}Também ouço esse chamado. Parem de lutar. Voltem à primalidade.{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut}Hah, você ofega como uma cadela no cio. Combina com você.{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut]Vamos deixar vocês cheias como as porcas que são!{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut}Posso sentir os feromônios saindo de vocês... praticamente convidando um garanhão a cobri-las.{colour_end}]]></entry>
+
+<!--Random Command Barks-->
+<entry id="str_random_command_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut]Vou satisfazer qualquer pau que eu quiser.{colour_end}]]></entry>
+<entry id="str_random_command_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut]Suas táticas são rígidas demais, vou mostrar como animais de verdade trepam!{colour_end}]]></entry>
+<entry id="str_random_command_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut}A floresta dá sua orientação, sigo fielmente.{colour_end}]]></entry>
+<entry id="str_random_command_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut}As vozes dos meus parentes chamam.{colour_end}]]></entry>
+
+<!--Euphoric-->
+<entry id="str_quirk_name_ll_stallion_pregnancy_euphoria"><![CDATA[Mãe Eufórica]]></entry>
+<entry id="str_quirk_description_ll_stallion_pregnancy_euphoria"><![CDATA[Esta dama irradia ao pensar em sua recente fertilização. Esta Mãe tem orgulho de encher o mundo com sua prole.]]></entry>
+
+<!--Euphoric Barks-->
+<!--Ally Gets Hit Barks-->
+<entry id="str_comment_ally_hit_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut]Mais paus, esta ainda não foi devidamente engravidada!{colour_end}]]></entry>
+<entry id="str_comment_ally_hit_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Você vai gostar de ser mãe.{colour_end}]]></entry>
+<entry id="str_comment_ally_hit_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Deixe-me ajudar... sua boceta está vazando porra preciosa.{colour_end}]]></entry>
+<entry id="str_comment_ally_hit_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Encham esta mulher direito! Não podemos deixar o leite precioso do pau vazar!{colour_end}]]></entry>
+
+<!--Self Gets Hit Barks-->
+<entry id="str_comment_self_hit_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Gozem na minha bo-Uhhhf-... não dá pra engravidar mais...{colour_end}]]></entry>
+<entry id="str_comment_self_hit_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Vejam-me! Vou mostrar como ordenhar um pau direito!{colour_end}]]></entry>
+<entry id="str_comment_self_hit_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}A semente de bestas selvagens corre pelo meu útero, façam o pior!{colour_end}]]></entry>
+<entry id="str_comment_self_hit_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}A garota que aguentar meu ritmo será coberta pelos meus filhos!{colour_end}]]></entry>
+
+<!--Buff Party Barks-->
+<entry id="str_buff_party_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut]Vejam minha euforia? Vocês podem se juntar a mim neste momento, amores...{colour_end}]]></entry>
+<entry id="str_buff_party_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Deixem gozar dentro! O prazer da maternidade será exquisito!{colour_end}]]></entry>
+<entry id="str_buff_party_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Libertem-se da civilidade, encham suas bocetas de homens-bestas!{colour_end}]]></entry>
+
+<!--Buff Party Member-->
+<entry id="str_buff_random_party_member_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Deveríamos abandonar esta missão idiota. Poderíamos estar sendo fodidas por garanhões selvagens.{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Lembrem-se, envolvam as pernas ao redor deles.{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Coragem, vocês serão excelente estoque de procriação.{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Agora façam o que mostrei, eles não resistem.{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Lembrem-se, envolvam as pernas ao redor deles.{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Coragem, vocês serão excelente estoque de procriação.{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Agora façam o que mostrei, eles não resistem.{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Lembrem-se, envolvam as pernas ao redor deles.{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Coragem, vocês serão excelente estoque de procriação.{colour_end}]]></entry>
+<entry id="str_buff_random_party_member_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Agora façam o que mostrei, eles não resistem.{colour_end}]]></entry>
+
+<!--Multi-Stage Pregnancies-->
+<!--Stallion Pregnancies-->
+<!--Fertilized-->
+<entry id="str_quirk_name_ll_stallion_pregnancy_fertilized"><![CDATA[{colour_start|slut}Filhote de Garanhão (Fertilizado){colour_end}]]></entry>
+<entry id="str_quirk_description_ll_stallion_pregnancy_fertilized"><![CDATA[Seu útero foi perfurado por uma pica grossa de cavalo e seus óvulos fertilizados pela ejaculação copiosa do garanhão. Esta gravidez é recente e ainda não pode ser entregue. Procure meios de purificação, ou deixe-a levar até o fim.]]></entry>
+
+<!--Gravid-->
+<entry id="str_quirk_name_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Filhote de Garanhão (Grávida){colour_end}]]></entry>
+<entry id="str_quirk_description_ll_stallion_pregnancy_gravid"><![CDATA[Sua barriga mostra sinais claros de gravidez e pode entrar em trabalho de parto em breve. Ainda não entrou em trabalho de parto, então deve esperar para entregar a besta.]]></entry>
+
+<!--In Labour-->
+<entry id="str_quirk_name_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Filhote de Garanhão (Em Trabalho de Parto){colour_end}]]></entry>
+<entry id="str_quirk_description_ll_stallion_pregnancy_in_labour"><![CDATA[Sua bolsa rompeu e suas pernas tremem; ela dará à luz a qualquer momento. Pode ser entregue para experimentação na enfermaria. Fique ciente que se deixada sem atenção, ela pode ir aos esgotos dar à luz...]]></entry>
+
+<!--Stallion Pregnancy Transition Barks-->
+<!--Fertilized to Gravid-->
+<entry id="quirk_transition_ll_stallion_pregnancy_fertilized_to_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut]Minha barriga está tão cheia..{colour_end}]]></entry>
+<entry id="quirk_transition_ll_stallion_pregnancy_fertilized_to_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Mmm.. aquele garanhão encheu meu útero tão bem..{colour_end}]]></entry>
+<entry id="quirk_transition_ll_stallion_pregnancy_fertilized_to_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Haa.. espero dar à luz cavalinhos fortes pro meu garanhão~!{colour_end}]]></entry>
+
+<!--Gravid to In Labour-->
+<entry id="quirk_transition_ll_stallion_pregnancy_gravid_to_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Haa.. acho que minha bolsa rompeu!{colour_end}]]></entry>
+<entry id="quirk_transition_ll_stallion_pregnancy_gravid_to_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Ahhn! Sinto ele tentando sair~! É tããão bom!!!{colour_end}]]></entry>
+<entry id="quirk_transition_ll_stallion_pregnancy_gravid_to_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Sou uma égua suja prestes a dar à luz o filho do meu macho!{colour_end}]]></entry>
+
+<!--In Labour to Beast Matron-->
+<entry id="quirk_transition_ll_stallion_pregnancy_euphoria_to_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut}Haa.. acho que minha bolsa rompeu!{colour_end}]]></entry>
+<entry id="quirk_transition_ll_stallion_pregnancy_euphoria_to_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut}Ahhn! Sinto ele tentando sair~! É tããão bom!!!{colour_end}]]></entry>
+<entry id="quirk_transition_ll_stallion_pregnancy_euphoria_to_ll_stallion_pregnancy_beast_breeder"><![CDATA[{colour_start|slut}Sou uma égua suja prestes a dar à luz o filho do meu macho!{colour_end}]]></entry>
+
+<!--Breeder to Euphoric-->
+<entry id="quirk_transition_ll_stallion_pregnancy_beast_breeder_to_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Mmmm sim... serei uma excelente mãe de rebanho.{colour_end}]]></entry>
+<entry id="quirk_transition_ll_stallion_pregnancy_beast_breeder_to_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut}Encham meu útero com o sêmen poderoso de uma besta! Serei uma ótima cadela!{colour_end}]]></entry>
+<entry id="quirk_transition_ll_stallion_pregnancy_beast_breeder_to_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut]Meu útero pertence apenas ao sêmen bestial!{colour_end}]]></entry>
+<entry id="quirk_transition_ll_stallion_pregnancy_beast_breeder_to_ll_stallion_pregnancy_euphoria"><![CDATA[{colour_start|slut]Meu corpo anseia por acasalamento bestial...{colour_end}]]></entry>
+
+<!--Stallion Pregnancy Barks-->
+<!--Gravid Barks-->
+<entry id="str_bark_stress_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Haaa... meus instintos femininos estão tão fortes, será que estou grávida...?{colour_end}]]></entry>
+<entry id="str_bark_stress_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Mmm, minha barriga parece um pouco inchada... e sinto que não é só de porra dessa vez...{colour_end}]]></entry>
+<entry id="str_bark_stress_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Com licença, mas meus peitos parecem maiores pra vocês?{colour_end}]]></entry>
+<entry id="str_bark_stress_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Podemos parar um momento? Preciso mesmo fazer xixi.{colour_end}]]></entry>
+<entry id="str_bark_stress_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Com licença, preciso ir ao banheiro da dama.... Sim, droga! Preciso ir DE NOVO!{colour_end}]]></entry>
+<entry id="str_bark_stress_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Talvez eu seja a mãe de algum garanhão...{colour_end}]]></entry>
+<entry id="str_bark_stress_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut]Minha barriga cresceu bastante, né?{colour_end}]]></entry>
+
+<!--Move Barks-->
+<entry id="str_change_pos_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut]Minha boceta está estranhamente sensível ultimamente... preciso trocar de posição um momento...{colour_end}]]></entry>
+<entry id="str_change_pos_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut]Meu corpo está tão quente... pega esse pau no meu lugar, pode ser?{colour_end}]]></entry>
+<entry id="str_change_pos_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Pega esse pra mim, pode ser? Preciso respirar.{colour_end}]]></entry>
+<entry id="str_change_pos_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Este..mmph.."peso extra" torna cavalgar..mmmnngh..paus bem difícil.{colour_end}]]></entry>
+
+<!--Ignore Command Barks-->
+<entry id="str_ignore_command_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut]Normalmente faria. Mas meu corpo dói de formas estranhas.{colour_end}]]></entry>
+<entry id="str_ignore_command_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Haaa... desculpa, mas sinto que faria xixi se fizesse isso.{colour_end}]]></entry>
+<entry id="str_ignore_command_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Desculpa, tenho me sentido bem cansada ultimamente...{colour_end}]]></entry>
+
+<!--Attack Friendly Barks-->
+<entry id="str_attack_friendly_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}TOMA ISSO sua porca nojenta!...err, desculpa... não estou me sentindo eu mesma ultimamente...{colour_end}]]></entry>
+<entry id="str_attack_friendly_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Como dizem... um cavalo no útero vale por DOIS na boceta!{colour_end}]]></entry>
+<entry id="str_attack_friendly_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Oh como minha barriga inchada é boa, deixa eu compartilhar esse prazer.{colour_end}]]></entry>
+
+<!--Block Move Barks-->
+<entry id="str_block_move_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut]Não me façam fazer isso, estou tão cansada pra caramba!{colour_end}]]></entry>
+<entry id="str_block_move_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Nnnghh... tonta... não consigo me mexer...{colour_end}]]></entry>
+<entry id="str_block_move_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Ahhn... desculpa, mas senti um nó paralisante na barriga...{colour_end}]]></entry>
+
+<!--Block Heal Barks-->
+<entry id="str_block_heal_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Por favor, chega dessa 'bruxaria'. Está me dando náusea.{colour_end}]]></entry>
+<entry id="str_block_heal_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Isso só piora minha dor de cabeça. Então prefiro não.{colour_end}]]></entry>
+
+<!--Ally gets hit Barks-->
+<entry id="str_comment_ally_hit_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Oooh... por que ver esse creampie é muito mais excitante agora?{colour_end}]]></entry>
+<entry id="str_comment_ally_hit_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Ahhhnn... será que ela vai ficar grávida...?{colour_end}]]></entry>
+<entry id="str_comment_ally_hit_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Se essa porra pegar, talvez eu possa dar umas dicas.{colour_end}]]></entry>
+
+<!--Trap Triggered Barks-->
+<entry id="str_comment_trap_triggered_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut]Você é mesmo burra, né, vadia?{colour_end}]]></entry>
+<entry id="str_comment_trap_triggered_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Cuidado, ouvi dizer que cobrem essas com baldes de porra misturada. Não queremos um bastardo agora, né?{colour_end}]]></entry>
+
+<!--Curio Interaction Barks-->
+<entry id="str_comment_curio_interaction_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut]Posso dar uma chance nisso? Nada me satisfaz tanto quanto aquela besta que me violou tão bem...{colour_end}]]></entry>
+<entry id="str_comment_curio_interaction_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Vai usar isso? Minha boceta está cansada de brinquedos sexuais convencionais...{colour_end}]]></entry>
+
+<!--Camping Barks-->
+<!--Block Meal Barks-->
+<entry id="str_block_camping_meal_interaction_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut]Estranhamente, não tenho desejo por porra fresca. Mas aceitaria um sorvete de porra com sabor.{colour_end}]]></entry>
+<entry id="str_block_camping_meal_interaction_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Desculpa, mas isso parece sêmen de besta pra você?!{colour_end}]]></entry>
+<entry id="str_block_camping_meal_interaction_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Eu poderia engolir uma vadia por um pouco de jizz de cavalo agora.{colour_end}]]></entry>
+<entry id="str_block_camping_meal_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Estranhamente, não tenho desejo por porra fresca. Mas aceitaria um sorvete de porra com sabor.{colour_end}]]></entry>
+<entry id="str_block_camping_meal_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Desculpa, mas isso parece sêmen de besta pra você?!{colour_end}]]></entry>
+<entry id="str_block_camping_meal_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Eu poderia engolir uma vadia por um pouco de jizz de cavalo agora.{colour_end}]]></entry>
+
+<!--For some reason this one is called during camping-->
+<entry id="str_change_pos_fwd_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Minha barriga está tão pesada...{colour_end}]]></entry>
+<entry id="str_change_pos_fwd_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Coloque a mão aqui. Sente o potro chutar..?{colour_end}]]></entry>
+<entry id="str_change_pos_fwd_ll_stallion_pregnancy_gravid"><![CDATA[{colour_start|slut}Minha barriga nunca esteve tão cheia...{colour_end}]]></entry>
+
+<!--Labour Barks-->
+<!--Stress Barks-->
+<entry id="str_bark_stress_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut]Minhas contrações não param! Esse potro vai me transformar numa bagunça orgásmica!{colour_end}]]></entry>
+<entry id="str_bark_stress_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Sinto que v-aaaHHhhh... recuem, não consigo HNNNnn... dar à luz cercada por tantos paus grossos.{colour_end}]]></entry>
+<entry id="str_bark_stress_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Por favor, minha bolsa não vai aguentar muito tempo assim...{colour_end}]]></entry>
+    <entry id="str_bark_stress_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Eu espero que esse peso extra que eu carrego seja um garanhão de verdade!{colour_end}]]></entry>
+  <entry id="str_bark_stress_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Mal posso esperar pra sentir cada centímetro desse potro saindo da minha buceta!{colour_end}]]></entry>
+  <!--Ignore Command Barks-->
+  <entry id="str_ignore_command_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}As pernas tremendo... mal consigo ficar de pé...{colour_end}]]></entry>
+  <entry id="str_ignore_command_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}....GAH!{colour_end}]]></entry>
+  <entry id="str_ignore_command_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Eu sinto que vou t-hnnNNGH!{colour_end}]]></entry>
+  <entry id="str_ignore_command_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}N-não! Isso não seria saudável pro meu potro!{colour_end}]]></entry>
+  <entry id="str_ignore_command_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Eu não posso fazer isso. Preciso guardar minha energia pro parto.{colour_end}]]></entry>
+  <!--Attack Self Barks-->
+  <entry id="str_attack_self_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Guhhh...{colour_end}]]></entry>
+  <entry id="str_attack_self_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}FFF...UCK!{colour_end}]]></entry>
+  <entry id="str_attack_self_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}HuUUFff...{colour_end}]]></entry>
+  <entry id="str_attack_self_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}(respiração ofegante){colour_end}]]></entry>
+  <!--Block Move Barks-->
+  <entry id="str_block_move_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Minhas pernas estão n-ahhhh, tão pesadas...{colour_end}]]></entry>
+  <entry id="str_block_move_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Eu não con-GAH!...me mexer...{colour_end}]]></entry>
+  <entry id="str_block_move_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}De jeito nenhum... eu não consigo... o potro acabou de chutar minha bexiga.{colour_end}]]></entry>
+  <entry id="str_block_move_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Eu me recuso a arrastar minha bunda grávida até lá!{colour_end}]]></entry>
+  <entry id="str_block_move_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Hnnnn...{colour_end}]]></entry>
+  <entry id="str_block_move_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}O único lugar pra onde deveríamos ir... é de volta pra Ala de Parto...!{colour_end}]]></entry>
+  <!--Block Heal-->
+  <entry id="str_block_heal_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}De novo não! Isso desfaz o-OHhhh!{colour_end}]]></entry>
+  <entry id="str_block_heal_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Por favor, tira isso de perto de mim, isso n-AAhhh...não ajuda.{colour_end}]]></entry>
+  <entry id="str_block_heal_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}VOCÊS NÃO ESTÃO VENDO QUE ESTOU PRESTES A DAR À LUZ AQUI?!{colour_end}]]></entry>
+  <!--Curio Interaction Barks-->
+  <entry id="str_comment_curio_interaction_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Eu estou literalmente À BEIRA de dar à luz e vocês estão caçando BRINQUEDOS SEXUAIS!?{colour_end}]]></entry>
+  <entry id="str_comment_curio_interaction_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Para de remexer nesses tubos de porra descartados, eu preciso ir pra Ala de Parto!{colour_end}]]></entry>
+  <entry id="str_comment_curio_interaction_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Esses atrasos não estão ajudando.{colour_end}]]></entry>
+  <!--Refuse to Eat Barks-->
+  <entry id="str_block_camping_meal_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Eu não posso ficar engolindo litros de porra agora...{colour_end}]]></entry>
+  <entry id="str_block_camping_meal_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Você espera que eu engula calmamente um copo cheio de sêmen num momento desses?{colour_end}]]></entry>
+  <entry id="str_block_camping_meal_ll_stallion_pregnancy_in_labour"><![CDATA[{colour_start|slut}Relaxar?! Você seriamente espera que eu beba isso e RELAXE?!{colour_end}]]></entry>
+  <!--Non-Stage Pregnancies-->
+  <!--Knothound Litter-->
+  <entry id="str_quirk_name_knothound_litter"><![CDATA[Ninhada de Cão-de-Nó]]></entry>
+  <entry id="str_block_combat_retreat_knothound_litter"><![CDATA[Hnnngh... não consigo me mexer... parece que vou dar à luz...]]></entry>
+  <entry id="str_comment_self_hit_knothound_litter"><![CDATA[OoooOoOoh! Esses filhotes parecem tããão bons saindooo~]]></entry>
+  <entry id="str_comment_self_hit_knothound_litter"><![CDATA[Oooh... minha buceta está esguichando tanto por causa do parto!]]></entry>
+  <entry id="str_comment_self_missed_knothound_litter"><![CDATA[Haaa... minha buceta não aguenta mais... vou gozar dando à luz~!]]></entry>
+  <entry id="str_ignore_command_knothound_litter"><![CDATA[Haaa... minha buceta não aguenta mais... vou gozar dando à luz~!]]></entry>
+  <entry id="str_block_move_knothound_litter"><![CDATA[Hnnngh... não consigo me mexer... parece que vou dar à luz...]]></entry>
+  <!--Vore Wyrm Eggs-->
+  <entry id="str_quirk_name_ll_wyrm_eggs"><![CDATA[Ovos de Dragão Devorador]]></entry>
+  <!--Snail Pregnancies-->
+  <entry id="str_quirk_name_ll_snail_pregnancy_1"><![CDATA[Ovos Pesados de Lesma]]></entry>
+  <entry id="str_quirk_name_ll_snail_pregnancy_2"><![CDATA[Ovos Viscosos de Lesma]]></entry>
+  <entry id="str_quirk_name_ll_snail_pregnancy_3"><![CDATA[Ovos Ardentes de Lesma]]></entry>
+  <!--Mimic Pregnancies-->
+  <entry id="str_quirk_name_ll_mimic_tongue_pregnancy"><![CDATA[{colour_start|mimic}Cio Forçado{colour_end}]]></entry>
+  <entry id="str_quirk_description_ll_mimic_tongue_pregnancy"><![CDATA[A saliva do Mimic fez algo com o útero dela, e agora ela se sente mais sensível e fértil do que nunca...]]></entry>
+  <entry id="str_quirk_name_ll_mimic_tentacle_pregnancy"><![CDATA[Ovos de Mimic]]></entry>
+  <!--Slime Pregnancies-->
+  <entry id="str_quirk_name_ll_slime_pregnancy"><![CDATA[Implantação de Slime]]></entry>
+  <entry id="str_quirk_description_ll_slime_pregnancy"><![CDATA[A barriga dela incha enquanto seu útero gesta slimes que escorrem ansiosamente de sua buceta escancarada.]]></entry>
+  <entry id="str_comment_self_hit_ll_slime_pregnancy"><![CDATA[Nnngh! Esse slime parece tããão bom saindooo~]]></entry>
+  <entry id="str_comment_self_hit_ll_slime_pregnancy"><![CDATA[Haaa... minha buceta está esguichando tanto por causa do parto!]]></entry>
+  <entry id="str_comment_self_missed_ll_slime_pregnancy"><![CDATA[Haaa... minha buceta não aguenta mais... vou gozar dando à luz~!]]></entry>
+  <entry id="str_ignore_command_ll_slime_pregnancy"><![CDATA[Haaa... minha buceta está esguichando tanto por causa do parto!]]></entry>
+  <entry id="str_ignore_command_ll_slime_pregnancy"><![CDATA[Haaa... minha buceta não aguenta mais... vou gozar dando à luz~!]]></entry>
+  <entry id="str_attack_friendly_ll_slime_pregnancy"><![CDATA[Hnn-! Fica longe, eu estou dando à luz!]]></entry>
+  <entry id="str_attack_friendly_ll_slime_pregnancy"><![CDATA[Nnhg-! Se afasta, eu estou prestes a dar à luz!]]></entry>
+  <entry id="str_block_move_ll_slime_pregnancy"><![CDATA[Oooh... eu não deveria me mexer... minha buceta está pingando slime pra todo lado...]]></entry>
+  <entry id="str_block_combat_retreat_ll_slime_pregnancy"><![CDATA[Hnnngh... não consigo me mexer... parece que vou dar à luz...]]></entry>
+  <!--Cursed Child-->
+  <entry id="str_quirk_name_ll_cursed_child"><![CDATA[{colour_start|living_armor}Aberração Infernal{colour_end}]]></entry>
+  <entry id="str_quirk_description_ll_cursed_child"><![CDATA[Algo perverso e lascivo espreita.]]></entry>
+  <!--Spider Pregnancy-->
+  <entry id="str_quirk_name_scurvy"><![CDATA[Ovos de Aracnídeo]]></entry>
+  <entry id="str_quirk_name_ll_spider_pregnancy"><![CDATA[Ovos de Aracnídeo]]></entry>
+  <entry id="str_quirk_description_ll_spider_pregnancy"><![CDATA[O cheiro de feromônios de aranha emanando de sua intimidade é inebriante...]]></entry>
+  <entry id="str_inventory_title_estatell_spider_eggs"><![CDATA[Ninhada de Aranha]]></entry>
+  <entry id="str_inventory_description_estatell_spider_eggs"><![CDATA[Cobertos por fluidos viscosos, os ovos parecem pulsar com vida.]]></entry>
+  <entry id="str_comment_self_hit_ll_spider_pregnancy"><![CDATA[Nnngh! Esses ovos parecem tão bons deslizando pra fora da minha buceta~]]></entry>
+  <entry id="str_comment_self_hit_ll_spider_pregnancy"><![CDATA[Nyaa! Esses ovos são tão irregulares saindo... está me enlouquecendo~]]></entry>
+  <entry id="str_comment_self_missed_ll_spider_pregnancy"><![CDATA[Haaa... minha buceta não aguenta mais... vou gozar dando à luz~!]]></entry>
+  <entry id="str_comment_self_missed_ll_spider_pregnancy"><![CDATA[Nnngh... se você tentar me foder assim... eu vou dar à luz!]]></entry>
+  <entry id="str_ignore_command_ll_spider_pregnancy"><![CDATA[Haaa... minha buceta não aguenta mais... vou gozar dando à luz~!]]></entry>
+  <entry id="str_block_move_ll_spider_pregnancy"><![CDATA[Nnnghh...Eu sinto os ovos... se mexendo dentro...]]></entry>
+  <entry id="str_block_combat_retreat_ll_spider_pregnancy"><![CDATA[Hnnngh... não consigo me mexer... parece que vou dar à luz...]]></entry>
+  <!--Curio Interaction-->
+  <entry id="str_curio_cosmic_spiderweb_ll_spider_eggs_summon_summon_mash_ll_spider_eggs"><![CDATA[Uma incubadora parece interessada em um novo hospedeiro.]]></entry>
+  <!--Fungal Pregnancy-->
+  <entry id="str_quirk_name_ll_fungal_pregnancy"><![CDATA[Oósporo Fúngico]]></entry>
+  <entry id="str_monstername_ll_lustshroom_A"><![CDATA[Cogumelo do Desejo Adolescente]]></entry>
+  <entry id="enemy_type_name_ll_shroom_baby"><![CDATA[Prole de Cogumelo do Desejo]]></entry>
+  <entry id="buff_stat_tooltip_disable_combat_skill_attribute_stress"><![CDATA[Alívio de Tesão Bloqueado!]]></entry>
+  <entry id="str_comment_self_hit_ll_fungal_pregnancy"><![CDATA[Haaa! Esse cogumelo tem tanto formato de picaaa~]]></entry>
+  <entry id="str_comment_self_hit_ll_fungal_pregnancy"><![CDATA[Mmmm... a cabeça desse cogumelo parece tão boa deslizando pra fora da minha bucetinhaaa~!]]></entry>
+  <entry id="str_comment_self_missed_ll_fungal_pregnancy"><![CDATA[Haaa... minha buceta não aguenta mais... vou gozar dando à luz~!]]></entry>
+  <entry id="str_comment_self_missed_ll_fungal_pregnancy"><![CDATA[Nnngh... se você continuar... me fodendo assim...vou dar à luz!]]></entry>
+  <entry id="str_block_move_ll_fungal_pregnancy"><![CDATA[Nnnghh...Eu sinto a cabeça do cogumelo... inchando dentro...]]></entry>
+  <entry id="str_block_combat_retreat_ll_fungal_pregnancy"><![CDATA[Hnnngh... não consigo me mexer... parece que vou dar à luz...]]></entry>
+  <entry id="str_ignore_command_ll_fungal_pregnancy"><![CDATA[Nnnghh...Eu sinto a cabeça do cogumelo... inchando dentro...]]></entry>
+  <!--Human Pregnancies-->
+  <!--Knocked Up-->
+  <entry id="str_quirk_name_syphilis"><![CDATA[Grávida]]></entry>
+  <entry id="str_quirk_description_syphilis"><![CDATA[Com tantos homens que gozaram dentro... pode ser de qualquer um.]]></entry>
+  <entry id="str_quirk_name_ll_knocked_up"><![CDATA[Grávida]]></entry>
+  <entry id="str_quirk_description_ll_knocked_up"><![CDATA[Com tantos homens que gozaram dentro... pode ser de qualquer um.]]></entry>
+  <!--Event-->
+  <entry id="str_gambling_add_quirk_ll_knocked_up_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} trouxe mais do que apenas uma boa noite de putaria. Nova Gravidez: {?disease_name}%s]]></entry>
+  <entry id="str_brothel_add_quirk_ll_knocked_up_story"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} {colour_start|notable}{?hero_name}%s{colour_end} trouxe mais do que apenas uma boa noite de putaria. Nova Gravidez: {?disease_name}%s]]></entry>
+  <!--Curio Triggers-->
+  <entry id="trigger_curio_quirk_ll_knocked_up"><![CDATA[Desculpa, mas como mãe solteira grávida... vou precisar mais disso que vocês.]]></entry>
+  <entry id="trigger_curio_quirk_ll_knocked_up"><![CDATA[Eu tenho um filho pra cuidar, afinal...]]></entry>
+  <entry id="trigger_curio_quirk_ll_knocked_up"><![CDATA[Bom... ninguém mais quis assumir a responsabilidade de me engravidar...]]></entry>
+  <!--Combat Triggers-->
+  <entry id="str_heal_self_ll_knocked_up"><![CDATA[Eu faço qualquer coisa pra proteger meu filho... mesmo sem saber quem é o pai...]]></entry>
+  <entry id="str_heal_self_ll_knocked_up"><![CDATA[Nnngh... não! A-ainda não! Preciso encontrar o pai do meu bebê!]]></entry>
+  <entry id="str_heal_self_ll_knocked_up"><![CDATA[Desculpa, mas meu útero já pertence a outra pessoa... na verdade, a várias pessoas...]]></entry>
+  <!--Combat Reactions-->
+  <entry id="str_comment_self_hit_ll_knocked_up"><![CDATA[Ahhnnn... como sua pica bate tão fundo! ... será que você é o pai?]]></entry>
+  <entry id="str_comment_self_hit_ll_knocked_up"><![CDATA[Tudo bem... pode gozar dentro o quanto quiser... eu já estou grávida mesmo~]]></entry>
+  <entry id="str_comment_self_hit_ll_knocked_up"><![CDATA[Aahhh... que mãe irresponsável eu sou... sendo fodida assimmmm~]]></entry>
+  <entry id="str_comment_self_hit_ll_knocked_up"><![CDATA[Mais um creampie não vai fazer diferença... né?]]></entry>
+  <entry id="str_comment_self_hit_ll_knocked_up"><![CDATA[Não precisa ter vergonha... eu já tenho bastante experiência em engravidar...]]></entry>
+  <!--Bandit's Child-->
+  <entry id="str_quirk_name_ll_brigand_baby"><![CDATA[Filho de Bandido]]></entry>
+  <entry id="str_quirk_description_ll_bandit_baby"><![CDATA[Ela foi coberta por um bandido e agora carrega a vergonha de gerar o filho de um criminoso.]]></entry>
+  <!--Goblin Baby-->
+  <entry id="str_quirk_name_ll_goblin_baby"><![CDATA[Prole de Goblin]]></entry>
+  <entry id="str_quirk_description_ll_bandit_baby"><![CDATA[Um goblin gozou dentro dela desprotegida, gerando incontáveis filhotes em seu útero.]]></entry>
+  <!--Eldritch Pregnancies-->
+  <entry id="str_quirk_name_stomach_cramp"><![CDATA[Tentáculos Ejaculadores]]></entry>
+  <entry id="str_quirk_name_ll_ejaculating_tentacles"><![CDATA[Tentáculos Ejaculadores]]></entry>
+  <entry id="str_quirk_description_ll_ejaculating_tentacles"><![CDATA[Às vezes, ela cresce um pênis tentacular grosso que desperta um desejo insaciável...]]></entry>
+  <!--Unholy Pregnancies-->
+  <entry id="str_quirk_name_ll_unholy_embryo"><![CDATA[Embrião Profano]]></entry>
+  <entry id="str_quirk_description_ll_unholy_embryo"><![CDATA[Algo espreita sob a mansão, desejando a prole profana que gesta em seu útero...]]></entry>
+  <!--Zombie Embryo-->
+  <entry id="str_quirk_name_ll_zombie_embryo"><![CDATA[Embrião Zumbi]]></entry>
+  <entry id="str_quirk_description_ll_zombie_embryo"><![CDATA[Algo espreita sob a mansão, desejando a prole profana que gesta em seu útero...]]></entry>
+  <entry id="str_block_combat_retreat_ll_zombie_embryo"><![CDATA[Hnnngh... não consigo me mexer... parece que vou dar à luz...]]></entry>
+  <entry id="str_block_combat_retreat_ll_zombie_embryo"><![CDATA[Haa...Desculpa...mas..mas vai sair a qualquer segundo..!]]></entry>
+  <entry id="str_comment_self_hit_ll_zombie_embryo"><![CDATA[OoooOoOoh! Esses vermes parecem tão irregulares saindoooo~!!!]]></entry>
+  <entry id="str_comment_self_hit_ll_zombie_embryo"><![CDATA[Oooh... minha buceta está esguichando tanto por causa do parto!]]></entry>
+  <entry id="str_comment_self_hit_ll_zombie_embryo"><![CDATA[Haaa... tira o pênis, eu estou prestes a dar à luz!]]></entry>
+  <entry id="str_comment_self_missed_ll_zombie_embryo"><![CDATA[Haaa... minha buceta não aguenta mais... vou gozar dando à luz~!]]></entry>
+  <entry id="str_comment_self_missed_ll_zombie_embryo"><![CDATA[Nnnghh...Não acredito que vou dar à luz num lugar tão imundo!]]></entry>
+  <entry id="str_ignore_command_ll_zombie_embryo"><![CDATA[Haaa... minha buceta não aguenta mais... vou gozar dando à luz~!]]></entry>
+  <entry id="str_ignore_command_ll_zombie_embryo"><![CDATA[Nnnghh...Não acredito que vou dar à luz num lugar tão imundo!]]></entry>
+  <entry id="str_attack_friendly_ll_zombie_embryo"><![CDATA[Hnn-! Fica longe, eu estou dando à luz!]]></entry>
+  <entry id="str_attack_friendly_ll_zombie_embryo"><![CDATA[Nnhg-! Se afasta, eu estou prestes a dar à luz!]]></entry>
+  <entry id="str_block_move_ll_zombie_embryo"><![CDATA[Hnnngh... não consigo me mexer... parece que vou dar à luz...]]></entry>
+</language>
+</root>

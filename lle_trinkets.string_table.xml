@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+
+<language id="portuguese">
+
+<entry id="trinket_hero_class_requirement_format"><![CDATA[{colour_start|specificclass}[Apenas %s]{colour_end}]]></entry>
+    <entry id="trinket_hero_class_requirement_seperator"><![CDATA[ou]]></entry>
+    <entry id="trinket_rarity_ancestral"><![CDATA[Ancestral]]></entry>
+    <entry id="trinket_rarity_ancestral_shambler"><![CDATA[Ancestral]]></entry>
+    <entry id="trinket_rarity_collector"><![CDATA[Muito Raro]]></entry>
+    <entry id="trinket_rarity_common"><![CDATA[Comum]]></entry>
+    <entry id="trinket_rarity_courtier"><![CDATA[Muito Raro]]></entry>
+    <entry id="trinket_rarity_crow"><![CDATA[Gritador]]></entry>
+    <entry id="trinket_rarity_darkest_dungeon"><![CDATA[Toca Mais Libidinosa]]></entry>
+    <entry id="trinket_rarity_kickstarter"><![CDATA[Kickstarter]]></entry>
+    <entry id="trinket_rarity_madman"><![CDATA[Muito Raro]]></entry>
+    <entry id="trinket_rarity_rare"><![CDATA[Raro]]></entry>
+    <entry id="trinket_rarity_trophy"><![CDATA[Troféu]]></entry>
+    <entry id="trinket_rarity_uncommon"><![CDATA[Incomum]]></entry>
+    <entry id="trinket_rarity_very_common"><![CDATA[Comum]]></entry>
+    <entry id="trinket_rarity_very_rare"><![CDATA[Muito Raro]]></entry>
+
+	<entry id="str_inventory_title_trinket_unlockdd_trinket"><![CDATA[Talismã do Esperma]]></entry>
+    <entry id="str_inventory_title_trinketaccuracy_stone"><![CDATA[Pedra de Precisão]]></entry>
+    <entry id="str_inventory_title_trinketagile_talon"><![CDATA[Garra de Agilidade]]></entry>
+    <entry id="str_inventory_title_trinketagility_whistle"><![CDATA[Apito de Agilidade]]></entry>
+    <entry id="str_inventory_title_trinketancestors_bottle"><![CDATA[Garrafa da Ancestral]]></entry>
+    <entry id="str_inventory_title_trinketancestors_candle"><![CDATA[Vela da Ancestral]]></entry>
+    <entry id="str_inventory_title_trinketancestors_coat"><![CDATA[Casaco da Ancestral]]></entry>
+    <entry id="str_inventory_title_trinketancestors_handkerchief"><![CDATA[Lenço da Ancestral]]></entry>
+    <entry id="str_inventory_title_trinketancestors_lantern"><![CDATA[Lanterna da Ancestral]]></entry>
+    <entry id="str_inventory_title_trinketancestors_map"><![CDATA[Mapa da Ancestral]]></entry>
+    <entry id="str_inventory_title_trinketancestors_moustache_cream"><![CDATA[Creme de Barbear da Ancestral]]></entry>
+    <entry id="str_inventory_title_trinketancestors_musket_ball"><![CDATA[Bola de Kegel da Ancestral]]></entry>
+    <entry id="str_inventory_title_trinketancestors_pen"><![CDATA[Caneta da Ancestral]]></entry>
+    <entry id="str_inventory_title_trinketancestors_pistol"><![CDATA[Penetrador da Ancestral]]></entry>
+    <entry id="str_inventory_title_trinketancestors_portrait"><![CDATA[Retrato da Ancestral]]></entry>
+    <entry id="str_inventory_title_trinketancestors_scroll"><![CDATA[Pergaminho da Ancestral]]></entry>
+    <entry id="str_inventory_title_trinketancestors_shovel"><![CDATA[Pá da Ancestral]]></entry>
+    <entry id="str_inventory_title_trinketancestors_signet_ring"><![CDATA[Anel de Sinete da Ancestral]]></entry>
+    <entry id="str_inventory_title_trinketancestors_tentacle_idol"><![CDATA[Ídolo de Tentáculo da Ancestral]]></entry>
+    <entry id="str_inventory_title_trinketantiq_1"><![CDATA[Saco de Bolinhas de Gude]]></entry>
+    <entry id="str_inventory_title_trinketantiq_2"><![CDATA[Medalhão de Sangue]]></entry>
+    <entry id="str_inventory_title_trinketantiq_3"><![CDATA[Ídolo de Carapaça]]></entry>
+    <entry id="str_inventory_title_trinketantiq_4"><![CDATA[Florim Rápido]]></entry>
+    <entry id="str_inventory_title_trinketantiq_5"><![CDATA[Vela da Vida]]></entry>
+    <entry id="str_inventory_title_trinketarchers_ring"><![CDATA[Anel do Arqueiro]]></entry>
+    <entry id="str_inventory_title_trinketbeast_slayers_ring"><![CDATA[Anel do Criador de Bestas]]></entry>
+    <entry id="str_inventory_title_trinketberserk_charm"><![CDATA[Amuleto Berserk]]></entry>
+    <entry id="str_inventory_title_trinketberserk_mask"><![CDATA[Máscara Berserk]]></entry>
+    <entry id="str_inventory_title_trinketblasphemous_vial"><![CDATA[Frasco Blasfemo]]></entry>
+    <entry id="str_inventory_title_trinketbleed_amulet"><![CDATA[Amuleto de Sangramento]]></entry>
+    <entry id="str_inventory_title_trinketbleed_charm"><![CDATA[Amuleto de Sangramento]]></entry>
+    <entry id="str_inventory_title_trinketbleed_stone"><![CDATA[Pedra de Sangramento]]></entry>
+    <entry id="str_inventory_title_trinketbleeding_pendant"><![CDATA[Pingente Sangrento]]></entry>
+    <entry id="str_inventory_title_trinketblight_amulet"><![CDATA[Amuleto de Peste]]></entry>
+    <entry id="str_inventory_title_trinketblight_charm"><![CDATA[Amuleto de Peste]]></entry>
+    <entry id="str_inventory_title_trinketblight_stone"><![CDATA[Pedra de Peste]]></entry>
+    <entry id="str_inventory_title_trinketblood_charm"><![CDATA[Amuleto de Sangue]]></entry>
+    <entry id="str_inventory_title_trinketbloodied_fetish"><![CDATA[Fetiche Ensanguentado]]></entry>
+    <entry id="str_inventory_title_trinketbloodthirst_ring"><![CDATA[Anel de Sede de Sangue]]></entry>
+    <entry id="str_inventory_title_trinketbloody_dice"><![CDATA[Dados Sangrentos]]></entry>
+    <entry id="str_inventory_title_trinketbloody_herb"><![CDATA[Erva Sangrenta]]></entry>
+    <entry id="str_inventory_title_trinketbook_of_constitution"><![CDATA[Livro da Constituição]]></entry>
+    <entry id="str_inventory_title_trinketbook_of_holiness"><![CDATA[Livro da Santidade]]></entry>
+    <entry id="str_inventory_title_trinketbook_of_holy_healing"><![CDATA[Tomo de Cura Sagrada]]></entry>
+    <entry id="str_inventory_title_trinketbook_of_intuition"><![CDATA[Livro da Intuição]]></entry>
+    <entry id="str_inventory_title_trinketbook_of_rage"><![CDATA[Livro da Fúria]]></entry>
+    <entry id="str_inventory_title_trinketbook_of_relaxation"><![CDATA[Livro do Relaxamento]]></entry>
+    <entry id="str_inventory_title_trinketbook_of_sanity"><![CDATA[Livro da Sanidade]]></entry>
+    <entry id="str_inventory_title_trinketboss_cannon"><![CDATA[Fósforo do Artilheiro]]></entry>
+    <entry id="str_inventory_title_trinketboss_crew"><![CDATA[Sino da Tripulação]]></entry>
+    <entry id="str_inventory_title_trinketboss_flesh"><![CDATA[Coração da Carne]]></entry>
+    <entry id="str_inventory_title_trinketboss_hag"><![CDATA[Concoção da Rainha]]></entry>
+    <entry id="str_inventory_title_trinketboss_necromancer"><![CDATA[Colar do Necromante]]></entry>
+    <entry id="str_inventory_title_trinketboss_prophet"><![CDATA[Olho do Profeta]]></entry>
+    <entry id="str_inventory_title_trinketboss_siren"><![CDATA[Concha da Sereia]]></entry>
+    <entry id="str_inventory_title_trinketboss_tassle"><![CDATA[Borla de Vvulf]]></entry>
+    <entry id="str_inventory_title_trinketboss_wilbur"><![CDATA[Bandeira de Wilbur]]></entry>
+    <entry id="str_inventory_title_trinketbrawlers_gloves"><![CDATA[Luvas do Brigão]]></entry>
+    <entry id="str_inventory_title_trinketbright_tambourine"><![CDATA[Pandeiro Brilhante]]></entry>
+    <entry id="str_inventory_title_trinketbulls_eye_bandana"><![CDATA[Bandana Olho de Boi]]></entry>
+    <entry id="str_inventory_title_trinketbulls_eye_hat"><![CDATA[Chapéu Olho de Boi]]></entry>
+    <entry id="str_inventory_title_trinketcalming_crystal"><![CDATA[Cristal Calmante]]></entry>
+    <entry id="str_inventory_title_trinketcamouflage_cloak"><![CDATA[Manto de Camuflagem]]></entry>
+    <entry id="str_inventory_title_trinketcampers_helmet"><![CDATA[Capacete do Campista]]></entry>
+    <entry id="str_inventory_title_trinketcannon_5"><![CDATA[Acendedor de Pavio do Bandido]]></entry>
+    <entry id="str_inventory_title_trinketcaution_cloak"><![CDATA[Manto de Cautela]]></entry>
+    <entry id="str_inventory_title_trinketchirurgeons_charm"><![CDATA[Amuleto do Cirurgião]]></entry>
+    <entry id="str_inventory_title_trinketcleansing_crystal"><![CDATA[Cristal Purificador]]></entry>
+    <entry id="str_inventory_title_trinketcleansing_eyepatch"><![CDATA[Tapa-Olho Purificador]]></entry>
+    <entry id="str_inventory_title_trinketcollector_1"><![CDATA[Cabeça de Dismas]]></entry>
+    <entry id="str_inventory_title_trinketcollector_2"><![CDATA[Cabeça de Barristan]]></entry>
+    <entry id="str_inventory_title_trinketcollector_3"><![CDATA[Cabeça de Junia]]></entry>
+    <entry id="str_inventory_title_trinketcommanders_orders"><![CDATA[Ordens do Comandante]]></entry>
+    <entry id="str_inventory_title_trinketcrest_of_1100"><![CDATA[Brasão dos 1100]]></entry>
+    <entry id="str_inventory_title_trinketcrest_of_the_1100"><![CDATA[Brasão dos 1100]]></entry>
+    <entry id="str_inventory_title_trinketcrew_5"><![CDATA[Sino da Tripulação]]></entry>
+    <entry id="str_inventory_title_trinketcritical_dice"><![CDATA[Dados Críticos]]></entry>
+    <entry id="str_inventory_title_trinketcritical_stone"><![CDATA[Pedra Crítica]]></entry>
+    <entry id="str_inventory_title_trinketcrow_eye"><![CDATA[Olho de Corvo Distendido]]></entry>
+    <entry id="str_inventory_title_trinketcrow_tailfeather"><![CDATA[Pena de Cauda Troca]]></entry>
+    <entry id="str_inventory_title_trinketcrow_talon"><![CDATA[Garra Calosa]]></entry>
+    <entry id="str_inventory_title_trinketcrow_wingfeather"><![CDATA[Pena de Asa Troca]]></entry>
+    <entry id="str_inventory_title_trinketcudgel_weight"><![CDATA[Peso de Porrete]]></entry>
+    <entry id="str_inventory_title_trinketcursed_buckle"><![CDATA[Fivela Forte]]></entry>
+    <entry id="str_inventory_title_trinketcursed_incense"><![CDATA[Incensos Amaldiçoados]]></entry>
+    <entry id="str_inventory_title_trinketdamage_stone"><![CDATA[Pedra de Dano]]></entry>
+    <entry id="str_inventory_title_trinketdark_bracer"><![CDATA[Braçadeira Escura]]></entry>
+    <entry id="str_inventory_title_trinketdark_crown"><![CDATA[Coroa Escura]]></entry>
+    <entry id="str_inventory_title_trinketdark_tambourine"><![CDATA[Pandeiro Escuro]]></entry>
+    <entry id="str_inventory_title_trinketdazzling_charm"><![CDATA[Amuleto Ofuscante]]></entry>
+    <entry id="str_inventory_title_trinketdd_trinket"><![CDATA[Talismã do Esperma]]></entry>
+    <entry id="str_inventory_title_trinketdebuff_amulet"><![CDATA[Amuleto de Debuff]]></entry>
+    <entry id="str_inventory_title_trinketdebuff_charm"><![CDATA[Amuleto de Debuff]]></entry>
+    <entry id="str_inventory_title_trinketdebuff_stone"><![CDATA[Pedra de Debuff]]></entry>
+    <entry id="str_inventory_title_trinketdefenders_seal"><![CDATA[Selo do Defensor]]></entry>
+    <entry id="str_inventory_title_trinketdemons_cauldron"><![CDATA[Caldeirão do Demônio]]></entry>
+    <entry id="str_inventory_title_trinketdeteriorating_bracer"><![CDATA[Braçadeira Deteriorada]]></entry>
+    <entry id="str_inventory_title_trinketdisease_charm"><![CDATA[Amuleto da Gravidez]]></entry>
+    <entry id="str_inventory_title_trinketdiseased_herb"><![CDATA[Ervas do Estro]]></entry>
+    <entry id="str_inventory_title_trinketdodge_stone"><![CDATA[Pedra de Esquiva]]></entry>
+    <entry id="str_inventory_title_trinketdodgy_sheath"><![CDATA[Bainha Esquiva]]></entry>
+    <entry id="str_inventory_title_trinketdouble_edged_pendant"><![CDATA[Pingente de Dois Gumes]]></entry>
+    <entry id="str_inventory_title_trinketdrifters_buckle"><![CDATA[Fivela do Errante]]></entry>
+    <entry id="str_inventory_title_trinketeldritch_killing_incense"><![CDATA[Incensos de Extermínio Etéreo]]></entry>
+    <entry id="str_inventory_title_trinketeldritch_slayers_ring"><![CDATA[Anel do Exterminador Etéreo]]></entry>
+    <entry id="str_inventory_title_trinketevasion_incense"><![CDATA[Incensos de Evasão]]></entry>
+    <entry id="str_inventory_title_trinketfasting_seal"><![CDATA[Selo do Jejum]]></entry>
+    <entry id="str_inventory_title_trinketfeather_crystal"><![CDATA[Cristal de Pena]]></entry>
+    <entry id="str_inventory_title_trinketflashfire_gunpowder"><![CDATA[Pólvora de Fogo Rápido]]></entry>
+    <entry id="str_inventory_title_trinketflesh_5"><![CDATA[Coração da Carne]]></entry>
+    <entry id="str_inventory_title_trinketfocus_ring"><![CDATA[Anel de Foco]]></entry>
+    <entry id="str_inventory_title_trinketfortunate_armlet"><![CDATA[Braçadeira da Sorte]]></entry>
+    <entry id="str_inventory_title_trinketgamblers_charm"><![CDATA[Amuleto da Privada de Esperma]]></entry>
+    <entry id="str_inventory_title_trinketguardians_shield"><![CDATA[Escudo do Guardião]]></entry>
+    <entry id="str_inventory_title_trinkethag_5"><![CDATA[Concoção da Rainha]]></entry>
+    <entry id="str_inventory_title_trinkethaste_chalice"><![CDATA[Cálice da Pressa]]></entry>
+    <entry id="str_inventory_title_trinkethealing_armlet"><![CDATA[Braçadeira de Cura]]></entry>
+    <entry id="str_inventory_title_trinkethealth_stone"><![CDATA[Pedra de Saúde]]></entry>
+    <entry id="str_inventory_title_trinketheavens_hairpin"><![CDATA[Grampo de Cabelo do Paraíso]]></entry>
+    <entry id="str_inventory_title_trinketheavy_boots"><![CDATA[Botas Pesadas]]></entry>
+    <entry id="str_inventory_title_trinkethells_hairpin"><![CDATA[Grampo de Cabelo do Inferno]]></entry>
+    <entry id="str_inventory_title_trinketheros_ring"><![CDATA[Anel do Herói]]></entry>
+    <entry id="str_inventory_title_trinketholy_orders"><![CDATA[Ordens Sagradas]]></entry>
+    <entry id="str_inventory_title_trinkethunters_talon"><![CDATA[Garra do Caçador]]></entry>
+    <entry id="str_inventory_title_trinketimmunity_mask"><![CDATA[Máscara de Imunidade]]></entry>
+    <entry id="str_inventory_title_trinketknights_crest"><![CDATA[Brasão do Cavaleiro]]></entry>
+    <entry id="str_inventory_title_trinketlegendary_bracer"><![CDATA[Braçadeira Lendária]]></entry>
+    <entry id="str_inventory_title_trinketlife_crystal"><![CDATA[Cristal da Vida]]></entry>
+    <entry id="str_inventory_title_trinketlongevity_eyepatch"><![CDATA[Tapa-Olho da Longevidade]]></entry>
+    <entry id="str_inventory_title_trinketlucky_dice"><![CDATA[Dados da Sorte]]></entry>
+    <entry id="str_inventory_title_trinketlucky_talisman"><![CDATA[Talismã da Sorte]]></entry>
+    <entry id="str_inventory_title_trinketmadman_1"><![CDATA[Caixa de Ária]]></entry>
+    <entry id="str_inventory_title_trinketmadman_2"><![CDATA[Caixa de Abertura]]></entry>
+    <entry id="str_inventory_title_trinketmadman_3"><![CDATA[Caixa de Crescendo]]></entry>
+    <entry id="str_inventory_title_trinketman_slayers_ring"><![CDATA[Anel do Exterminador de Homens]]></entry>
+    <entry id="str_inventory_title_trinketmartyrs_seal"><![CDATA[Selo do Mártir]]></entry>
+    <entry id="str_inventory_title_trinketmedics_boots"><![CDATA[Botas do Médico]]></entry>
+    <entry id="str_inventory_title_trinketmedics_greaves"><![CDATA[Grevas do Médico]]></entry>
+    <entry id="str_inventory_title_trinketmoon_cloak"><![CDATA[Manto da Lua]]></entry>
+    <entry id="str_inventory_title_trinketmoon_ring"><![CDATA[Anel da Lua]]></entry>
+    <entry id="str_inventory_title_trinketmove_amulet"><![CDATA[Amuleto de Movimento]]></entry>
+    <entry id="str_inventory_title_trinketmove_charm"><![CDATA[Amuleto de Movimento]]></entry>
+    <entry id="str_inventory_title_trinketmove_stone"><![CDATA[Pedra de Movimento]]></entry>
+    <entry id="str_inventory_title_trinketnecromancer_5"><![CDATA[Colar do Necromante]]></entry>
+    <entry id="str_inventory_title_trinketpadlock_1"><![CDATA[Cadeado da Paciência]]></entry>
+    <entry id="str_inventory_title_trinketpadlock_2"><![CDATA[Cadeado da Transferência]]></entry>
+    <entry id="str_inventory_title_trinketpadlock_3"><![CDATA[Cadeado de Proteção]]></entry>
+    <entry id="str_inventory_title_trinketpadlock_4"><![CDATA[Cadeado da Fúria]]></entry>
+    <entry id="str_inventory_title_trinketpadlock_5"><![CDATA[Cadeado de Contenção]]></entry>
+    <entry id="str_inventory_title_trinketparalyzers_crest"><![CDATA[Brasão do Paralisador]]></entry>
+    <entry id="str_inventory_title_trinketpoisoned_herb"><![CDATA[Erva Envenenada]]></entry>
+    <entry id="str_inventory_title_trinketpoisoning_buckle"><![CDATA[Fivela do Pistoleiro]]></entry>
+    <entry id="str_inventory_title_trinketprofane_scroll"><![CDATA[Pergaminho Profano]]></entry>
+    <entry id="str_inventory_title_trinketprophet_5"><![CDATA[Olho do Profeta]]></entry>
+    <entry id="str_inventory_title_trinketprotection_stone"><![CDATA[Pedra de Proteção]]></entry>
+    <entry id="str_inventory_title_trinketprotective_collar"><![CDATA[Colar Protetor]]></entry>
+    <entry id="str_inventory_title_trinketquick_draw_charm"><![CDATA[Amuleto de Saque Rápido]]></entry>
+    <entry id="str_inventory_title_trinketquickening_satchel"><![CDATA[Bolsa de Aceleração]]></entry>
+    <entry id="str_inventory_title_trinketraiders_talisman"><![CDATA[Talismã do Invasor]]></entry>
+    <entry id="str_inventory_title_trinketrampart_shield"><![CDATA[Escudo de Muralha]]></entry>
+    <entry id="str_inventory_title_trinketreckless_charm"><![CDATA[Amuleto Imprudente]]></entry>
+    <entry id="str_inventory_title_trinketrecovery_chalice"><![CDATA[Cálice Virtuoso]]></entry>
+    <entry id="str_inventory_title_trinketrecovery_charm"><![CDATA[Amuleto de Recuperação]]></entry>
+    <entry id="str_inventory_title_trinketrotgut_censer"><![CDATA[Incensário de Tripas Podres]]></entry>
+    <entry id="str_inventory_title_trinketsacred_scroll"><![CDATA[Pergaminho Sagrado]]></entry>
+    <entry id="str_inventory_title_trinketsacrificial_cauldron"><![CDATA[Caldeirão Sacrificial]]></entry>
+    <entry id="str_inventory_title_trinketscouting_whistle"><![CDATA[Apito de Exploração]]></entry>
+    <entry id="str_inventory_title_trinketseer_stone"><![CDATA[Pedra do Vidente]]></entry>
+    <entry id="str_inventory_title_trinketseers_satchel"><![CDATA[Bolsa de Peste]]></entry>
+    <entry id="str_inventory_title_trinketselfish_armlet"><![CDATA[Braçadeira da Redenção]]></entry>
+    <entry id="str_inventory_title_trinketselfish_pendant"><![CDATA[Pingente Egoísta]]></entry>
+    <entry id="str_inventory_title_trinketsharpening_sheath"><![CDATA[Bainha de Afiação]]></entry>
+    <entry id="str_inventory_title_trinketshimmering_cloak"><![CDATA[Manto Cintilante]]></entry>
+    <entry id="str_inventory_title_trinketsiren_5"><![CDATA[Concha da Sereia]]></entry>
+    <entry id="str_inventory_title_trinketslippery_boots"><![CDATA[Botas Escorregadias]]></entry>
+    <entry id="str_inventory_title_trinketsly_eyepatch"><![CDATA[Tapa-Olho Astuto]]></entry>
+    <entry id="str_inventory_title_trinketsnake_oil"><![CDATA[Óleo de Cobra]]></entry>
+    <entry id="str_inventory_title_trinketsnipers_ring"><![CDATA[Anel do Atirador]]></entry>
+    <entry id="str_inventory_title_trinketsolar_bracer"><![CDATA[Braçadeira Solar]]></entry>
+    <entry id="str_inventory_title_trinketsolar_crown"><![CDATA[Coroa Solar]]></entry>
+    <entry id="str_inventory_title_trinketspeed_stone"><![CDATA[Pedra de Velocidade]]></entry>
+    <entry id="str_inventory_title_trinketspiked_collar"><![CDATA[Colar Pontudo]]></entry>
+    <entry id="str_inventory_title_trinketsteady_bracer"><![CDATA[Braçadeira Firme]]></entry>
+    <entry id="str_inventory_title_trinketstun_amulet"><![CDATA[Amuleto Orgásmico]]></entry>
+    <entry id="str_inventory_title_trinketstun_charm"><![CDATA[Amuleto de Jato]]></entry>
+    <entry id="str_inventory_title_trinketstun_stone"><![CDATA[Pedra de Jato]]></entry>
+    <entry id="str_inventory_title_trinketstunning_satchel"><![CDATA[Bolsa Enjoativa]]></entry>
+    <entry id="str_inventory_title_trinketsturdy_boots"><![CDATA[Botas Robustas]]></entry>
+    <entry id="str_inventory_title_trinketsturdy_greaves"><![CDATA[Grevas Robustas]]></entry>
+    <entry id="str_inventory_title_trinketsun_cloak"><![CDATA[Manto do Sol]]></entry>
+    <entry id="str_inventory_title_trinketsun_ring"><![CDATA[Anel do Sol]]></entry>
+    <entry id="str_inventory_title_trinketsurgical_glove"><![CDATA[Luvas Cirúrgicas]]></entry>
+    <entry id="str_inventory_title_trinketsurvival_guide"><![CDATA[Guia de Sobrevivência]]></entry>
+    <entry id="str_inventory_title_trinketswift_cloak"><![CDATA[Manto Veloz]]></entry>
+    <entry id="str_inventory_title_trinketswordsmans_crest"><![CDATA[Brasão do Espadachim]]></entry>
+    <entry id="str_inventory_title_trinkettenacity_ring"><![CDATA[Anel de Tenacidade]]></entry>
+    <entry id="str_inventory_title_trinkettough_ring"><![CDATA[Anel Resistente]]></entry>
+    <entry id="str_inventory_title_trinketunholy_slayers_ring"><![CDATA[Anel do Exterminador Profano]]></entry>
+    <entry id="str_inventory_title_trinketunmovable_helmet"><![CDATA[Capacete Imóvel]]></entry>
+    <entry id="str_inventory_title_trinketvengeful_boots"><![CDATA[Botas Vingativas]]></entry>
+    <entry id="str_inventory_title_trinketvengeful_greaves"><![CDATA[Grevas Vingativas]]></entry>
+    <entry id="str_inventory_title_trinketwarriors_bracer"><![CDATA[Braçadeira do Guerreiro]]></entry>
+    <entry id="str_inventory_title_trinketwarriors_cap"><![CDATA[Boné do Guerreiro]]></entry>
+    <entry id="str_inventory_title_trinketwilbur_5"><![CDATA[Bandeira de Wilbur]]></entry>
+    <entry id="str_inventory_title_trinketwitchs_vial"><![CDATA[Frasco da Vadia]]></entry>
+    <entry id="str_inventory_title_trinketworrystone"><![CDATA[Pedra de Preocupação]]></entry>
+    <entry id="str_inventory_title_trinketwounding_helmet"><![CDATA[Capacete Feridor]]></entry>
+    <entry id="str_inventory_title_trinketwrathful_bandana"><![CDATA[Bandana Furiosa]]></entry>
+    <entry id="str_inventory_title_trinketwrathful_hat"><![CDATA[Chapéu Furioso]]></entry>
+    <entry id="str_inventory_title_trinketyouth_chalice"><![CDATA[Cálice da Juventude]]></entry>
+	
+	<entry id="trinket_rarity_ll_foredoomed_rarity"><![CDATA[Uma coisa enlouquecedora de uma realidade mutável...]]></entry>
+	<entry id="str_inventory_title_trinketll_vibrant_tentacle"><![CDATA[Sussurrador Aberrante]]></entry>
+	<entry id="str_inventory_title_trinketll_foredoomed_weakened_tentacle"><![CDATA[Tentáculo Aberrante]]></entry>
+	
+	<entry id="trinket_rarity_ll_slaver_brood"><![CDATA[{colour_start|ll_slaver_queen_color}Helotriz{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_ll_demon_mark"><![CDATA[A Dama tem a {colour_start|ll_slaver_queen_color}Marca da Demônia{colour_end}]]></entry>
+	<entry id="str_inventory_title_trinketll_sister_cuffs"><![CDATA[{colour_start|ll_slaver_queen_color}Algemas de Sua Defesa{colour_end}]]></entry>
+	<entry id="str_inventory_title_trinketll_sister_tattoo"><![CDATA[{colour_start|ll_slaver_queen_color}Emblema de Sua Consanguinidade{colour_end}]]></entry>
+	<entry id="str_inventory_title_trinketll_sister_dress"><![CDATA[{colour_start|ll_slaver_queen_color}Vestido de Sua Servilidade{colour_end}]]></entry>
+	<entry id="str_inventory_title_trinketll_sister_whip"><![CDATA[{colour_start|ll_slaver_queen_color}Proclamação de Sua Dominância{colour_end}]]></entry>
+	<entry id="str_inventory_title_trinketll_horse_dick_dildo"><![CDATA[{colour_start|ll_slaver_queen_color}Mementos de Sua Húbris{colour_end}]]></entry>
+	<entry id="str_inventory_title_trinketll_slaver_pillory"><![CDATA[Pelourinho da Submissa]]></entry>
+	
+	<entry id="str_inventory_title_trinketonahole_spectral"><![CDATA[Onahole Espectral]]></entry>
+	
+	<entry id="trinket_rarity_fallen_slut"><![CDATA[O cajado irradia com uma aura esmagadora de Miasma...]]></entry>
+	<entry id="str_inventory_title_trinketll_sister_staff"><![CDATA[{colour_start|lewd_sister}Sua Bênção Manifesta{colour_end}]]></entry>
+	<entry id="ll_forbidden_scripture"><![CDATA[{colour_start|lewd_sister}Verso ???: Perdida é aquela com ventre desprovido de Sua prole.{colour_end}]]></entry>
+	<entry id="ll_forbidden_scripture"><![CDATA[{colour_start|lewd_sister}Verso ???: A câmara miserável de uma Prioresa existe apenas para nutrir Sua prole.{colour_end}]]></entry>
+	<entry id="ll_forbidden_scripture"><![CDATA[{colour_start|lewd_sister}Verso ???: É o dever miserável de alguém provar a dignidade do corpo para Sua eminência. Ser preenchida com Sua glória, por fim, é ser Salva.{colour_end}]]></entry>
+	<entry id="ll_forbidden_scripture"><![CDATA[{colour_start|lewd_sister}Verso ???: Não se deixe tentar por traidores e pretensos. Subjugue-se apenas à Sua prole.{colour_end}]]></entry>
+	<entry id="ll_forbidden_scripture"><![CDATA[{colour_start|lewd_sister}Verso ???: Amaldiçoada é aquela que abraça a semente de uma demônia em sua câmara miserável.{colour_end}]]></entry>
+	<entry id="ll_forbidden_scripture"><![CDATA[{colour_start|lewd_sister}Verso ???: Todas serão virgens novamente após Sua chegada, e aquelas mais devotadas a hospedar Sua prole serão des-castas pela glória da Besta.{colour_end}]]></entry>
+	<entry id="ll_forbidden_scripture"><![CDATA[{colour_start|lewd_sister}Verso ???: A Prioresa não passa de uma vassala para a Besta. O único propósito de sua câmara miserável é facilitar Sua vinda.{colour_end}]]></entry>
+
+	    <entry id="str_inventory_title_trinketanal_hook"><![CDATA[Isca de "Pesca" da Ancestral]]></entry>
+        <entry id="str_inventory_title_trinketancestress_painting"><![CDATA[Retrato Íntimo]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_ll_ancestress_painting_tooltip"><![CDATA[{colour_start|ll_lustiest}"Memórias de dias passados ​​suavizam a incongruência agora personificada."{colour_end}]]></entry>
+        <entry id="str_inventory_title_trinketancestress_scrawlings"><![CDATA[Bestiário da Ancestral]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_ll_ancestress_scrawlings_tooltip"><![CDATA[{colour_start|ll_lustiest}Algumas páginas parecem mais rígidas do que outras.{colour_end}]]></entry>
+        
+	    <entry id="str_inventory_title_trinketll_foredoomed_weakened_tentacle"><![CDATA[Tentáculo Aberrante]]></entry>
+    <entry id="str_inventory_title_trinketunholy_armor"><![CDATA[Armadura Profana]]></entry>
+    <entry id="str_inventory_title_trinkettentacle_summoner"><![CDATA[Gavinhas do Deus Ancião]]></entry>
+    <entry id="str_inventory_title_trinketegg_laying"><![CDATA[Ventre do Deus Ancião]]></entry>
+        <entry id="str_inventory_title_trinketslime_implanter"><![CDATA[Implantador de Gosma]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_ll_slime_implanter_tooltip"><![CDATA[Quando f*dida, a Dama tem a chance de dar à luz
+      uma gosma implantada que a ajudará na batalha.]]></entry>
+    <entry id="str_monstername_ectoplasm_9"><![CDATA[Filhote de Gosma]]></entry>
+    <entry id="str_monster_skill_ll_slime_kill_self"><![CDATA[Derretendo]]></entry>
+    <entry id="ll_slime_implanter_dialogue"><![CDATA[Aahhnn.. estou dando à luz uma gosma!]]></entry>
+    <entry id="ll_slime_implanter_dialogue"><![CDATA[Oooh! Essa coisa encheu tanto o meu ventre~]]></entry>
+    <entry id="ll_slime_implanter_dialogue"><![CDATA[Haaa~ é tão bom dar à luz uma gosma..]]></entry>
+    
+	        <entry id="str_inventory_title_trinketll_nourishing_sperm"><![CDATA[Esperma Nutritivo]]></entry>
+    <entry id="str_inventory_title_trinketpregnant_belly"><![CDATA[Barriga Cheia de Esperma]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_ll_pregnant_belly_tooltip"><![CDATA[{colour_start|disease}Ao ser f*dida por um inimigo, o esperma
+      fresco deles faz sua barriga crescer.{colour_end}]]></entry>
+    
+	    <entry id="str_inventory_title_trinketcum_funnel"><![CDATA[Funil da Depravação]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_ll_cum_funnel_tooltip"><![CDATA[Sempre que esta mulher é f*dida,
+      ela sente um desejo irresistível de derramar {colour_start|bleed}Esperma{colour_end} em sua boceta.]]></entry>
+        <entry id="ll_cum_funnel_dialogue"><![CDATA[{colour_start|bleed}Haaa~ é tão bom ser preenchida com todo esse esperma~{colour_end}]]></entry>
+    <entry id="ll_cum_funnel_dialogue"><![CDATA[{colour_start|bleed}Mmmm, veja como nosso esperma flui tão facilmente para mim...{colour_end}]]></entry>
+    <entry id="ll_cum_funnel_dialogue"><![CDATA[{colour_start|bleed}Você gosta de ver quanto esperma está enchendo minha boceta imunda?{colour_end}]]></entry>
+    <entry id="ll_cum_funnel_dialogue"><![CDATA[{colour_start|bleed}Mais sêmen para a bocetaaa~{colour_end}]]></entry>
+    <entry id="ll_cum_funnel_dialogue"><![CDATA[{colour_start|bleed}Minha boceta não consegue parar de comer todo esse esperma!{colour_end}]]></entry>
+    <entry id="ll_cum_funnel_dialogue"><![CDATA[{colour_start|bleed}Ooooh... leite de pênis futa é tão bom...{colour_end}]]></entry>
+    <entry id="ll_cum_funnel_dialogue"><![CDATA[{colour_start|bleed}Este esperma que compramos é tão grosso... ela realmente deve ter estado acumulada!{colour_end}]]></entry>
+    <entry id="ll_cum_funnel_dialogue"><![CDATA[{colour_start|bleed}Mmmm, obrigada por comprar tanto esperma para minha boceta!{colour_end}]]></entry>
+    <entry id="ll_cum_funnel_dialogue"><![CDATA[{colour_start|bleed}Haa.. estou cheia de sêmen fresco..{colour_end}]]></entry>
+    <entry id="ll_cum_funnel_dialogue"><![CDATA[{colour_start|bleed}Eu só quero engravidar...{colour_end}]]></entry>
+    <entry id="ll_cum_funnel_dialogue"><![CDATA[{colour_start|bleed}Minha boceta agradece a todos vocês pelo sêmen delicioso~!{colour_end}]]></entry>
+    <entry id="ll_cum_funnel_dialogue"><![CDATA[{colour_start|bleed}Meu ventre está se afogando em sêmen...!{colour_end}]]></entry>
+    <entry id="ll_cum_funnel_dialogue"><![CDATA[{colour_start|bleed}Por favor, derramem em mim!!{colour_end}]]></entry>
+    <entry id="ll_cum_funnel_dialogue"><![CDATA[{colour_start|bleed}Eu sou uma tremenda vadia... pegando todo o nosso esperma e despejando em mim...{colour_end}]]></entry>
+
+        <entry id="str_inventory_title_trinketcock_drunk"><![CDATA[Bênção de Santa Bukakarry]]></entry>
+    <entry id="str_inventory_title_trinketmolested"><![CDATA[Bênção da Irmã Molestina]]></entry>
+    <entry id="str_inventory_title_trinketiron_pony"><![CDATA[Bênção da Irmã Masoquistina]]></entry>
+    <entry id="str_inventory_title_trinkethandmaidens_gift"><![CDATA[Bênção de Santa Palmela]]></entry>
+    <entry id="str_inventory_title_trinketcock_milker"><![CDATA[Bênção de Santa Fellatiana]]></entry>
+        <entry id="str_inventory_title_trinketwooden_pony"><![CDATA[Penitência da Irmã]]></entry>
+            <entry id="str_inventory_title_trinketliving_restraints"><![CDATA[Tentáculos Constritores]]></entry>
+    <entry id="str_inventory_title_trinketliving_mouth_violator"><![CDATA[Tentáculos Mutáveis]]></entry>
+    <entry id="str_inventory_title_trinketliving_panties"><![CDATA[Calcinhas Contorcendo-se]]></entry>
+    <entry id="str_inventory_title_trinketliving_chestpiece"><![CDATA[Peitoral Molestador]]></entry>
+    <entry id="str_inventory_title_trinketliving_tentacle_undies"><![CDATA[Colante Molestador]]></entry>
+    <entry id="str_inventory_title_trinketliving_nipple_rubber"><![CDATA[Arreio Molestador]]></entry>
+    <entry id="str_inventory_title_trinketliving_pussy_rubber"><![CDATA[Tentáculo Provocador de Boceta]]></entry>
+    <entry id="str_inventory_title_trinketliving_breast_milker"><![CDATA[Tentáculo Ordenhador de Seios]]></entry>
+    <entry id="str_inventory_title_trinketliving_gag"><![CDATA[Mordaça Mutável]]></entry>
+    <entry id="str_inventory_title_trinketliving_ass_fucker"><![CDATA[Tentáculo Parasita]]></entry>
+        <entry id="str_inventory_title_trinketliving_barbed_tentacle"><![CDATA[Tentáculo com Barbas]]></entry>
+	
+	<entry id="str_inventory_title_trinketmimic_arm"><![CDATA[Braço da Mímica]]></entry>
+	<entry id="str_inventory_title_trinketmimic_lock"><![CDATA[Cadeado da Mímica]]></entry>
+	<entry id="str_inventory_title_trinketmimic_tentacle"><![CDATA[Tentáculo da Mímica]]></entry>
+	<entry id="str_inventory_title_trinketmimic_tongue"><![CDATA[Língua da Mímica]]></entry>
+	<entry id="str_inventory_title_trinketmimic_saliva"><![CDATA[Saliva da Mímica]]></entry>
+
+        <entry id="str_inventory_title_trinketahegao"><![CDATA[Sede do "Ahegao"]]></entry>
+            <entry id="buff_stat_tooltip_upgrade_discount_ll_ahegao_tooltip"><![CDATA[{colour_start|slut}Com cada inimigo satisfeito, seu poder sexual cresce, mas cuidado...{colour_end}
+	Ganha um bônus ao saciar um inimigo.]]></entry>
+        <entry id="ll_ahegao_trinket_dialogue"><![CDATA[Me dê outro pênis para ordenhar!]]></entry>
+    <entry id="ll_ahegao_trinket_dialogue"><![CDATA[Eu preciso de p*nis~ Eu preciso muito de p*nis~!]]></entry>
+    <entry id="ll_ahegao_trinket_dialogue"><![CDATA[É só isso?! Eu preciso ser f*dida com mais força! Por favor!]]></entry>
+    <entry id="ll_ahegao_trinket_dialogue"><![CDATA[Awwww, você não tem mais nada aí dentro, tem???]]></entry>
+    <entry id="ll_ahegao_trinket_dialogue"><![CDATA[Que pênis patético! Já foi usado! (suspiro)]]></entry>
+    <entry id="str_inventory_title_trinketll_kunoichi_dress"><![CDATA[Traje da Kunoichi]]></entry>
+    <entry id="str_inventory_title_trinketgaped"><![CDATA[Usada & Escancarada]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_ll_gaped_tooltip"><![CDATA[{colour_start|slut}Após muito uso e abuso, seu ânus e boceta só
+      conseguem satisfazer vários homens ao mesmo tempo ou pênis monstruosos.{colour_end}]]></entry>
+
+    <entry id="str_inventory_title_trinketstring_bikini"><![CDATA[Traje da Amorosa]]></entry>
+    <entry id="str_inventory_title_trinketcum_loving"><![CDATA[Marca da Amante de Esperma]]></entry>
+    <entry id="str_inventory_title_trinketanal_vibe"><![CDATA[Vibrador Anal]]></entry>
+    <entry id="str_inventory_title_trinketanal_pumper"><![CDATA[Plugue Anal Inflável]]></entry>
+    <entry id="str_inventory_title_trinketchastity_outfit"><![CDATA[Aprisionamento Frustrante]]></entry>
+    <entry id="str_inventory_title_trinketmonster_dildo"><![CDATA[Dildo de Encaixe Impossível]]></entry>
+    <entry id="str_inventory_title_trinketfuta_cock_milker"><![CDATA[Luva de Ordenha Futa]]></entry>
+    <entry id="str_inventory_title_trinketfucking_machine"><![CDATA[Máquina de F*der]]></entry>
+    <entry id="str_inventory_title_trinketsquirting_pussy"><![CDATA[Jato Incontrolável]]></entry>
+        <entry id="ll_squirting_pussy_trinket_dialogue"><![CDATA[N-não olhe... Eu não consigo parar de jorrar!!!]]></entry>
+    <entry id="ll_squirting_pussy_trinket_dialogue"><![CDATA[É-é bom... Eu estou jorrando tanto...]]></entry>
+    <entry id="ll_squirting_pussy_trinket_dialogue"><![CDATA[Haa... minha boceta safada está jorrando por todos os meus inimigos!]]></entry>
+    <entry id="ll_squirting_pussy_trinket_dialogue"><![CDATA[Nnnghh! Minha boceta não para de ter espasmos... meu suco safado de boceta está sujando tudo!]]></entry>
+    <entry id="ll_squirting_pussy_trinket_dialogue"><![CDATA[Ahhhnnn... é tão bom jorrar por você!]]></entry>
+    <entry id="ll_squirting_pussy_trinket_dialogue"><![CDATA[Mmmnnn... continue me f*dendo assim, eu vou te afogar nos meus fluidos de boceta!]]></entry>
+    <entry id="ll_squirting_pussy_trinket_dialogue"><![CDATA[Haaa... tanto dos meus fluidos imorais...]]></entry>
+    <entry id="ll_squirting_pussy_trinket_dialogue"><![CDATA[Minha boceta estúpida está gozando por toda parte!]]></entry>
+    <entry id="ll_squirting_pussy_trinket_dialogue"><![CDATA[Nnn... ohhhh! Minha boceta não para de gozar!!]]></entry>
+    <entry id="ll_squirting_pussy_trinket_dialogue"><![CDATA[Haaa... meu gozo feminino é tão quente..!]]></entry>
+    <entry id="ll_squirting_pussy_trinket_dialogue"><![CDATA[Mmmm...! Você gosta do gosto do meu j*z de boceta?]]></entry>
+    
+	<entry id="str_inventory_title_trinketvibrator_leg_set"><![CDATA[Vibradores Escondidos]]></entry>
+    <entry id="str_inventory_title_trinketknotted"><![CDATA[Boceta com Nó]]></entry>
+    <entry id="str_inventory_title_trinketused_holes"><![CDATA[Depósito Público de Esperma]]></entry>
+    <entry id="str_inventory_title_trinketpeeing_pussy"><![CDATA[Urina Incontrolável]]></entry>
+    
+	    <entry id="ll_peeing_pussy_trinket_dialogue"><![CDATA[Haaa... minha bocetinha não consegue parar de urinar...]]></entry>
+    <entry id="ll_peeing_pussy_trinket_dialogue"><![CDATA[P-pare de olhar para mim enquanto eu urino!]]></entry>
+    <entry id="ll_peeing_pussy_trinket_dialogue"><![CDATA[Haaa... isso é tão errado... estou sujando meus inimigos com urina!]]></entry>
+    <entry id="ll_peeing_pussy_trinket_dialogue"><![CDATA[Nnnghhh... acabei de sujar seu corpo, não é?]]></entry>
+    <entry id="ll_peeing_pussy_trinket_dialogue"><![CDATA[Mmmm... minha urina parece tão quente saindo...]]></entry>
+    <entry id="ll_peeing_pussy_trinket_dialogue"><![CDATA[Eu consigo gozar só urinando assim...?]]></entry>
+    <entry id="ll_peeing_pussy_trinket_dialogue"><![CDATA[É tão errado... mas urinar enquanto todos estão olhando parece tão erótico...]]></entry>
+    
+	<entry id="str_inventory_title_trinketsuspended_bitch"><![CDATA[Masoquismo da Amarrada]]></entry>
+    <entry id="str_inventory_title_trinketbukkake_victim"><![CDATA[Cegueira de Esperma da Ancestral]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_ll_bukkake_victim_tooltip"><![CDATA[{colour_start|ll_lustiest}No final, tudo o que ela via eram pênis ansiosos.{colour_end}]]></entry>
+
+    <entry id="str_inventory_title_trinketnudist"><![CDATA[Corpo Bimboficado]]></entry>
+
+        <entry id="str_inventory_title_trinketteasing_top"><![CDATA[Top Provocante]]></entry>
+
+    <entry id="str_inventory_title_trinketbody_tats"><![CDATA[Marcações da Ancestral]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_ll_body_tats_tooltip"><![CDATA[{colour_start|ll_lustiest}Ela tomou para si a tarefa de rabiscar muitas degradações
+      imorais em seu corpo nu para receber seus muitos pretendentes.{colour_end}]]></entry>
+        <entry id="ll_body_tats_trinket_dialogue"><![CDATA[{colour_start|ll_lustiest}Isso é realmente tudo que meus pretendentes são capazes?{colour_end}]]></entry>
+    <entry id="ll_body_tats_trinket_dialogue"><![CDATA[{colour_start|ll_lustiest}E outra besta se rendendo aos seus desejos na minha boceta. Vou marcar isso aqui no meu seio.{colour_end}]]></entry>
+    <entry id="ll_body_tats_trinket_dialogue"><![CDATA[{colour_start|ll_lustiest}Oh? Essa contagem? É quantos homens tentaram me engravidar. Você não será o último.{colour_end}]]></entry>
+    <entry id="ll_body_tats_trinket_dialogue"><![CDATA[{colour_start|ll_lustiest}Eu suponho que deveria começar a adicionar gestações não-humanas também.{colour_end}]]></entry>
+    <entry id="ll_body_tats_trinket_dialogue"><![CDATA[{colour_start|ll_lustiest}E você insiste em enfiar seu pênis aí? Eu desenhei instruções claras sobre onde me f*der.{colour_end}]]></entry>
+    <entry id="ll_body_tats_trinket_dialogue"><![CDATA[{colour_start|ll_lustiest}Leia novamente, diz "Ocupação Mínima: 3". Meu ânus sempre pode aguentar mais.{colour_end}]]></entry>
+    <entry id="ll_body_tats_trinket_dialogue"><![CDATA[{colour_start|ll_lustiest}Existe alguma diferença entre "Privada de Esperma" e "Lixeira de Esperma"? Vocês parecem pensar que sim.{colour_end}]]></entry>
+    <entry id="ll_body_tats_trinket_dialogue"><![CDATA[{colour_start|ll_lustiest}Desculpe. É realmente difícil ler isso com todo esse esperma me cobrindo, não é?{colour_end}]]></entry>
+    <entry id="ll_body_tats_trinket_dialogue"><![CDATA[{colour_start|ll_lustiest}Essa tatuagem se traduz como "Vadia Louca de Esperma"... mais ou menos.{colour_end}]]></entry>
+
+    <entry id="str_inventory_title_trinketnipple_vibrator"><![CDATA[Vibradores de Mamilo]]></entry>
+            <entry id="buff_stat_tooltip_upgrade_discount_ll_nipple_vibrator_tooltip"><![CDATA[{colour_start|slut}Quando f*dida, seu dano sexual e crítico aumentam,
+      mas ela também pode entrar em um êxtase orgásmico.{colour_end}]]></entry>
+        <entry id="ll_nipple_vibrator_dialogue"><![CDATA[Haa... esses vibradores estão enlouquecendo meus mamilos~]]></entry>
+    <entry id="ll_nipple_vibrator_dialogue"><![CDATA[Eu não consigo acreditar que este vibrador está me fazendo gozar pelos meiios seiios!]]></entry>
+    <entry id="ll_nipple_vibrator_dialogue"><![CDATA[Mmmm, este dispositivo faz meus seios se sentirem tão bem, continue me f*dendo~!]]></entry>
+
+    <entry id="str_inventory_title_trinketheart_nipple_pastie"><![CDATA[Protetores de Mamilo com Borla]]></entry>
+    <entry id="str_inventory_title_trinketpussy_pastie"><![CDATA[Protetor de Boceta]]></entry>
+    <entry id="str_inventory_title_trinketrabbit_vibe"><![CDATA[Vibrador Wolpertinger]]></entry>
+    <entry id="str_inventory_title_trinketrevealing_armor"><![CDATA[Roupa Íntima de Fácil Acesso]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_ll_revealing_armor_tooltip"><![CDATA[{colour_start|slut}Com apenas uma leve brisa, uma
+      lubrificação convidativa começa a escorrer por suas pernas.{colour_end}]]></entry>
+        <entry id="ll_revealing_armor_trinket_dialogue"><![CDATA[Um pouco ansioso, não estamos?]]></entry>
+    <entry id="ll_revealing_armor_trinket_dialogue"><![CDATA[Só porque eu não estou usando calcinha não significa que eu sou ESSE tipo de mulher!]]></entry>
+    <entry id="ll_revealing_armor_trinket_dialogue"><![CDATA[Você simplesmente enfia essa coisa em qualquer mulher que esteja seminua?]]></entry>
+    <entry id="ll_revealing_armor_trinket_dialogue"><![CDATA[Você simplesmente enfia essa coisa em qualquer boceta que esteja exposta?]]></entry>
+    <entry id="ll_revealing_armor_trinket_dialogue"><![CDATA[Você simplesmente enfia essa coisa em qualquer mulher que não esteja usando calcinha?]]></entry>
+    <entry id="ll_revealing_armor_trinket_dialogue"><![CDATA[Parece que perdi minhas calcinhas, e claramente você notou.]]></entry>
+    <entry id="ll_revealing_armor_trinket_dialogue"><![CDATA[Não chegue tão perto! Só porque eu não estou usando roupa íntima não significa que farei ISSO!]]></entry>
+    <entry id="ll_revealing_armor_trinket_dialogue"><![CDATA[Haaa... antes que você chegue tão perto, por que não nos conhecemos primeiro?]]></entry>
+    <entry id="ll_revealing_armor_trinket_dialogue"><![CDATA[Claramente, com a avidez com que você está cutucando minha boceta exposta com essa coisa, a hora de conversar acabou.]]></entry>
+    <entry id="ll_revealing_armor_trinket_dialogue"><![CDATA[Mais perto da minha feminilidade e eu vou..! Hum... acho que você não pode chegar mais perto se quisesse...]]></entry>
+    <entry id="ll_revealing_armor_trinket_dialogue"><![CDATA[Mantenha este longe de mim! Eu não trouxe nenhuma proteção para a boceta!]]></entry>
+
+    <entry id="str_inventory_title_trinketlewd_armor"><![CDATA[Armadura da Ancestral]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_ll_lewd_armor_tooltip"><![CDATA[{colour_start|ll_lustiest}Ela estava convencida de que quanto mais reveladora fosse a armadura de uma mulher...
+      Mais poderosa ela se tornava.{colour_end}]]></entry>
+
+    <entry id="str_inventory_title_trinketsitting_dildo"><![CDATA[Dildo de Sucção]]></entry>
+    <entry id="str_inventory_title_trinketslut_necklace"><![CDATA[Colar da Vadia Festeira]]></entry>
+    <entry id="str_inventory_title_trinketsyringe"><![CDATA[Enema de Esperma]]></entry>
+    <entry id="str_inventory_title_trinketused_tissue"><![CDATA[Lenço com Esperma]]></entry>
+    <entry id="str_inventory_title_trinketonahole_pink"><![CDATA[Onahole Usado]]></entry>
+    <entry id="str_inventory_title_trinketll_cum_squirting"><![CDATA[Amuleto de Jato de Esperma]]></entry>
+            <entry id="buff_stat_tooltip_upgrade_discount_ll_onahole_tooltip"><![CDATA[{colour_start|slut}Quando f*dida, ela pode usar este Onahole para fazer um inimigo vazar esperma.{colour_end}]]></entry>
+        <entry id="ll_onahole_trinket_dialogue"><![CDATA[Haa... por favor, goze neste onahole!]]></entry>
+    <entry id="ll_onahole_trinket_dialogue"><![CDATA[Deixe-me fazer você gozar com esta luva~]]></entry>
+    <entry id="ll_onahole_trinket_dialogue"><![CDATA[Oh meu~ você está gozando muito neste onahole!]]></entry>
+    <entry id="str_inventory_title_trinketrevealing_top"><![CDATA[Corpete da Brigona]]></entry>
+    <entry id="str_inventory_title_trinketpussy_dildo"><![CDATA[Dildo Favorito]]></entry>
+    <entry id="str_inventory_title_trinketserving_bitch"><![CDATA[Amarras da Vadia Servil]]></entry>
+    <entry id="str_inventory_title_trinketstick_gag"><![CDATA[Mordaça de Bastão e Venda]]></entry>
+
+    <entry id="str_inventory_title_trinketdancers_dress"><![CDATA[Vestido de Noiva da Ancestral]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_ll_dancers_dress_tooltip"><![CDATA[{colour_start|ll_lustiest}Foi depois que ela vestiu este vestido que ela só conseguia dizer "Sim".
+      A qualquer pedido. Não importa quão erótico.{colour_end}]]></entry>
+
+
+    <entry id="str_inventory_title_trinketnaturalists_armor"><![CDATA[Vestido de Fertilidade da Naturalista]]></entry>
+
+        <entry id="str_inventory_title_trinketahegao_collar"><![CDATA[Colar de Escrava]]></entry>
+    <entry id="str_inventory_title_trinketanal_pump"><![CDATA[Bomba Anal]]></entry>
+    <entry id="str_inventory_title_trinketcondom"><![CDATA[Camisinha]]></entry>
+    <entry id="str_inventory_title_trinketcondom_pink"><![CDATA[Camisinha Usada]]></entry>
+    <entry id="str_inventory_title_trinketknotted_pussy"><![CDATA[Brinquedo com Nó]]></entry>
+    <entry id="str_inventory_title_trinketcum_filled_mouth"><![CDATA[Engolidora de Sêmen]]></entry>
+    <entry id="str_inventory_title_trinketcum_guzzling"><![CDATA[Engolidora de Esperma]]></entry>
+    <entry id="str_inventory_title_trinketcum_rag"><![CDATA[Lixeira de Esperma]]></entry>
+    <entry id="str_inventory_title_trinketcum_rag_2"><![CDATA[Privada de Esperma]]></entry>
+    <entry id="str_inventory_title_trinketfilled_cunt"><![CDATA[Boceta Cheia de Esperma]]></entry>
+    <entry id="str_inventory_title_trinketgags_and_rope"><![CDATA[Vadia de Bondage]]></entry>
+    <entry id="str_inventory_title_trinkethandy"><![CDATA[Pênis Futa Incontrolável]]></entry>
+    <entry id="str_inventory_title_trinketlotion"><![CDATA[Lubrificante Anal]]></entry>
+	<entry id="str_inventory_title_trinketcrimson_cage"><![CDATA[Gaiola Carmesim]]></entry>
+	<entry id="str_inventory_title_trinketshambler_crown"><![CDATA[Coroa do Vagueador]]></entry>
+
+    <entry id="str_inventory_set_title_ll_kinky"><![CDATA[Kinky]]></entry>
+    <entry id="str_inventory_set_title_ll_slut"><![CDATA[Vadia]]></entry>
+    <entry id="str_inventory_set_title_ll_living_armor"><![CDATA[Armadura Viva]]></entry>
+    <entry id="str_inventory_set_title_ll_living_weapon"><![CDATA[Arma Viva]]></entry>
+    <entry id="str_inventory_set_title_ll_set_pregnancy"><![CDATA[Vadia de Impregnação]]></entry>
+    <entry id="str_inventory_set_title_ll_lustiest"><![CDATA[{colour_start|ll_lustiest}Feitiço do Mais Libidinoso{colour_end}]]></entry>
+
+    <entry id="trinket_rarity_bitch"><![CDATA[O cheiro de sêmen canino é inebriante...]]></entry>
+    <entry id="trinket_rarity_ll_rarity_pregnancy"><![CDATA[Fértil]]></entry>
+    <entry id="trinket_rarity_hentai_summoner"><![CDATA[Tentáculos se contorcem para dentro e para fora de sua boceta...]]></entry>
+    <entry id="trinket_rarity_ll_cursed_witch_trinket"><![CDATA[Um vestido erótico de uma terra distante...]]></entry>
+    <entry id="trinket_rarity_living_slime"><![CDATA[Gosmas são bombeadas para seu ventre fértil...]]></entry>
+    <entry id="trinket_rarity_lewd_sister"><![CDATA[Uma bênção dada às Irmãs Imorais da Abadia...]]></entry>
+    <entry id="trinket_rarity_kinky"><![CDATA[Kinky]]></entry>
+    <entry id="trinket_rarity_slut"><![CDATA[Vadia]]></entry>
+    <entry id="trinket_rarity_living_armor"><![CDATA[Corpo da Luxúria]]></entry>
+    <entry id="trinket_rarity_living_weapon"><![CDATA[Arma da Luxúria]]></entry>
+	<entry id="trinket_rarity_mimic"><![CDATA[Mímica]]></entry>
+
+</language>
+
+
+
+</root>

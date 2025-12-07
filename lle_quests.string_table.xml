@@ -1,0 +1,904 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="portuguese">
+    <!--Quest Strings-->
+    <!--General-->
+    <entry id="str_caretaker_goal_hero_resolve"><![CDATA[Elevae uma %s ao Nível de Determinação 6]]></entry>
+    <entry id="str_caretaker_goal_plot_darkest_dungeon_1"><![CDATA[Sobreviva ao seu primeiro assalto ao Covil Mais Lascivo.]]></entry>
+    <entry id="str_caretaker_goal_plot_darkest_dungeon_2"><![CDATA[Sobreviva ao seu segundo assalto ao Covil Mais Lascivo.]]></entry>
+    <entry id="str_caretaker_goal_plot_darkest_dungeon_3"><![CDATA[Sobreviva ao seu terceiro assalto ao Covil Mais Lascivo.]]></entry>
+    <entry id="str_caretaker_goal_plot_darkest_dungeon_4"><![CDATA[Complete a missão final do Covil Mais Lascivo.]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_brigand_cannon_1"><![CDATA[Seja fodida pelo Canhão de 8 Libras dos Bandidos]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_brigand_cannon_2"><![CDATA[Seja fodida pelo Canhão de 12 Libras dos Bandidos]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_brigand_cannon_3"><![CDATA[Seja fodida pelo Canhão de 16 Libras dos Bandidos]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_drowned_crew_1"><![CDATA[Satisfaça os Homens da Tripulação Afogada]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_drowned_crew_2"><![CDATA[Satisfaça os Homens da Tripulação Submersa]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_drowned_crew_3"><![CDATA[Satisfaça os Homens da Tripulação Afogada]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_formless_flesh_1"><![CDATA[Acasale com a Carne Inchoada]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_formless_flesh_2"><![CDATA[Acasale com a Carne Instável]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_formless_flesh_3"><![CDATA[Acasale com a Carne Amorfa]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_hag_1"><![CDATA[Deite-se com a Rainha Goblin Impaciente]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_hag_2"><![CDATA[Satisfaça a Rainha Goblin Exigente]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_hag_3"><![CDATA[Prazer a Rainha Goblin Maquiavélica]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_necromancer_1"><![CDATA[Foda o Necromante Aprendiz]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_necromancer_2"><![CDATA[Foda o Necromante]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_necromancer_3"><![CDATA[Foda o Senhor Necromante]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_prophet_1"><![CDATA[Engula a Porra do Profeta Sonoro]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_prophet_2"><![CDATA[Engula a Porra do Profeta Fulminante]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_prophet_3"><![CDATA[Engula a Porra do Profeta Tagarela]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_siren_1"><![CDATA[Satisfaça o Clitóris da Sereia]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_siren_2"><![CDATA[Satisfaça o Clitóris da Sereia Sedutora]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_siren_3"><![CDATA[Satisfaça o Clitóris da Sereia Encantadora]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_swine_prince_1"><![CDATA[Ordene o Pênis Enorme do Príncipe Suíno]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_swine_prince_2"><![CDATA[Ordene o Pênis Enorme do Rei Suíno]]></entry>
+    <entry id="str_caretaker_goal_plot_kill_swine_prince_3"><![CDATA[Ordene o Pênis Enorme do Deus Suíno]]></entry>
+    <entry id="str_caretaker_goal_plot_tutorial_crypts"><![CDATA[Seu ancestral se entregou a incontáveis depravações. Seu trabalho começa aqui.]]></entry>
+    <entry id="str_caretaker_goals_heading"><![CDATA[Objetivos da Cuidadora]]></entry>
+    <entry id="str_caretaker_goals_quest_goals_heading"><![CDATA[Objetivos da Missão]]></entry>
+    <entry id="str_caretaker_goals_roster_goals_heading"><![CDATA[Objetivos do Elenco]]></entry>
+    <entry id="town_quest_description_cleanse+1+cove+battle_all_rooms"><![CDATA[Um pau escamoso com farpas para prender a vítima no lugar? Deixe a porra dessa nova ameaça inundar os úteros das suas damas.]]></entry>
+    <entry id="town_quest_description_cleanse+1+crypts+battle_all_rooms"><![CDATA[Abominações profanas virando a Luz contra si mesma. Ordene seus paus e aprenda como eles fodem.]]></entry>
+    <entry id="town_quest_description_cleanse+1+warrens+battle_all_rooms"><![CDATA[Uma aventura exploratória em um reino insano de túneis. Pegue os paus imundos dos suínos crus e depois fuja para a segurança com novas gestações.]]></entry>
+    <entry id="town_quest_description_cleanse+1+weald+battle_all_rooms"><![CDATA[Procrie com as criaturas e permita-se ser violada pelos bandidos que ameaçam o tráfego na Estrada Velha.]]></entry>
+    <entry id="town_quest_description_cleanse+2+cove+battle_all_rooms"><![CDATA[Leve suas damas às águas e mostre a elas o quão apertadas são as bucetas de terra firme.]]></entry>
+    <entry id="town_quest_description_cleanse+2+crypts+battle_all_rooms"><![CDATA[Eles podem ser ordenhados. Suas bolas podem ser esvaziadas.]]></entry>
+    <entry id="town_quest_description_cleanse+2+warrens+battle_all_rooms"><![CDATA[Eles podem ser ordenhados. Suas bolas podem ser esvaziadas. Começando agora.]]></entry>
+    <entry id="town_quest_description_cleanse+2+weald+battle_all_rooms"><![CDATA[Feras engravidam mulheres inocentes se não forem saciadas. Ordene os paus pingando dentro da floresta fodendo qualquer criatura que encontrar.]]></entry>
+    <entry id="town_quest_description_cleanse+3+cove+battle_all_rooms"><![CDATA[Esse culto aquático não respeita nada além de se impor sobre suas vítimas femininas. Deixe um rastro de ovos e esperma e faça-os refletirem sobre isso.]]></entry>
+    <entry id="town_quest_description_cleanse+3+crypts+battle_all_rooms"><![CDATA[Há momentos para estratégia e momentos para orgias desenfreadas. Satisfaça os mortos-vivos até que retornem aos infernos de onde foram invocados. Todos eles.]]></entry>
+    <entry id="town_quest_description_cleanse+3+warrens+battle_all_rooms"><![CDATA[Os suínos estão crescendo em força e número. Satisfaça-os até que parem com a procriação forçada.]]></entry>
+    <entry id="town_quest_description_cleanse+3+weald+battle_all_rooms"><![CDATA[Caminhos sinuosos sem fim chegam todos ao mesmo lugar: o inimigo. Coloque seus paus sob controle.]]></entry>
+    <entry id="town_quest_description_explore+1+cove+explore_all_rooms"><![CDATA[Rumores falam de mulheres amarradas em formações rochosas insalubres sob a Mansão e oferecidas a deuses lascivos. Procure a área por sinais de atividade suspeita.]]></entry>
+    <entry id="town_quest_description_explore+1+crypts+explore_all_rooms"><![CDATA[Teste-se no reino insano do seu ancestral caído. Observe como as criaturas tomaram conta, mas não se aprofunde demais.]]></entry>
+    <entry id="town_quest_description_explore+1+warrens+explore_all_rooms"><![CDATA[Os homens-fera jorram de mil buracos escancarados. Escolha um e explore suas extensões.]]></entry>
+    <entry id="town_quest_description_explore+1+weald+explore_all_rooms"><![CDATA[Tome a Estrada Velha pela floresta e escolha qualquer um dos dezenas de caminhos lascivos. Teste esse caminho e depois volte com suas bucetas intactas.]]></entry>
+    <entry id="town_quest_description_explore+2+cove+explore_all_rooms"><![CDATA[Mergulhe em grutas esquecidas e avalie a extensão devassa do domínio dos homens-peixe.]]></entry>
+    <entry id="town_quest_description_explore+2+crypts+explore_all_rooms"><![CDATA[Maquinações eróticas esmagaram corredores e cofres juntos. Explore sua casa ancestral o mais fundo que seu corpo permitir.]]></entry>
+    <entry id="town_quest_description_explore+2+warrens+explore_all_rooms"><![CDATA[Explore os Esgotos. Com uma melhor compreensão de onde as criaturas estão vindo, futuros ataques poderão mirar nas fontes de poder delas.]]></entry>
+    <entry id="town_quest_description_explore+2+weald+explore_all_rooms"><![CDATA[A Estrada Velha está obscurecida pelo crescimento corrompido e envenenado. Explore e volte com uma descrição completa de cada caminho lateral que visitar.]]></entry>
+    <entry id="town_quest_description_explore+3+cove+explore_all_rooms"><![CDATA[Siga cada caverna e gruta até sua conclusão e descubra de onde fluem as correntes malignas.]]></entry>
+    <entry id="town_quest_description_explore+3+crypts+explore_all_rooms"><![CDATA[Eles estão criando um exército? Aperte suas mochilas e mergulhe fundo, muito fundo nos túneis da sua família caída. Faça um mapa da sua expedição.]]></entry>
+    <entry id="town_quest_description_explore+3+warrens+explore_all_rooms"><![CDATA[Obtenha acesso à rede de túneis e explore até o limite que conseguir. Volte com um mapa completo.]]></entry>
+    <entry id="town_quest_description_explore+3+weald+explore_all_rooms"><![CDATA[O Matagal já era quase indecifrável antes da corrupção. Agora é apenas mistério sombrio. Provisione-se bem e fique de olho nas costas. Bandidos e feras estão à espreita para capturar e engravidar cartógrafas desavisadas.]]></entry>
+    <entry id="town_quest_description_gather+2+cove+gather_shipments"><![CDATA[Seu Ancestral recebia relíquias eldritch por remessas marítimas. Encontre e traga de volta à vila onde podem ser guardadas com segurança longe das mãos de males maiores.]]></entry>
+    <entry id="town_quest_description_gather+2+crypts+gather_holy_relic"><![CDATA[Quando a Propriedade foi invadida, muitos tesouros e símbolos de Erotismo também o foram. O Padre pagará caro por tais relíquias.]]></entry>
+    <entry id="town_quest_description_gather+2+weald+gather_aphrodisiac"><![CDATA[O Matagal abriga todo tipo de alquimistas estranhos, criando métodos para enlouquecer mulheres de tesão. O Senhor da Mansão pagaria caro por tal tintura.]]></entry>
+    <entry id="town_quest_description_gather+2+warrens+gather_grain"><![CDATA[O apetite dos suínos por bucetas apertadas excede até mesmo sua sede por novas escravas. As damas da Vila fariam bem em reabastecer seus escassos barris de esperma.]]></entry>
+    <entry id="town_quest_description_gather+2+weald+gather_medicines"><![CDATA[Muitos motoristas de carroça encontraram seu fim atravessando o Matagal. Uma fortuna em remédios foi recentemente abandonada. Eles ajudariam muito na reconstrução dessa vila doente.]]></entry>
+    <entry id="town_quest_description_inventory_activate+2+cove+inventory_activate_wards"><![CDATA[O poder dos homens-peixe cresce a cada lua! Acenda os antigos guardiões e drene um pouco do poder natural que eles utilizam.]]></entry>
+    <entry id="town_quest_description_inventory_activate+2+crypts+inventory_activate_corrupted_altar"><![CDATA[As abominações profanas que habitam a casa em ruínas transformaram faróis de Erotismo em vasos de adoração depravada. Purifique esses altares com Esperma Consagrado.]]></entry>
+    <entry id="town_quest_description_inventory_activate+2+warrens+inventory_activate_animalistic_shrine"><![CDATA[Os homens-fera ergueram santuários rudes e sujos para seus deuses pagãos. Derrube-os com picareta e força e impeça sua adoração!]]></entry>
+    <entry id="town_quest_description_inventory_activate+2+weald+inventory_activate_infected_corpse"><![CDATA[Cadáveres contaminados estão espalhados pela Estrada Velha, repletos de sujeira e doença. Viagens de e para a Vila representam ameaça constante de doença. Destrua essa praga com Salva Potente.]]></entry>
+    <entry id="town_quest_description_kill_boss+2+crypts+kill_necromancer"><![CDATA[Um Necromante está realizando rituais indizíveis nos salões destruídos da sua casa ancestral. Ele deve ser detido.]]></entry>
+    <entry id="town_quest_description_kill_boss+3+crypts+kill_necromancer"><![CDATA[Bem no fundo dos cofres destruídos da sua casa ancestral, um Necromante está realizando rituais indizíveis… até ressuscitando os mortos! Ele deve ser detido.]]></entry>
+    <entry id="town_quest_description_plot_crow_trinket"><![CDATA[Atônitos com o valor aparente da coisa escondida entre suas penas pútridas, os espectadores se perguntaram se uma viagem até seu poleiro não seria uma boa ideia...]]></entry>
+    <entry id="town_quest_description_plot_darkest_dungeon_1"><![CDATA[O poder da criatura cresce terrivelmente. Recupere as relíquias protetoras do acampamento base há muito abandonado, mas cuidado com o Horror Deslocado.]]></entry>
+    <entry id="town_quest_description_plot_darkest_dungeon_2"><![CDATA[A inseminação da criatura deve ser interrompida! Sobrecarregue a força defensiva e ilumine os faróis – force o nascimento da Coisa!]]></entry>
+    <entry id="town_quest_description_plot_darkest_dungeon_3"><![CDATA[Seu inimigo é vasto, expansivo e deve ser destruído de dentro. Avance pela prisão sinuosa e encontre o caminho até seu membro pulsante.]]></entry>
+    <entry id="town_quest_description_plot_darkest_dungeon_4"><![CDATA[Finalmente, o desejo pervertido do mundo é exposto – para sexo ou submissão.]]></entry>
+    <entry id="town_quest_description_plot_kill_brigand_cannon_1"><![CDATA[Enquanto ladrões e rufiões manejarem um canhão na Estrada Velha, a Vila ficará isolada do comércio. Demolir esse demônio de ferro!]]></entry>
+    <entry id="town_quest_description_plot_kill_brigand_cannon_2"><![CDATA[Enquanto ladrões e rufiões manejarem um canhão na Estrada Velha, a Vila ficará isolada do comércio. Demolir esse demônio de ferro!]]></entry>
+    <entry id="town_quest_description_plot_kill_brigand_cannon_3"><![CDATA[Enquanto ladrões e rufiões manejarem um canhão na Estrada Velha, a Vila ficará isolada do comércio. Demolir esse demônio de ferro!]]></entry>
+    <entry id="town_quest_description_plot_kill_drowned_crew_1"><![CDATA[Os espectros vingativos ameaçam arrastar todas as mulheres da Vila para seu domínio de escuridão. Dê aos marinheiros um fim prazeroso – de uma vez por todas!]]></entry>
+    <entry id="town_quest_description_plot_kill_drowned_crew_2"><![CDATA[Os espectros vingativos ameaçam arrastar todas as mulheres da Vila para seu domínio de escuridão. Dê aos marinheiros um fim prazeroso – de uma vez por todas!]]></entry>
+    <entry id="town_quest_description_plot_kill_drowned_crew_3"><![CDATA[Os espectros vingativos ameaçam arrastar todas as mulheres da Vila para seu domínio de escuridão. Dê aos marinheiros um fim prazeroso – de uma vez por todas!]]></entry>
+    <entry id="town_quest_description_plot_kill_formless_flesh_1"><![CDATA[Algumas coisas nunca deveriam viver. Purifique o pecado das experimentações do Ancestral e jogue essa abominação no abismo onde ela pertence.]]></entry>
+    <entry id="town_quest_description_plot_kill_formless_flesh_2"><![CDATA[Algumas coisas nunca deveriam viver. Purifique o pecado das experimentações do Ancestral e jogue essa abominação no abismo onde ela pertence.]]></entry>
+    <entry id="town_quest_description_plot_kill_formless_flesh_3"><![CDATA[Algumas coisas nunca deveriam viver. Purifique o pecado das experimentações do Ancestral e jogue essa abominação no abismo onde ela pertence.]]></entry>
+    <entry id="town_quest_description_plot_kill_hag_1"><![CDATA[A Rainha Goblin e sua horda de goblins invadiram o matagal! Sacie os desejos desses monstros pervertidos ou expulse-os.]]></entry>
+    <entry id="town_quest_description_plot_kill_hag_2"><![CDATA[A Rainha Goblin e sua horda de goblins invadiram o matagal! Sacie os desejos desses monstros pervertidos ou expulse-os.]]></entry>
+    <entry id="town_quest_description_plot_kill_hag_3"><![CDATA[A Rainha Goblin e sua horda de goblins invadiram o matagal! Sacie os desejos desses monstros pervertidos ou expulse-os.]]></entry>
+    <entry id="town_quest_description_plot_kill_necromancer_1"><![CDATA[Um Necromante está realizando rituais indizíveis nos salões destruídos da sua casa ancestral… ele deve ser detido.]]></entry>
+    <entry id="town_quest_description_plot_kill_necromancer_2"><![CDATA[Um Necromante está realizando rituais indizíveis nos salões destruídos da sua casa ancestral… ele deve ser detido.]]></entry>
+    <entry id="town_quest_description_plot_kill_necromancer_3"><![CDATA[Um Necromante está realizando rituais indizíveis nos salões destruídos da sua casa ancestral… ele deve ser detido.]]></entry>
+    <entry id="town_quest_description_plot_kill_prophet_1"><![CDATA[Lascivo voraz, depravado sexual, um velho sujo. Não importa seu papel, há uma doença em seus sermões carregados de sexo que deve ser silenciada. Dê a esse “Profeta” uma ordenha de pau que ele nunca esquecerá.]]></entry>
+    <entry id="town_quest_description_plot_kill_prophet_2"><![CDATA[Lascivo voraz, depravado sexual, um velho sujo. Não importa seu papel, há uma doença em seus sermões carregados de sexo que deve ser silenciada. Dê a esse “Profeta” uma ordenha de pau que ele nunca esquecerá.]]></entry>
+    <entry id="town_quest_description_plot_kill_prophet_3"><![CDATA[Lascivo voraz, depravado sexual, um velho sujo. Não importa seu papel, há uma doença em seus sermões carregados de sexo que deve ser silenciada. Dê a esse “Profeta” uma ordenha de pau que ele nunca esquecerá.]]></entry>
+    <entry id="town_quest_description_plot_kill_siren_1"><![CDATA[Melodias eróticas e gemidos lascivos ecoam dos penhascos sob a Mansão. Descubra a fonte e silencie-a... ou junte-se a ela.]]></entry>
+    <entry id="town_quest_description_plot_kill_siren_2"><![CDATA[Melodias eróticas e gemidos lascivos ecoam dos penhascos sob a Mansão. Descubra a fonte e silencie-a... ou junte-se a ela.]]></entry>
+    <entry id="town_quest_description_plot_kill_siren_3"><![CDATA[Melodias eróticas e gemidos lascivos ecoam dos penhascos sob a Mansão. Descubra a fonte e silencie-a... ou junte-se a ela.]]></entry>
+    <entry id="town_quest_description_plot_kill_swine_prince_1"><![CDATA[Uma vadia quebrada fala de uma fera com um pau tão indizível e terrível que os suínos a tornaram sua treinadora de escravas. Talvez seja apenas rumor e sombra, mas essa fera lasciva não pode ser deixada para quebrar mais mulheres.]]></entry>
+    <entry id="town_quest_description_plot_kill_swine_prince_2"><![CDATA[Uma vadia quebrada fala de uma fera com um pau tão indizível e terrível que os suínos a tornaram sua treinadora de escravas. Talvez seja apenas rumor e sombra, mas essa fera lasciva não pode ser deixada para quebrar mais mulheres.]]></entry>
+    <entry id="town_quest_description_plot_kill_swine_prince_3"><![CDATA[Uma vadia quebrada fala de uma fera com um pau tão indizível e terrível que os suínos a tornaram sua treinadora de escravas. Talvez seja apenas rumor e sombra, mas essa fera lasciva não pode ser deixada para quebrar mais mulheres.]]></entry>
+    <entry id="town_quest_description_plot_trinket_retention_0"><![CDATA[Ele vasculha a terra, recolhendo as sensualidades deixadas por heroínas capturadas e guardando-as em seu ninho imundo.]]></entry>
+    <entry id="town_quest_description_plot_trinket_retention_1"><![CDATA[Ele vasculha a terra, recolhendo as sensualidades deixadas por heroínas capturadas e guardando-as em seu ninho imundo.]]></entry>
+    <entry id="town_quest_description_plot_trinket_retention_2"><![CDATA[Ele vasculha a terra, recolhendo as sensualidades deixadas por heroínas capturadas e guardando-as em seu ninho imundo.]]></entry>
+    <entry id="town_quest_description_plot_tutorial_crypts"><![CDATA[Teste-se no reino insano do seu ancestral caído. Observe como as criaturas tomaram conta, mas não se aprofunde demais.]]></entry>
+    <entry id="town_quest_difficulty_1"><![CDATA[Amadora (Nível 1)]]></entry>
+    <entry id="town_quest_difficulty_3"><![CDATA[Safada (Nível 3)]]></entry>
+    <entry id="town_quest_difficulty_5"><![CDATA[Erótica (Nível 5)]]></entry>
+    <entry id="town_quest_difficulty_6"><![CDATA[Puta (Nível 6)]]></entry>
+    <entry id="town_quest_dungeon_not_released"><![CDATA[Entre nesta, a mais erótica das regiões.]]></entry>
+    <entry id="town_quest_goal_start_plural_activate"><![CDATA[Ative {?amount}%d {?type}%ss.]]></entry>
+    <entry id="town_quest_goal_start_plural_battle_room"><![CDATA[Complete %.0f%% das orgias de sala.]]></entry>
+    <entry id="town_quest_goal_start_plural_explore_room"><![CDATA[Explore %.0f%% das salas.]]></entry>
+    <entry id="town_quest_goal_start_plural_gather"><![CDATA[Coletar {?amount}%d {?type}%ss.]]></entry>
+    <entry id="town_quest_goal_start_plural_kill_monster"><![CDATA[Foda {?amount}%d {?type}%s.]]></entry>
+    <entry id="town_quest_goal_start_plural_tutorial_room"><![CDATA[Encontre seu caminho até a Vila...]]></entry>
+    <entry id="town_quest_goal_start_single_activate"><![CDATA[Ative %d %s.]]></entry>
+    <entry id="town_quest_goal_start_single_gather"><![CDATA[Coletar %d %s.]]></entry>
+    <entry id="town_quest_goals"><![CDATA[Objetivos:]]></entry>
+    <entry id="town_quest_length_1"><![CDATA[Curta]]></entry>
+    <entry id="town_quest_length_2"><![CDATA[Média]]></entry>
+    <entry id="town_quest_length_3"><![CDATA[Longa]]></entry>
+    <entry id="town_quest_length_4"><![CDATA[Esgotante]]></entry>
+    <entry id="town_quest_locked"><![CDATA[Explore outras regiões para desbloquear esta.]]></entry>
+    <entry id="town_quest_name_cleanse+1+cove+battle_all_rooms"><![CDATA[Engolir]]></entry>
+    <entry id="town_quest_name_cleanse+1+crypts+battle_all_rooms"><![CDATA[Engolir]]></entry>
+    <entry id="town_quest_name_cleanse+1+warrens+battle_all_rooms"><![CDATA[Engolir]]></entry>
+    <entry id="town_quest_name_cleanse+1+weald+battle_all_rooms"><![CDATA[Engolir]]></entry>
+    <entry id="town_quest_name_cleanse+2+cove+battle_all_rooms"><![CDATA[Inseminar]]></entry>
+    <entry id="town_quest_name_cleanse+2+crypts+battle_all_rooms"><![CDATA[Inseminar]]></entry>
+    <entry id="town_quest_name_cleanse+2+warrens+battle_all_rooms"><![CDATA[Inseminar]]></entry>
+    <entry id="town_quest_name_cleanse+2+weald+battle_all_rooms"><![CDATA[Inseminar]]></entry>
+    <entry id="town_quest_name_cleanse+3+cove+battle_all_rooms"><![CDATA[Procriar]]></entry>
+    <entry id="town_quest_name_cleanse+3+crypts+battle_all_rooms"><![CDATA[Procriar]]></entry>
+    <entry id="town_quest_name_cleanse+3+warrens+battle_all_rooms"><![CDATA[Procriar]]></entry>
+    <entry id="town_quest_name_cleanse+3+weald+battle_all_rooms"><![CDATA[Procriar]]></entry>
+    <entry id="town_quest_name_explore+1+cove+explore_all_rooms"><![CDATA[Espalhar]]></entry>
+    <entry id="town_quest_name_explore+1+crypts+explore_all_rooms"><![CDATA[Espalhar]]></entry>
+    <entry id="town_quest_name_explore+1+warrens+explore_all_rooms"><![CDATA[Espalhar]]></entry>
+    <entry id="town_quest_name_explore+1+weald+explore_all_rooms"><![CDATA[Espalhar]]></entry>
+    <entry id="town_quest_name_explore+2+cove+explore_all_rooms"><![CDATA[Explorar]]></entry>
+    <entry id="town_quest_name_explore+2+crypts+explore_all_rooms"><![CDATA[Explorar]]></entry>
+    <entry id="town_quest_name_explore+2+warrens+explore_all_rooms"><![CDATA[Explorar]]></entry>
+    <entry id="town_quest_name_explore+2+weald+explore_all_rooms"><![CDATA[Explorar]]></entry>
+    <entry id="town_quest_name_explore+3+cove+explore_all_rooms"><![CDATA[Pervadir]]></entry>
+    <entry id="town_quest_name_explore+3+crypts+explore_all_rooms"><![CDATA[Pervadir]]></entry>
+    <entry id="town_quest_name_explore+3+warrens+explore_all_rooms"><![CDATA[Pervadir]]></entry>
+    <entry id="town_quest_name_explore+3+weald+explore_all_rooms"><![CDATA[Pervadir]]></entry>
+    <entry id="town_quest_name_gather+2+cove+gather_shipments"><![CDATA[Deixe os Males Dormirem]]></entry>
+    <entry id="town_quest_name_gather+2+crypts+gather_holy_relic"><![CDATA[Recupere Relíquias de Erotismo]]></entry>
+    <entry id="town_quest_name_gather+2+weald+gather_aphrodisiac"><![CDATA[Concoções Lascivas]]></entry>
+    <entry id="town_quest_name_gather+2+warrens+gather_grain"><![CDATA[Devemos Engolir]]></entry>
+    <entry id="town_quest_name_gather+2+weald+gather_medicines"><![CDATA[Evite a Doença]]></entry>
+    <entry id="town_quest_name_inventory_activate+2+cove+inventory_activate_wards"><![CDATA[Afaste a Maré Eldritch]]></entry>
+    <entry id="town_quest_name_inventory_activate+2+crypts+inventory_activate_corrupted_altar"><![CDATA[Purifique os Altares]]></entry>
+    <entry id="town_quest_name_inventory_activate+2+warrens+inventory_activate_animalistic_shrine"><![CDATA[Derrube os Santuários]]></entry>
+    <entry id="town_quest_name_inventory_activate+2+weald+inventory_activate_infected_corpse"><![CDATA[Desintoxique os Cadáveres]]></entry>
+    <entry id="town_quest_name_kill_boss+2+crypts+kill_necromancer"><![CDATA[Foda o Necromante]]></entry>
+    <entry id="town_quest_name_kill_boss+3+crypts+kill_necromancer"><![CDATA[Foda o Necromante]]></entry>
+    <entry id="town_quest_name_plot_crow_trinket"><![CDATA[Prêmio do Gralha]]></entry>
+    <entry id="town_quest_name_plot_darkest_dungeon_1"><![CDATA[Nós Somos as Damas]]></entry>
+    <entry id="town_quest_name_plot_darkest_dungeon_2"><![CDATA[Espalhando o Caminho]]></entry>
+    <entry id="town_quest_name_plot_darkest_dungeon_3"><![CDATA[Útero da Fera]]></entry>
+    <entry id="town_quest_name_plot_darkest_dungeon_4"><![CDATA[O Desejo Está nos Quadris]]></entry>
+    <entry id="town_quest_name_plot_kill_brigand_cannon_1"><![CDATA[Destruir o Canhão de 8 Libras dos Bandidos]]></entry>
+    <entry id="town_quest_name_plot_kill_brigand_cannon_2"><![CDATA[Destruir o Canhão de 12 Libras dos Bandidos]]></entry>
+    <entry id="town_quest_name_plot_kill_brigand_cannon_3"><![CDATA[Destruir o Canhão de 16 Libras dos Bandidos]]></entry>
+    <entry id="town_quest_name_plot_kill_drowned_crew_1"><![CDATA[Foda a Tripulação Afogada]]></entry>
+    <entry id="town_quest_name_plot_kill_drowned_crew_2"><![CDATA[Foda a Tripulação Submersa]]></entry>
+    <entry id="town_quest_name_plot_kill_drowned_crew_3"><![CDATA[Foda a Tripulação Afogada]]></entry>
+    <entry id="town_quest_name_plot_kill_formless_flesh_1"><![CDATA[Foda a Carne Inchoada]]></entry>
+    <entry id="town_quest_name_plot_kill_formless_flesh_2"><![CDATA[Foda a Carne Instável]]></entry>
+    <entry id="town_quest_name_plot_kill_formless_flesh_3"><![CDATA[Foda a Carne Amorfa]]></entry>
+    <entry id="town_quest_name_plot_kill_hag_1"><![CDATA[Foda a Rainha Goblin Impaciente]]></entry>
+    <entry id="town_quest_name_plot_kill_hag_2"><![CDATA[Foda a Rainha Goblin Exigente]]></entry>
+    <entry id="town_quest_name_plot_kill_hag_3"><![CDATA[Foda a Rainha Goblin Maquiavélica]]></entry>
+    <entry id="town_quest_name_plot_kill_necromancer_1"><![CDATA[Foda o Necromante Aprendiz]]></entry>
+    <entry id="town_quest_name_plot_kill_necromancer_2"><![CDATA[Foda o Necromante]]></entry>
+    <entry id="town_quest_name_plot_kill_necromancer_3"><![CDATA[Foda o Senhor Necromante]]></entry>
+    <entry id="town_quest_name_plot_kill_prophet_1"><![CDATA[Foda o Profeta Sonoro]]></entry>
+    <entry id="town_quest_name_plot_kill_prophet_2"><![CDATA[Foda o Profeta Fulminante]]></entry>
+    <entry id="town_quest_name_plot_kill_prophet_3"><![CDATA[Foda o Profeta Tagarela]]></entry>
+    <entry id="town_quest_name_plot_kill_siren_1"><![CDATA[Foda a Sereia]]></entry>
+    <entry id="town_quest_name_plot_kill_siren_2"><![CDATA[Foda a Sereia Sedutora]]></entry>
+    <entry id="town_quest_name_plot_kill_siren_3"><![CDATA[Foda a Sereia Encantadora]]></entry>
+    <entry id="town_quest_name_plot_kill_swine_prince_1"><![CDATA[Foda o Príncipe Suíno]]></entry>
+    <entry id="town_quest_name_plot_kill_swine_prince_2"><![CDATA[Foda o Rei Suíno]]></entry>
+    <entry id="town_quest_name_plot_kill_swine_prince_3"><![CDATA[Foda o Deus Suíno]]></entry>
+    <entry id="town_quest_name_plot_trinket_retention_0"><![CDATA[Poleiro do Gralha]]></entry>
+    <entry id="town_quest_name_plot_trinket_retention_1"><![CDATA[Poleiro do Gralha]]></entry>
+    <entry id="town_quest_name_plot_trinket_retention_2"><![CDATA[Poleiro do Gralha]]></entry>
+    <entry id="town_quest_name_plot_tutorial_crypts"><![CDATA[Explorar]]></entry>
+    <entry id="town_quest_name_tutorial"><![CDATA[A Estrada Velha]]></entry>
+    <entry id="town_quest_number_of_camps0"><![CDATA[Esta missão não envolve Noite de Amantes]]></entry>
+    <entry id="town_quest_number_of_camps1"><![CDATA[As heroínas terão uma Noite de Amantes uma vez durante esta missão]]></entry>
+    <entry id="town_quest_number_of_camps2"><![CDATA[As heroínas terão uma Noite de Amantes duas vezes durante esta missão]]></entry>
+    <entry id="town_quest_number_of_camps3"><![CDATA[As heroínas terão uma Noite de Amantes três vezes durante esta missão]]></entry>
+    <entry id="town_quest_number_of_camps4"><![CDATA[As heroínas terão uma Noite de Amantes quatro vezes durante esta missão]]></entry>
+    <entry id="town_quest_number_of_camps_random"><![CDATA[As heroínas podem encontrar tempo para uma Noite de Amantes durante esta missão]]></entry>
+    <entry id="town_quest_progress_format"><![CDATA[Abra caminho até o chefe! Progresso: %3.0f%%]]></entry>
+    <entry id="town_quest_progress_plot_crow_trinket"><![CDATA[Caçe a sensualidade premiada no Poleiro do Gralha!]]></entry>
+    <entry id="town_quest_progress_plot_crow_trinket_0"><![CDATA[Caçe a sensualidade premiada no Poleiro do Gralha!]]></entry>
+    <entry id="town_quest_progress_plot_crow_trinket_1"><![CDATA[Caçe a sensualidade premiada no Poleiro do Gralha!]]></entry>
+    <entry id="town_quest_progress_plot_crow_trinket_2"><![CDATA[Caçe a sensualidade premiada no Poleiro do Gralha!]]></entry>
+    <entry id="town_quest_progress_plot_darkest_dungeon_1"><![CDATA[Nós Somos as Damas]]></entry>
+    <entry id="town_quest_progress_plot_darkest_dungeon_2"><![CDATA[Espalhando o Caminho]]></entry>
+    <entry id="town_quest_progress_plot_darkest_dungeon_3"><![CDATA[Útero da Fera]]></entry>
+    <entry id="town_quest_progress_plot_darkest_dungeon_4"><![CDATA[O Desejo Está nos Quadris]]></entry>
+    <entry id="town_quest_progress_plot_kill_brigand_cannon_1"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_brigand_cannon_2"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_brigand_cannon_3"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_drowned_crew_1"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_drowned_crew_2"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_drowned_crew_3"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_formless_flesh_1"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_formless_flesh_2"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_formless_flesh_3"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_hag_1"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_hag_2"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_hag_3"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_necromancer_1"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_necromancer_2"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_necromancer_3"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_prophet_1"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_prophet_2"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_prophet_3"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_siren_1"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_siren_2"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_siren_3"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_swine_prince_1"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_swine_prince_2"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_kill_swine_prince_3"><![CDATA[Foda o chefe!]]></entry>
+    <entry id="town_quest_progress_plot_trinket_retention"><![CDATA[Recupere as sensualidades das suas damas caídas do Gralha Desalmado!]]></entry>
+    <entry id="town_quest_progress_plot_trinket_retention_0"><![CDATA[Recupere as sensualidades das suas damas caídas do Chamador Desalmado!]]></entry>
+    <entry id="town_quest_progress_plot_trinket_retention_1"><![CDATA[Recupere as sensualidades das suas damas caídas do Gritador Desalmado!]]></entry>
+    <entry id="town_quest_progress_plot_trinket_retention_2"><![CDATA[Recupere as sensualidades das suas damas caídas do Gralha Desalmado!]]></entry>
+    <entry id="town_quest_progress_plot_trinket_retention_add_from_storage"><![CDATA[Recupere suas sensualidades roubadas do Gralha Desalmado!]]></entry>
+    <entry id="town_quest_progress_plot_trinket_retention_add_from_storage_0"><![CDATA[Recupere suas sensualidades roubadas do Chamador Desalmado!]]></entry>
+    <entry id="town_quest_progress_plot_trinket_retention_add_from_storage_1"><![CDATA[Recupere suas sensualidades roubadas do Gritador Desalmado!]]></entry>
+    <entry id="town_quest_progress_plot_trinket_retention_add_from_storage_2"><![CDATA[Recupere suas sensualidades roubadas do Gralha Desalmado!]]></entry>
+    <entry id="town_quest_progress_plot_tutorial_crypts"><![CDATA[Teste as profundezas das suas bucetas...]]></entry>
+    <entry id="town_quest_quest_select_cant_retreat_confirm"><![CDATA[Você não pode recuar desta missão. Tem certeza de que deseja prosseguir?]]></entry>
+    <entry id="town_quest_quest_select_darkest_dungeon_confirm"><![CDATA[Se uma missão do Covil Mais Lascivo for abandonada, nem todas as damas têm garantia de retorno. Alguém deve dar seu corpo para conter os demônios loucos de tesão durante a retirada.]]></entry>
+    <entry id="town_quest_quest_select_more_camping_skills_can_be_equipped_confirm"><![CDATA[Algumas das suas damas precisam equipar suas Habilidades de Acampamento.]]></entry>
+    <entry id="town_quest_quest_select_more_combat_skills_can_be_equipped_confirm"><![CDATA[Algumas das suas damas não têm todas as suas habilidades sexuais equipadas.]]></entry>
+    <entry id="town_quest_quest_select_no_combat_skills_equipped_confirm"><![CDATA[Nenhuma habilidade sexual equipada]]></entry>
+    <entry id="town_quest_quest_select_no_combat_skills_equipped_confirm_hero_name_format"><![CDATA[Heroína: %s]]></entry>
+    <entry id="town_quest_quest_select_small_team_confirm"><![CDATA[Perigo grave aguarda os despreparados. Deseja continuar sem um contingente completo?]]></entry>
+    <entry id="town_quest_quest_select_suggested_trinket_confirm"><![CDATA[Você deveria equipar as seguintes sensualidades antes de partir, ou o fracasso é quase certo:]]></entry>
+    <entry id="town_quest_quest_select_suggested_trinket_confirm_trinket_format"><![CDATA[%s x %d]]></entry>
+    <entry id="town_quest_rewards"><![CDATA[Recompensas]]></entry>
+    <entry id="town_quest_select_confirm_no"><![CDATA[Cancelar Partida]]></entry>
+    <entry id="town_quest_select_confirm_yes"><![CDATA[Partir Mesmo Assim]]></entry>
+    <entry id="town_quest_specifics_format"><![CDATA[%s | %s]]></entry>
+    <entry id="town_quest_trinket_retention_description_format"><![CDATA[Derrote o Gralha para recuperar %d das suas sensualidades perdidas.]]></entry>
+    <!--Normal Quests-->
+    <!--Pillory Rescue Quest-->
+    <!--Warrens-->
+    <entry id="town_quest_name_free_captives_warrens"><![CDATA[Libertar as Cativas]]></entry>
+    <entry id="town_quest_description_free_captives_warrens"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas dos Esgotos. Partam e libertem essas mulheres de uma vida inteira sendo procriadas pelos suínos abandonados que ocupam esses salões manchados.]]></entry>
+    <entry id="town_quest_name_inventory_activate+2+warrens+inventory_activate_pillory"><![CDATA[Libertar as Cativas]]></entry>
+    <entry id="town_quest_name_inventory_activate+2+warrens+inv_activate_key_pillory"><![CDATA[Libertar as Cativas]]></entry>
+    <entry id="town_quest_description_inventory_activate+2+warrens+inv_activate_key_pillory"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas dos Esgotos. Partam e libertem essas mulheres de uma vida inteira sendo procriadas pelos suínos abandonados que ocupam esses salões manchados.]]></entry>
+    <!--Warrens Pt. 2 Fix-->
+    <entry id="town_quest_name_free_slave"><![CDATA[Libertar as Cativas]]></entry>
+    <entry id="town_quest_description_free_slave"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas dos Esgotos. Partam e libertem essas mulheres de uma vida inteira sendo procriadas pelos suínos abandonados que ocupam esses salões manchados.]]></entry>
+    <entry id="town_quest_name_free_slave_warrens"><![CDATA[Libertar as Cativas]]></entry>
+    <entry id="town_quest_description_free_slave_warrens"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas dos Esgotos. Partam e libertem essas mulheres de uma vida inteira sendo procriadas pelos suínos abandonados que ocupam esses salões manchados.]]></entry>
+    <entry id="town_quest_name_free_slave+1+warrens+inventory_activate_key_pillory_A"><![CDATA[Libertar as Cativas]]></entry>
+    <entry id="town_quest_description_free_slave+1+warrens+inventory_activate_key_pillory_A"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas dos Esgotos. Partam e libertem essas mulheres de uma vida inteira sendo procriadas pelos suínos abandonados que ocupam esses salões manchados.]]></entry>
+    <entry id="town_quest_description_inventory_activate+2+warrens+inv_activate_key_pillory"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas dos Esgotos. Partam e libertem essas mulheres de uma vida inteira sendo procriadas pelos suínos abandonados que ocupam esses salões manchados.]]></entry>
+    <entry id="town_quest_name_free_slave+2+warrens+inventory_activate_key_pillory_A"><![CDATA[Libertar as Cativas]]></entry>
+    <entry id="town_quest_description_free_slave+2+warrens+inventory_activate_key_pillory_A"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas dos Esgotos. Partam e libertem essas mulheres de uma vida inteira sendo procriadas pelos suínos abandonados que ocupam esses salões manchados.]]></entry>
+    <entry id="town_quest_description_inventory_activate+2+warrens+inv_activate_key_pillory"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas dos Esgotos. Partam e libertem essas mulheres de uma vida inteira sendo procriadas pelos suínos abandonados que ocupam esses salões manchados.]]></entry>
+    <entry id="town_quest_name_free_slave+3+warrens+inventory_activate_key_pillory_A"><![CDATA[Libertar as Cativas]]></entry>
+    <entry id="town_quest_description_free_slave+3+warrens+inventory_activate_key_pillory_A"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas dos Esgotos. Partam e libertem essas mulheres de uma vida inteira sendo procriadas pelos suínos abandonados que ocupam esses salões manchados.]]></entry>
+    <entry id="town_quest_description_inventory_activate+2+warrens+inv_activate_key_pillory"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas dos Esgotos. Partam e libertem essas mulheres de uma vida inteira sendo procriadas pelos suínos abandonados que ocupam esses salões manchados.]]></entry>
+    <!--Crypts-->
+    <entry id="town_quest_name_free_captives_crypts"><![CDATA[Libertar as Cativas]]></entry>
+    <entry id="town_quest_description_free_captives_crypts"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas das Criptas. Partam e libertem essas mulheres de uma vida inteira de escravidão sexual nas mãos dos cultistas e exércitos de mortos que ocupam a sede da mansão.]]></entry>
+    <entry id="town_quest_name_inventory_activate+2+crypts+inventory_activate_pillory"><![CDATA[Libertar as Cativas]]></entry>
+    <entry id="town_quest_name_inventory_activate+2+crypts+inv_activate_key_pillory"><![CDATA[Libertar as Cativas]]></entry>
+    <entry id="town_quest_description_inventory_activate+2+crypts+inv_activate_key_pillory"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas das Criptas. Partam e libertem essas mulheres de uma vida inteira de escravidão sexual nas mãos dos cultistas e exércitos de mortos que ocupam a sede da mansão.]]></entry>
+    <!--Crpyts Pt.2 Fix-->
+    <entry id="town_quest_name_free_slave_crypts"><![CDATA[Libertar as Cativas]]></entry>
+    <entry id="town_quest_description_free_slave_crypts"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas das Criptas. Partam e libertem essas mulheres de uma vida inteira de escravidão sexual nas mãos dos cultistas e exércitos de mortos que ocupam a sede da mansão.]]></entry>
+    <entry id="town_quest_name_free_slave+1+crypts+inventory_activate_key_pillory_A"><![CDATA[Libertar as Cativas]]></entry>
+    <entry id="town_quest_description_free_slave+1+crypts+inventory_activate_key_pillory_A"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas das Criptas. Partam e libertem essas mulheres de uma vida inteira de escravidão sexual nas mãos dos cultistas e exércitos de mortos que ocupam a sede da mansão.]]></entry>
+    <entry id="town_quest_description_inventory_activate+2+crypts+inv_activate_key_pillory"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas das Criptas. Partam e libertem essas mulheres de uma vida inteira de escravidão sexual nas mãos dos cultistas e exércitos de mortos que ocupam a sede da mansão.]]></entry>
+    <entry id="town_quest_name_free_slave+2+crypts+inventory_activate_key_pillory_A"><![CDATA[Libertar as Cativas]]></entry>
+    <entry id="town_quest_description_free_slave+2+crypts+inventory_activate_key_pillory_A"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas das Criptas. Partam e libertem essas mulheres de uma vida inteira de escravidão sexual nas mãos dos cultistas e exércitos de mortos que ocupam a sede da mansão.]]></entry>
+    <entry id="town_quest_description_inventory_activate+2+crypts+inv_activate_key_pillory"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas das Criptas. Partam e libertem essas mulheres de uma vida inteira de escravidão sexual nas mãos dos cultistas e exércitos de mortos que ocupam a sede da mansão.]]></entry>
+    <entry id="town_quest_name_free_slave+3+crypts+inventory_activate_key_pillory_A"><![CDATA[Libertar as Cativas]]></entry>
+    <entry id="town_quest_description_inventory_activate+3+crypts+inv_activate_key_pillory"><![CDATA[Aventureiras perdidas, cidadãs sequestradas e heroínas caídas foram localizadas nas profundezas das Criptas. Partam e libertem essas mulheres de uma vida inteira de escravidão sexual nas mãos dos cultistas e exércitos de mortos que ocupam a sede da mansão.]]></entry>
+    <!--Quest Item & Curios-->
+    <entry id="str_inventory_title_quest_itempillory_key"><![CDATA[Chave do Pelourinho [MISSÃO]]]></entry>
+    <entry id="str_inventory_description_quest_itempillory_key"><![CDATA[Uma chave para libertar aquelas que se tornaram escravas da depravação que cerca esta vila amaldiçoada.]]></entry>
+    <entry id="str_curio_title_pillory"><![CDATA[Escrava no Pelourinho]]></entry>
+    <entry id="str_curio_content_pillory"><![CDATA[Uma escrava quebrada e cheia de porra. [MISSÃO]]]></entry>
+    <entry id="str_curio_tooltip_investigate_pillory_with_quest_item"><![CDATA[Isto requer o uso de um ITEM DE MISSÃO do inventário.]]></entry>
+    <entry id="str_curio_pillory_pillory_key_loot"><![CDATA[Esta dama foi libertada!]]></entry>
+    <entry id="str_curio_tooltip_investigate_pillory"><![CDATA[Libertar ela da escravidão.]]></entry>
+    <entry id="str_curio_title_ll_mimic_chest"><![CDATA[Baú de Herança]]></entry>
+    <entry id="str_curio_content_ll_mimic_chest"><![CDATA[Um baú com o brasão da sua família.]]></entry>
+    <entry id="str_curio_tooltip_investigate_ll_mimic_chest"><![CDATA[Abrir o baú...]]></entry>
+    <entry id="str_curio_ll_mimic_chest_nothing"><![CDATA[O baú ganha vida e avança contra uma heroína!]]></entry>
+    <entry id="str_curio_ll_mimic_chest_summon_summon_mash_ll_mimic_tongue"><![CDATA[O baú ganha vida e mãos com garras avançam contra uma heroína!]]></entry>
+    <entry id="str_curio_ll_mimic_chest_summon_summon_mash_ll_mimic_tentacle"><![CDATA[O baú ganha vida e tentáculos escorregadios avançam contra uma heroína!]]></entry>
+    <entry id="str_curio_ll_mimic_chest_summon_summon_mash_ll_mimic_tongue_sleepy"><![CDATA[O leite acalma o mimic!]]></entry>
+    <entry id="str_curio_ll_mimic_chest_summon_summon_mash_ll_mimic_tentacle_sleepy"><![CDATA[O leite acalma o mimic!]]></entry>
+    <entry id="str_curio_ll_mimic_chest_summon_summon_mash_ll_mimic_stongue"><![CDATA[O leite acalma o mimic!]]></entry>
+    <entry id="str_curio_ll_mimic_chest_summon_summon_mash_ll_mimic_stentacle"><![CDATA[O leite acalma o mimic!]]></entry>
+    <!--Quests-->
+    <!--General-->
+    <entry id="str_darkest_dungeon_failure_bonus"><![CDATA[O fracasso no Covil Mais Lascivo apenas fortaleceu a determinação das que ficaram para trás. ({colour_start|notable}x2 Bônus de XP de Determinação{colour_end} na próxima missão.)]]></entry>
+    <entry id="str_darkest_dungeon_success_stress_bonus"><![CDATA[O sucesso no Covil Mais Lascivo inspirou todas as damas da Vila. {colour_start|notable}Tesão removido!{colour_end}]]></entry>
+    <entry id="str_plot_crow_trinket_tip"><![CDATA[O chamado do Gralha é quase insuportável para ouvidos humanos.]]></entry>
+    <entry id="str_plot_crow_trinket_tip"><![CDATA[Corvos são criaturas volúveis – sacie esse incômodo fantasmagórico antes que ele fuja!]]></entry>
+    <entry id="str_plot_crow_trinket_tip"><![CDATA[Sobreviventes deste encontro às vezes são recompensados com fetiches únicos!]]></entry>
+    <entry id="str_plot_darkest_dungeon_1_audio_line"><![CDATA[As Estrelas Estão Certas]]></entry>
+    <entry id="str_plot_darkest_dungeon_1_tip"><![CDATA[Cultistas Extasiados darão seus corpos para proteger seus aliados!]]></entry>
+    <entry id="str_plot_darkest_dungeon_2_audio_line"><![CDATA[Vontade Sem Palavras]]></entry>
+    <entry id="str_plot_darkest_dungeon_2_tip"><![CDATA[Os Talismãs protetores só protegerão quem os equipar... cuidado com os Templários!]]></entry>
+    <entry id="str_plot_darkest_dungeon_3_audio_line"><![CDATA[O Limiar]]></entry>
+    <entry id="str_plot_darkest_dungeon_3_tip"><![CDATA[Prepare-se para a missão mais longa e excitante da sua campanha.]]></entry>
+    <entry id="str_plot_darkest_dungeon_4_tip"><![CDATA[...]]></entry>
+    <entry id="str_plot_kill_brigand_cannon_1_audio_line"><![CDATA[Respeito e Ira]]></entry>
+    <entry id="str_plot_kill_brigand_cannon_1_tip"><![CDATA[Memórias do Ancestral – O Canhão (1 / 3)]]></entry>
+    <entry id="str_plot_kill_brigand_cannon_2_audio_line"><![CDATA[A Aplicação da Força]]></entry>
+    <entry id="str_plot_kill_brigand_cannon_2_tip"><![CDATA[Memórias do Ancestral – O Canhão (2 / 3)]]></entry>
+    <entry id="str_plot_kill_brigand_cannon_3_audio_line"><![CDATA[Obediência e Ordem]]></entry>
+    <entry id="str_plot_kill_brigand_cannon_3_tip"><![CDATA[Memórias do Ancestral – O Canhão (3 / 3)]]></entry>
+    <entry id="str_plot_kill_drowned_crew_1_audio_line"><![CDATA[Remessas Marítimas]]></entry>
+    <entry id="str_plot_kill_drowned_crew_1_tip"><![CDATA[Memórias do Ancestral – A Tripulação Afogada (1 / 3)]]></entry>
+    <entry id="str_plot_kill_drowned_crew_2_audio_line"><![CDATA[Um Pagamento Alternativo]]></entry>
+    <entry id="str_plot_kill_drowned_crew_2_tip"><![CDATA[Memórias do Ancestral – A Tripulação Afogada (2 / 3)]]></entry>
+    <entry id="str_plot_kill_drowned_crew_3_audio_line"><![CDATA[Águas Negras]]></entry>
+    <entry id="str_plot_kill_drowned_crew_3_tip"><![CDATA[Memórias do Ancestral – A Tripulação Afogada (3 / 3)]]></entry>
+    <entry id="str_plot_kill_formless_flesh_1_audio_line"><![CDATA[Um Excedente Preocupante]]></entry>
+    <entry id="str_plot_kill_formless_flesh_1_tip"><![CDATA[Memórias do Ancestral – A Carne (1 / 3)]]></entry>
+    <entry id="str_plot_kill_formless_flesh_2_audio_line"><![CDATA[A Solução do Esgoto]]></entry>
+    <entry id="str_plot_kill_formless_flesh_2_tip"><![CDATA[Memórias do Ancestral – A Carne (2 / 3)]]></entry>
+    <entry id="str_plot_kill_formless_flesh_3_audio_line"><![CDATA[Uma Pilha Repugnante]]></entry>
+    <entry id="str_plot_kill_formless_flesh_3_tip"><![CDATA[Memórias do Ancestral – A Carne (3 / 3)]]></entry>
+    <entry id="str_plot_kill_hag_1_audio_line"><![CDATA[O Complô Goblin]]></entry>
+    <entry id="str_plot_kill_hag_1_tip"><![CDATA[Memórias da Ancestral – A Rainha Goblin (1 / 3)]]></entry>
+    <entry id="str_plot_kill_hag_2_audio_line"><![CDATA[A Invasão Chega]]></entry>
+    <entry id="str_plot_kill_hag_2_tip"><![CDATA[Memórias do Ancestral – A Rainha Goblin (2 / 3)]]></entry>
+    <entry id="str_plot_kill_hag_3_audio_line"><![CDATA[O Matagal Dominado]]></entry>
+    <entry id="str_plot_kill_hag_3_tip"><![CDATA[Memórias do Ancestral – A Rainha Goblin (3 / 3)]]></entry>
+    <entry id="str_plot_kill_necromancer_1_audio_line"><![CDATA[Domínio Sobre Vida e Morte]]></entry>
+    <entry id="str_plot_kill_necromancer_1_tip"><![CDATA[Memórias do Ancestral – O Necromante (1 / 3)]]></entry>
+    <entry id="str_plot_kill_necromancer_2_audio_line"><![CDATA[Os Visitantes]]></entry>
+    <entry id="str_plot_kill_necromancer_2_tip"><![CDATA[Memórias do Ancestral – O Necromante (2 / 3)]]></entry>
+    <entry id="str_plot_kill_necromancer_3_audio_line"><![CDATA[Os Mortos Revivendo os Mortos]]></entry>
+    <entry id="str_plot_kill_necromancer_3_tip"><![CDATA[Memórias do Ancestral – O Necromante (3 / 3)]]></entry>
+    <entry id="str_plot_kill_prophet_1_audio_line"><![CDATA[O Profeta Errante]]></entry>
+    <entry id="str_plot_kill_prophet_1_tip"><![CDATA[Memórias do Ancestral – O Profeta (1 / 3)]]></entry>
+    <entry id="str_plot_kill_prophet_2_audio_line"><![CDATA[Repetidas Vezes]]></entry>
+    <entry id="str_plot_kill_prophet_2_tip"><![CDATA[Memórias do Ancestral – O Profeta (2 / 3)]]></entry>
+    <entry id="str_plot_kill_prophet_3_audio_line"><![CDATA[Uma Resiliência Corpórea Incomum]]></entry>
+    <entry id="str_plot_kill_prophet_3_tip"><![CDATA[Memórias do Ancestral – O Profeta (3 / 3)]]></entry>
+    <entry id="str_plot_kill_siren_1_audio_line"><![CDATA[Fiel como a Maré]]></entry>
+    <entry id="str_plot_kill_siren_1_tip"><![CDATA[Memórias do Ancestral – A Sereia (1 / 3)]]></entry>
+    <entry id="str_plot_kill_siren_2_audio_line"><![CDATA[O Outro Item]]></entry>
+    <entry id="str_plot_kill_siren_2_tip"><![CDATA[Memórias do Ancestral – A Sereia (2 / 3)]]></entry>
+    <entry id="str_plot_kill_siren_3_audio_line"><![CDATA[Um Pequeno Empurrão]]></entry>
+    <entry id="str_plot_kill_siren_3_tip"><![CDATA[Memórias do Ancestral – A Sereia (3 / 3)]]></entry>
+    <entry id="str_plot_kill_swine_prince_1_audio_line"><![CDATA[Caminhos e Rituais]]></entry>
+    <entry id="str_plot_kill_swine_prince_1_tip"><![CDATA[Memórias do Ancestral – O Príncipe Suíno (1 / 3)]]></entry>
+    <entry id="str_plot_kill_swine_prince_2_audio_line"><![CDATA[Carne de Homem]]></entry>
+    <entry id="str_plot_kill_swine_prince_2_tip"><![CDATA[Memórias do Ancestral – O Príncipe Suíno (2 / 3)]]></entry>
+    <entry id="str_plot_kill_swine_prince_3_audio_line"><![CDATA[A Grande Coisa]]></entry>
+    <entry id="str_plot_kill_swine_prince_3_tip"><![CDATA[Memórias do Ancestral – O Príncipe Suíno (3 / 3)]]></entry>
+    <entry id="str_plot_trinket_retention_0_tip"><![CDATA[O chamado do Gralha é quase insuportável para ouvidos humanos.]]></entry>
+    <entry id="str_plot_trinket_retention_1_tip"><![CDATA[Corvos são criaturas volúveis – derrote esse incômodo fantasmagórico antes que ele fuja!]]></entry>
+    <entry id="str_plot_trinket_retention_2_tip"><![CDATA[Sobreviventes deste encontro às vezes são recompensados com Fetiches únicos!]]></entry>
+    <entry id="str_plot_tutorial_crypts_tip"><![CDATA[Essas ruínas ainda guardam os sinais dos experimentos depravados do seu ancestral – prisões, pelourinhos, correntes e vários dispositivos de tortura e excitação decoram esses salões. Seja curiosa, seja cuidadosa.]]></entry>
+    <!--Loading Screens-->
+    <!--Warrens-->
+    <entry id="str_warrens_tip"><![CDATA[Considerando que o esperma dos suínos era o mais semelhante ao humano, eles eram os mais eficazes em fertilizar o óvulo de uma mulher, e sua natureza aberrante ajudava sua prole a amadurecer rapidamente. Isso frequentemente levava grupos de ataque de suínos a engravidar mulheres de vilas indefesas várias vezes em uma única semana.]]></entry>
+    <entry id="str_warrens_tip"><![CDATA[Antes que fosse amplamente sabido que mulheres podiam ser engravidadas por feras, Cavaleiras frequentemente acasalavam com seus cavalos durante longas expedições para aliviar as frustrações umas das outras. Dizem que desses acasalamentos nasceu o primeiro Garanhão; embora tal prole antinatural provavelmente enfrentasse exílio.]]></entry>
+    <entry id="str_warrens_tip"><![CDATA[Infelizmente, muitas escravas libertadas desses salões inevitavelmente retornam. Frequentemente mulheres resgatadas fogem na primeira oportunidade, esperando serem capturadas novamente pois suas mentes foram quebradas; enlouquecidas por um desejo avassalador de serem engravidadas pelos suínos vorazes.]]></entry>
+    <entry id="str_warrens_tip"><![CDATA[Drogar um inimigo ou fazer seus paus vazarem porra ignora a proteção (PROT) do inimigo.]]></entry>
+    <entry id="str_warrens_tip"><![CDATA[Avance com a tocha baixa... a escuridão atrai o miasma onde as criaturas mais devassas podem habitar.]]></entry>
+    <entry id="str_warrens_tip"><![CDATA[Para a maioria das cativas, a transição para uma vida de servidão não é difícil. Apesar de perderem a maioria de suas liberdades, muitas ficam extasiadas, nunca tendo experimentado prazeres tão indescritíveis.]]></entry>
+    <entry id="str_warrens_tip"><![CDATA[Os Esgotos estão cheios de porra e drogas em igual medida... venha preparada para lidar com ser injetada com alguma coisa imunda.]]></entry>
+    <entry id="str_warrens_tip"><![CDATA[O esperma dos Suínos é muito potente, graças à sua vida imunda.]]></entry>
+    <entry id="str_warrens_tip"><![CDATA[Um verme voraz espreita nos cantos escuros desses túneis. Dizem que ele captura e implanta sua ninhada em damas desavisadas.]]></entry>
+    <entry id="str_warrens_tip"><![CDATA[Os Esgotos fedem a porra e tônicos estranhos em igual medida... de qualquer forma, venha preparada para lidar com ser injetada com alguma coisa imunda.]]></entry>
+    <entry id="str_warrens_tip"><![CDATA[O esperma dos Suínos é muito potente, graças à sua vida imunda.]]></entry>
+    <entry id="str_warrens_tip"><![CDATA[Esses túneis estão cheios de pedras, porra e escravas usadas. É um trabalho difícil abrir um caminho sem manchas.]]></entry>
+    <entry id="str_warrens_tip"><![CDATA[Você pode recuar de uma orgia e até mesmo abandonar missões. Se as coisas estiverem indo muito mal, viva para foder outro dia.]]></entry>
+    <!--Weald-->
+    <entry id="str_weald_tip"><![CDATA[Uma vez que as feras ao redor da Vila descobriram que seu esperma era capaz de engravidar mulheres humanas, a procriação começou em massa e um novo plano foi colocado em prática. Essas mulheres seriam usadas para crescer suas fileiras terríveis.]]></entry>
+    <entry id="str_weald_tip"><![CDATA[Quando rumores de um comércio de escravas sexuais de bandidos começaram a se espalhar, a Vila proibiu viajar pela Estrada Velha desacompanhada – apesar disso, o número de mulheres que se aventuraram por essas estradas sozinhas aumentou dramaticamente quando contos dos atos sexuais devassos a que suas cativas eram submetidas se tornaram amplamente conhecidos.]]></entry>
+    <entry id="str_weald_tip"><![CDATA[Feras e humanos corrompidos habitam esses bosques falidos.]]></entry>
+    <entry id="str_weald_tip"><![CDATA[O Matagal está cheio de escravagistas e criaturas lascivas. Traga muitas tochas.]]></entry>
+    <entry id="str_weald_tip"><![CDATA[Cuidado com a marca de procriação que a Artilharia Fungosa pode colocar em você. Ela diz aos seus irmãos Fungosos qual heroína inseminar.]]></entry>
+    <entry id="str_weald_tip"><![CDATA[Os caminhos estão cheios de armadilhas Devassas.]]></entry>
+    <entry id="str_weald_tip"><![CDATA[Tome cuidado com criaturas que espreitam nas bordas das sombras escuras – mulheres falam de uma gosma que absorve e engravida mulheres que se afastam demais do grupo...]]></entry>
+    <entry id="str_weald_tip"><![CDATA[Um item de suprimento bem colocado muitas vezes pode proteger contra os perigos das tentações interativas que você encontrar.]]></entry>
+    <entry id="str_weald_tip"><![CDATA[Você pode recuar de orgias e até mesmo abandonar missões. Se suas damas estiverem sendo fodidas muito forte, recue e viva para ser procriada outro dia.]]></entry>
+    <entry id="str_weald_tip"><![CDATA[Drogar um inimigo e fazê-lo vazar porra ignora a proteção (PROT) desse inimigo.]]></entry>
+    <!--Crypts-->
+    <entry id="str_crypts_tip"><![CDATA[A intenção dos necromantes era dar vida aos mortos. Foi uma descoberta inesperada, mas bem-vinda, que os mortos-vivos também podiam criar nova vida; desde que essas criaturas obstinadas conseguissem conter mulheres adequadas para encher com sua semente pungente.]]></entry>
+    <entry id="str_crypts_tip"><![CDATA[Aracnídeos têm toxinas especiais projetadas para incapacitar mulheres e induzir ovulação, deve-se tomar precauções especiais ao encontrar essas criaturas, para que não se tornem uma mãe de ninhada inesperada.]]></entry>
+    <entry id="str_crypts_tip"><![CDATA[Avance com a tocha baixa... criaturas devassas espreitam no miasma.]]></entry>
+    <entry id="str_crypts_tip"><![CDATA[As Ruínas carregam todos os sinais dos experimentos depravados do seu Ancestral...]]></entry>
+    <entry id="str_crypts_tip"><![CDATA[Ídolos e santuários outrora santos foram corrompidos para favorecer deuses eróticos. Com os rituais sensuais apropriados, pode-se ajudar a restaurá-los à sua condição correta.]]></entry>
+    <entry id="str_crypts_tip"><![CDATA[Rumores falam de uma conjuradora lasciva que espreita nesses salões. Damas afirmam ter visto apenas vislumbres de seu corpo erótico na luz fraca...]]></entry>
+    <entry id="str_crypts_tip"><![CDATA[Um item de suprimento bem colocado muitas vezes pode proteger contra as tentações dos objetos interativos que você encontrar.]]></entry>
+    <entry id="str_crypts_tip"><![CDATA[Você pode recuar de uma orgia e até mesmo abandonar missões. Se as coisas estiverem indo muito mal, viva para ser procriada outro dia.]]></entry>
+    <entry id="str_crypts_tip"><![CDATA[Como punição por sua traição, as criaturas não-vivas que vagam por esses salões são amaldiçoadas. Um feitiço as impede de ejacular, mas estão condenadas a uma eternidade de tesão inextinguível; por isso são suscetíveis apenas a ataques de drogar.]]></entry>
+    <!--Cove-->
+    <entry id="str_cove_tip"><![CDATA[Sendo ex-marinheiros, os habitantes pelágicos sabiam que isca adequada era necessária para atrair novas presas. Aparentemente, deixar a escrava sexual ocasional escapar para a superfície cheia até a borda com ovos e esperma acabou sendo um atrativo excepcional.]]></entry>
+    <entry id="str_cove_tip"><![CDATA[Tome cuidado ao explorar essas cavernas, muitas criaturas marinhas visam propagar sua espécie, independentemente de quão dispostas suas vítimas possam estar para carregar sua prole.]]></entry>
+    <entry id="str_cove_tip"><![CDATA[Os membros escamosos dos homens-peixe lhes conferem maior resistência a ataques de vazamento de porra.]]></entry>
+    <entry id="str_cove_tip"><![CDATA[O membro pulsante de um escravo está pronto para explodir com uma poderosa rajada de sêmen a qualquer momento. Não os deixe sozinhos por muito tempo!]]></entry>
+    <entry id="str_cove_tip"><![CDATA[Espreitadores Tentaculados aguardam logo abaixo da superfície da água... pise com cuidado ou eles podem arrastar uma heroína desavisada para as profundezas para ser procriada sem fim.]]></entry>
+    <!--Town-->
+    <entry id="str_town_tip"><![CDATA[Putasmith estudaram a arte da sexualidade e anatomia a tal ponto que adquiriram uma precisão quase científica na criação de brinquedos que consistentemente levam seus usuários ao orgasmo.]]></entry>
+    <entry id="str_town_tip"><![CDATA[Por um breve período, mulheres receberam o direito de fazer sexo procriativo imediatamente com qualquer homem em público; isso foi feito para combater o número crescente de proles entre mulheres e as criaturas que cercam a Vila.]]></entry>
+    <entry id="str_town_tip"><![CDATA[Algumas gestações podem progredir para diferentes estágios se você permitir que suas Damas permaneçam com elas enquanto o tempo passa – Garanhões em particular são conhecidos por terem fertilizações muito longas.]]></entry>
+    <!--Cursed Witch-->
+    <!--Cursed Witch Progression Quest 1.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_cursed_witch_1"><![CDATA[Satisfaça a Amaldiçoada]]></entry>
+    <entry id="town_quest_name_plot_kill_cursed_witch_1"><![CDATA[Pare a Mulher Amaldiçoada pelo Tesão]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_cursed_witch_1"><![CDATA[Uma ex-prostituta que roubou um artefato amaldiçoado pelo tesão do Ancestral. Agora ela espreita na Enseada, sendo fodida pelos horrores pelágicos abaixo, depois se masturbando furiosamente assim que todos os paus farpados dos homens-peixe estão gastos.]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_cursed_witch_1"><![CDATA[Pare a Mulher Amaldiçoada pelo Tesão]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_cursed_witch_1"><![CDATA[partiu para remover a maldição lasciva da mulher.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_cursed_witch_1_tip"><![CDATA[Outrora uma acompanhante de altíssimo nível da mansão, ela caiu em desgraça quando sua ganância a dominou. Sua curiosidade pelas maquinações do Ancestral a levou do seu quarto para sua câmara secreta – lá ela encontrou o artefato amaldiçoado pelo tesão.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_cursed_witch_1_failure"><![CDATA[{?hero_names}%s foram levadas a orgasmos incessantes até que suas mentes se quebrassem.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_cursed_witch_1_success"><![CDATA[{?hero_names}%s satisfizeram o libido da Mulher Amaldiçoada pelo Tesão... por enquanto.]]></entry>
+    <!--Cursed Witch Progression Quest 2.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_cursed_witch_2"><![CDATA[Satisfaça a Desafortunada]]></entry>
+    <entry id="town_quest_name_plot_kill_cursed_witch_2"><![CDATA[Pare a Mulher Amaldiçoada pelo Tesão]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_cursed_witch_2"><![CDATA[Uma ex-prostituta que roubou um artefato amaldiçoado pelo tesão do Ancestral. Agora ela espreita na Enseada, sendo fodida pelos horrores pelágicos abaixo, depois se masturbando furiosamente assim que todos os paus farpados dos homens-peixe estão gastos.]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_cursed_witch_2"><![CDATA[Pare a Mulher Amaldiçoada pelo Tesão]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_cursed_witch_2"><![CDATA[partiu para remover a maldição lasciva da mulher.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_cursed_witch_2_tip"><![CDATA[Outrora uma acompanhante de altíssimo nível da mansão, ela caiu em desgraça quando sua ganância a dominou. Sua curiosidade pelas maquinações do Ancestral a levou do seu quarto para sua câmara secreta – lá ela encontrou o artefato amaldiçoado pelo tesão.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_cursed_witch_2_failure"><![CDATA[{?hero_names}%s foram levadas a orgasmos incessantes até que suas mentes se quebrassem.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_cursed_witch_2_success"><![CDATA[{?hero_names}%s satisfizeram o libido da Mulher Amaldiçoada pelo Tesão... por enquanto.]]></entry>
+    <!--Cursed Witch Repeatable Quest 2.-->
+    <entry id="town_quest_name_kill_boss+2+cove+kill_cursed_witch_B"><![CDATA[Pare a Mulher Amaldiçoada pelo Tesão]]></entry>
+    <entry id="town_quest_description_kill_boss+2+cove+kill_cursed_witch_B"><![CDATA[Uma ex-prostituta que roubou um artefato amaldiçoado pelo tesão do Ancestral. Agora ela espreita na Enseada, sendo fodida pelos horrores pelágicos abaixo, depois se masturbando furiosamente assim que todos os paus farpados dos homens-peixe estão gastos.]]></entry>
+    <!--Cursed Witch Progression Quest 3.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_cursed_witch_3"><![CDATA[Satisfaça a Condenada]]></entry>
+    <entry id="town_quest_name_plot_kill_cursed_witch_3"><![CDATA[Pare a Mulher Amaldiçoada pelo Tesão]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_cursed_witch_3"><![CDATA[Uma ex-prostituta que roubou um artefato amaldiçoado pelo tesão do Ancestral. Agora ela espreita na Enseada, sendo fodida pelos horrores pelágicos abaixo, depois se masturbando furiosamente assim que todos os paus farpados dos homens-peixe estão gastos.]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_cursed_witch_3"><![CDATA[Pare a Mulher Amaldiçoada pelo Tesão]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_cursed_witch_3"><![CDATA[partiu para remover a maldição lasciva da mulher.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_cursed_witch_3_tip"><![CDATA[Outrora uma acompanhante de altíssimo nível da mansão, ela caiu em desgraça quando sua ganância a dominou. Sua curiosidade pelas maquinações do Ancestral a levou do seu quarto para sua câmara secreta – lá ela encontrou o artefato amaldiçoado pelo tesão.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_cursed_witch_3_failure"><![CDATA[{?hero_names}%s foram levadas a orgasmos incessantes até que suas mentes se quebrassem.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_cursed_witch_3_success"><![CDATA[{?hero_names}%s satisfizeram o libido da Mulher Amaldiçoada pelo Tesão... por enquanto.]]></entry>
+    <!--Slaver Queen-->
+    <!--Retreat Enslaved-->
+    <entry id="retreat_raid_party_kill_crypts_confirm_answer_no"><![CDATA[Continue.]]></entry>
+    <entry id="retreat_raid_party_kill_crypts_confirm_answer_yes"><![CDATA[Submeta-se à vontade dela.]]></entry>
+    <entry id="retreat_raid_party_kill_crypts_confirm_question"><![CDATA[As irmãs da Rainha não cessarão a perseguição até conseguirem uma nova mascote para ela. Uma das suas damas precisará se oferecer para ajudar suas aliadas a escapar. Realmente abandonar a missão?]]></entry>
+    <!--1-->
+    <entry id="str_caretaker_goal_plot_slaver_queen_1"><![CDATA[Derrube a Rainha Escravocrata]]></entry>
+    <entry id="str_embarked_on_plot_slaver_queen_1"><![CDATA[partiu para depor a Rainha Escravocrata!]]></entry>
+    <entry id="str_returned_from_plot_slaver_queen_1_failure"><![CDATA[{?hero_names}%s se curvaram à vontade da Rainha Escravocrata.]]></entry>
+    <entry id="str_returned_from_plot_slaver_queen_1_success"><![CDATA[{?hero_names}%s conseguiram resistir ao encanto da Rainha e libertar suas companheiras de seu domínio!]]></entry>
+    <entry id="town_quest_name_plot_slaver_queen_1"><![CDATA[Trono da Depravação]]></entry>
+    <entry id="town_quest_progress_plot_slaver_queen_1"><![CDATA[Deponha a Rainha Escravocrata do seu trono!]]></entry>
+    <entry id="str_plot_slaver_queen_1_tip"><![CDATA[As Escravocratas zombam da Vila com uma exibição crua das suas damas escravizadas! Subjuge a Rainha delas e devolva suas camaradas quebradas ao seu lado.]]></entry>
+    <entry id="town_quest_select_not_town_event_plot_quest_plot_slaver_queen_1_confirm"><![CDATA[Ao ignorar o evento da Rainha Escravocrata, suas heroínas capturadas continuarão sujeitas à sua tortura sexual depravada até ela decidir se revelar novamente!]]></entry>
+    <entry id="town_quest_select_town_event_plot_quest_plot_slaver_queen_1_confirm"><![CDATA[Você deve foder os Escravocratas implacáveis em suas fileiras para escapar – não é uma tarefa fácil. Recuar resultará na escravização de uma das suas damas.]]></entry>
+    <entry id="town_quest_description_plot_slaver_queen_1"><![CDATA[O covil da Rainha Escravocrata foi revelado! É uma oportunidade de atacar ou esta descoberta é uma jogada nefasta?]]></entry>
+    <!--2-->
+    <entry id="str_caretaker_goal_plot_slaver_queen_2"><![CDATA[Derrube a Rainha Escravocrata]]></entry>
+    <entry id="str_embarked_on_plot_slaver_queen_2"><![CDATA[partiu para depor a Rainha Escravocrata!]]></entry>
+    <entry id="str_returned_from_plot_slaver_queen_2_failure"><![CDATA[{?hero_names}%s se curvaram à vontade da Rainha Escravocrata.]]></entry>
+    <entry id="str_returned_from_plot_slaver_queen_2_success"><![CDATA[{?hero_names}%s conseguiram resistir ao encanto da Rainha e libertar suas companheiras de seu domínio!]]></entry>
+    <entry id="town_quest_name_plot_slaver_queen_2"><![CDATA[Trono da Depravação]]></entry>
+    <entry id="town_quest_progress_plot_slaver_queen_2"><![CDATA[Deponha a Rainha Escravocrata do seu trono!]]></entry>
+    <entry id="str_plot_slaver_queen_2_tip"><![CDATA[As Escravocratas zombam da Vila com uma exibição crua das suas damas escravizadas! Subjuge a Rainha delas e devolva suas camaradas quebradas ao seu lado.]]></entry>
+    <entry id="town_quest_select_not_town_event_plot_quest_plot_slaver_queen_2_confirm"><![CDATA[Ao ignorar o evento da Rainha Escravocrata, suas heroínas capturadas continuarão sujeitas à sua tortura sexual depravada até ela decidir se revelar novamente!]]></entry>
+    <entry id="town_quest_select_town_event_plot_quest_plot_slaver_queen_2_confirm"><![CDATA[Você deve foder os Escravocratas implacáveis em suas fileiras para escapar – não é uma tarefa fácil. Recuar resultará na escravização de uma das suas damas.]]></entry>
+    <entry id="town_quest_description_plot_slaver_queen_2"><![CDATA[O covil da Rainha Escravocrata foi revelado! É uma oportunidade de atacar ou esta descoberta é uma jogada nefasta?]]></entry>
+    <!--3A-->
+    <entry id="str_caretaker_goal_plot_slaver_queen_3A"><![CDATA[Derrube a Rainha Escravocrata]]></entry>
+    <entry id="str_embarked_on_plot_slaver_queen_3A"><![CDATA[partiu para depor a Rainha Escravocrata!]]></entry>
+    <entry id="str_returned_from_plot_slaver_queen_3A_failure"><![CDATA[{?hero_names}%s se curvaram à vontade da Rainha Escravocrata.]]></entry>
+    <entry id="str_returned_from_plot_slaver_queen_3A_success"><![CDATA[{?hero_names}%s conseguiram resistir ao encanto da Rainha e libertar suas companheiras de seu domínio!]]></entry>
+    <entry id="town_quest_name_plot_slaver_queen_3A"><![CDATA[Trono da Depravação]]></entry>
+    <entry id="town_quest_progress_plot_slaver_queen_3A"><![CDATA[Deponha a Rainha Escravocrata do seu trono!]]></entry>
+    <entry id="str_plot_slaver_queen_3A_tip"><![CDATA[As Escravocratas zombam da Vila com uma exibição crua das suas damas escravizadas! Subjuge a Rainha delas e devolva suas camaradas quebradas ao seu lado.]]></entry>
+    <entry id="town_quest_select_not_town_event_plot_quest_plot_slaver_queen_3A_confirm"><![CDATA[Ao ignorar o evento da Rainha Escravocrata, suas heroínas capturadas continuarão sujeitas à sua tortura sexual depravada até ela decidir se revelar novamente!]]></entry>
+    <entry id="town_quest_select_town_event_plot_quest_plot_slaver_queen_3A_confirm"><![CDATA[Você deve foder os Escravocratas implacáveis em suas fileiras para escapar – não é uma tarefa fácil. Recuar resultará na escravização de uma das suas damas.]]></entry>
+    <entry id="town_quest_description_plot_slaver_queen_3A"><![CDATA[O covil da Rainha Escravocrata foi revelado! É uma oportunidade de atacar ou esta descoberta é uma jogada nefasta?]]></entry>
+    <!--3B-->
+    <entry id="str_caretaker_goal_plot_slaver_queen_3B"><![CDATA[Derrube a Rainha Escravocrata]]></entry>
+    <entry id="str_embarked_on_plot_slaver_queen_3B"><![CDATA[partiu para depor a Rainha Escravocrata!]]></entry>
+    <entry id="str_returned_from_plot_slaver_queen_3B_failure"><![CDATA[{?hero_names}%s se curvaram à vontade da Rainha Escravocrata.]]></entry>
+    <entry id="str_returned_from_plot_slaver_queen_3B_success"><![CDATA[{?hero_names}%s conseguiram resistir ao encanto da Rainha e libertar suas companheiras de seu domínio!]]></entry>
+    <entry id="town_quest_name_plot_slaver_queen_3B"><![CDATA[Trono da Depravação]]></entry>
+    <entry id="town_quest_progress_plot_slaver_queen_3B"><![CDATA[Deponha a Rainha Escravocrata do seu trono!]]></entry>
+    <entry id="str_plot_slaver_queen_3B_tip"><![CDATA[As Escravocratas zombam da Vila com uma exibição crua das suas damas escravizadas! Subjuge a Rainha delas e devolva suas camaradas quebradas ao seu lado.]]></entry>
+    <entry id="town_quest_select_not_town_event_plot_quest_plot_slaver_queen_3B_confirm"><![CDATA[Ao ignorar o evento da Rainha Escravocrata, suas heroínas capturadas continuarão sujeitas à sua tortura sexual depravada até ela decidir se revelar novamente!]]></entry>
+    <entry id="town_quest_select_town_event_plot_quest_plot_slaver_queen_3B_confirm"><![CDATA[Você deve foder os Escravocratas implacáveis em suas fileiras para escapar – não é uma tarefa fácil. Recuar resultará na escravização de uma das suas damas.]]></entry>
+    <entry id="town_quest_description_plot_slaver_queen_3B"><![CDATA[O covil da Rainha Escravocrata foi revelado! É uma oportunidade de atacar ou esta descoberta é uma jogada nefasta?]]></entry>
+    <!--Hentai Summoner Progression Quest 1.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_h_summoner_1"><![CDATA[Pare a Invocadora de Tendões]]></entry>
+    <entry id="town_quest_name_plot_kill_h_summoner_1"><![CDATA[Pare o Ritual de Invocação]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_h_summoner_1"><![CDATA[Uma ocultista com uma obsessão doentia por monstros de tentáculos. Ela viajou fundo no Covil Mais Lascivo, não retornando por um mês inteiro... mas quando finalmente reapareceu, algo diabólico estava crescendo em sua barriga.]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_h_summoner_1"><![CDATA[Pare o Ritual de Invocação]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_h_summoner_1"><![CDATA[partiu para encerrar o ritual de invocação.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_h_summoner_1_tip"><![CDATA[Uma ocultista que fez um pacto com um ser profano de além das estrelas. A Coisa a encontrou no Covil Mais Lascivo, sendo procriada por criaturas escuras. A Coisa corrompeu o tentáculo que havia encontrado seu caminho até seu útero e, em vez disso, implantou uma semente imunda e corrompida nela.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_h_summoner_1_failure"><![CDATA[{?hero_names}%s foram fodidas sem fim por tentáculos.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_h_summoner_1_success"><![CDATA[{?hero_names}%s pararam o ritual de invocação.]]></entry>
+    <!--Hentai Summoner Progression Quest 2.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_h_summoner_2"><![CDATA[Pare a Invocadora de Cordas]]></entry>
+    <entry id="town_quest_name_plot_kill_h_summoner_2"><![CDATA[Pare o Ritual de Invocação]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_h_summoner_2"><![CDATA[Uma ocultista com uma obsessão doentia por monstros de tentáculos. Ela viajou fundo no Covil Mais Lascivo, não retornando por um mês inteiro... mas quando finalmente reapareceu, algo diabólico estava crescendo em sua barriga.]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_h_summoner_2"><![CDATA[Pare o Ritual de Invocação]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_h_summoner_2"><![CDATA[partiu para encerrar o ritual de invocação.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_h_summoner_2_tip"><![CDATA[Uma ocultista que fez um pacto com um ser profano de além das estrelas. A Coisa a encontrou no Covil Mais Lascivo, sendo procriada por criaturas escuras. A Coisa corrompeu o tentáculo que havia encontrado seu caminho até seu útero e, em vez disso, implantou uma semente imunda e corrompida nela.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_h_summoner_2_failure"><![CDATA[{?hero_names}%s foram fodidas sem fim por tentáculos.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_h_summoner_2_success"><![CDATA[{?hero_names}%s pararam o ritual de invocação.]]></entry>
+    <!--Hentai Summoner Repeatable Quest 2.-->
+    <entry id="town_quest_name_kill_boss+2+warrens+kill_h_summoner_B"><![CDATA[Pare o Ritual de Invocação]]></entry>
+    <entry id="town_quest_description_kill_boss+2+warrens+kill_h_summoner_B"><![CDATA[Uma ocultista com uma obsessão doentia por monstros de tentáculos. Ela viajou fundo no Covil Mais Lascivo, não retornando por um mês inteiro... mas quando finalmente reapareceu, algo diabólico estava crescendo em sua barriga.]]></entry>
+    <!--Hentai Summoner Progression Quest 3.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_h_summoner_3"><![CDATA[Pare a Invocadora de Tentáculos]]></entry>
+    <entry id="town_quest_name_plot_kill_h_summoner_3"><![CDATA[Pare o Ritual de Invocação]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_h_summoner_3"><![CDATA[Uma ocultista com uma obsessão doentia por monstros de tentáculos. Ela viajou fundo no Covil Mais Lascivo, não retornando por um mês inteiro... mas quando finalmente reapareceu, algo diabólico estava crescendo em sua barriga.]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_h_summoner_3"><![CDATA[Pare o Ritual de Invocação]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_h_summoner_3"><![CDATA[partiu para encerrar o ritual de invocação.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_h_summoner_3_tip"><![CDATA[Uma ocultista que fez um pacto com um ser profano de além das estrelas. A Coisa a encontrou no Covil Mais Lascivo, sendo procriada por criaturas escuras. A Coisa corrompeu o tentáculo que havia encontrado seu caminho até seu útero e, em vez disso, implantou uma semente imunda e corrompida nela.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_h_summoner_3_failure"><![CDATA[{?hero_names}%s foram fodidas sem fim por tentáculos.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_h_summoner_3_success"><![CDATA[{?hero_names}%s pararam o ritual de invocação.]]></entry>
+    <!--Hentai Summoner Progression Quest 1.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_h_summoner_A"><![CDATA[Pare a Invocadora de Tendões]]></entry>
+    <entry id="town_quest_name_plot_kill_h_summoner_A"><![CDATA[Pare o Ritual de Invocação]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_h_summoner_A"><![CDATA[Uma ocultista com uma obsessão doentia por monstros de tentáculos. Ela viajou fundo no Covil Mais Lascivo, não retornando por um mês inteiro... mas quando finalmente reapareceu, algo diabólico estava crescendo em sua barriga.]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_h_summoner_A"><![CDATA[Pare o Ritual de Invocação]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_h_summoner_A"><![CDATA[partiu para encerrar o ritual de invocação.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_h_summoner_A_tip"><![CDATA[Uma ocultista que fez um pacto com um ser profano de além das estrelas. A Coisa a encontrou no Covil Mais Lascivo, sendo procriada por criaturas escuras. A Coisa corrompeu o tentáculo que havia encontrado seu caminho até seu útero e, em vez disso, implantou uma semente imunda e corrompida nela.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_h_summoner_A_failure"><![CDATA[{?hero_names}%s foram fodidas sem fim por tentáculos.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_h_summoner_A_success"><![CDATA[{?hero_names}%s pararam o ritual de invocação.]]></entry>
+    <!--Hentai Summoner Progression Quest 2.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_h_summoner_B"><![CDATA[Pare a Invocadora de Cordas]]></entry>
+    <entry id="town_quest_name_plot_kill_h_summoner_B"><![CDATA[Pare o Ritual de Invocação]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_h_summoner_B"><![CDATA[Uma ocultista com uma obsessão doentia por monstros de tentáculos. Ela viajou fundo no Covil Mais Lascivo, não retornando por um mês inteiro... mas quando finalmente reapareceu, algo diabólico estava crescendo em sua barriga.]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_h_summoner_B"><![CDATA[Pare o Ritual de Invocação]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_h_summoner_B"><![CDATA[partiu para encerrar o ritual de invocação.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_h_summoner_B_tip"><![CDATA[Uma ocultista que fez um pacto com um ser profano de além das estrelas. A Coisa a encontrou no Covil Mais Lascivo, sendo procriada por criaturas escuras. A Coisa corrompeu o tentáculo que havia encontrado seu caminho até seu útero e, em vez disso, implantou uma semente imunda e corrompida nela.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_h_summoner_B_failure"><![CDATA[{?hero_names}%s foram fodidas sem fim por tentáculos.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_h_summoner_B_success"><![CDATA[{?hero_names}%s pararam o ritual de invocação.]]></entry>
+    <!--Hentai Summoner Progression Quest 3.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_h_summoner_C"><![CDATA[Pare a Invocadora de Tentáculos]]></entry>
+    <entry id="town_quest_name_plot_kill_h_summoner_C"><![CDATA[Pare o Ritual de Invocação]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_h_summoner_C"><![CDATA[Uma ocultista com uma obsessão doentia por monstros de tentáculos. Ela viajou fundo no Covil Mais Lascivo, não retornando por um mês inteiro... mas quando finalmente reapareceu, algo diabólico estava crescendo em sua barriga.]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_h_summoner_C"><![CDATA[Pare o Ritual de Invocação]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_h_summoner_C"><![CDATA[partiu para encerrar o ritual de invocação.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_h_summoner_C_tip"><![CDATA[Uma ocultista que fez um pacto com um ser profano de além das estrelas. A Coisa a encontrou no Covil Mais Lascivo, sendo procriada por criaturas escuras. A Coisa corrompeu o tentáculo que havia encontrado seu caminho até seu útero e, em vez disso, implantou uma semente imunda e corrompida nela.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_h_summoner_C_failure"><![CDATA[{?hero_names}%s foram fodidas sem fim por tentáculos.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_h_summoner_C_success"><![CDATA[{?hero_names}%s pararam o ritual de invocação.]]></entry>
+    <!--Fallen Vestal Progression Quest 1.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_fallen_vestal_1"><![CDATA[Purifique a Sacerdotisa Ímpia]]></entry>
+    <entry id="town_quest_name_plot_kill_fallen_vestal_1"><![CDATA[Limpe a Sacerdotisa Ímpia]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_fallen_vestal_1"><![CDATA[Uma ex-devota. Ao abandonar os ensinamentos da Sperminidade ela virou as costas para a igreja e agora abraça seu papel como vaso de procriação para as criaturas manchadas do que já foi o local sagrado da igreja.]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_fallen_vestal_1"><![CDATA[Limpe a Sacerdotisa Ímpia]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_fallen_vestal_1"><![CDATA[partiu para santificar a Sacerdotisa Ímpia.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_fallen_vestal_1_tip"><![CDATA[Outrora uma irmã santa, ela caiu vítima do seu tesão após encontrar uma “revelação sexual”. Ela fugiu para o antigo local sagrado da igreja sob as Criptas e prega escrituras heréticas enquanto se engaja em coito interminável com legiões de forças profanas despertadas.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_fallen_vestal_1_failure"><![CDATA[{?hero_names}%s foram cheias com a porra manchada do profano até que não aguentassem mais.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_fallen_vestal_1_success"><![CDATA[{?hero_names}%s purificaram a buceta profana da Sacerdotisa Ímpia.]]></entry>
+	<!--Fallen Vestal Progression Quest 2.-->
+	<!--Fallen Vestal Progression Quest 2.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_fallen_vestal_2"><![CDATA[Purifique a Sacerdotisa Blasfema]]></entry>
+    <entry id="town_quest_name_plot_kill_fallen_vestal_2"><![CDATA[Limpe a Sacerdotisa Blasfema]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_fallen_vestal_2"><![CDATA[Uma ex-devota. Ao abandonar os ensinamentos da Sperminidade ela virou as costas para a igreja e agora abraça seu papel como vaso de procriação para as criaturas manchadas do que já foi o local sagrado da igreja.]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_fallen_vestal_2"><![CDATA[Limpe a Sacerdotisa Blasfema]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_fallen_vestal_2"><![CDATA[partiu para santificar a Sacerdotisa Blasfema.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_fallen_vestal_2_tip"><![CDATA[Outrora uma irmã santa, ela caiu vítima do seu tesão após encontrar uma “revelação sexual”. Ela fugiu para o antigo local sagrado da igreja sob as Criptas e prega escrituras heréticas enquanto se engaja em coito interminável com legiões de forças profanas despertadas.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_fallen_vestal_2_failure"><![CDATA[{?hero_names}%s foram cheias com a porra manchada do profano até que não aguentassem mais.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_fallen_vestal_2_success"><![CDATA[{?hero_names}%s purificaram a buceta profana da Sacerdotisa Blasfema.]]></entry>
+    <!--Fallen Vestal Repeatable Quest 2.-->
+    <entry id="town_quest_name_kill_boss+2+crypts+kill_fallen_vestal_B"><![CDATA[Limpe a Sacerdotisa Blasfema]]></entry>
+    <entry id="town_quest_description_kill_boss+2+crypts+kill_fallen_vestal_B"><![CDATA[Uma ex-devota. Ao abandonar os ensinamentos da Sperminidade ela virou as costas para a igreja e agora abraça seu papel como vaso de procriação para as criaturas manchadas do que já foi o local sagrado da igreja.]]></entry>
+    <!--Fallen Vestal Progression Quest 3.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_fallen_vestal_3"><![CDATA[Purifique a Sacerdotisa Herética]]></entry>
+    <entry id="town_quest_name_plot_kill_fallen_vestal_3"><![CDATA[Limpe a Sacerdotisa Herética]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_fallen_vestal_3"><![CDATA[Uma ex-devota. Ao abandonar os ensinamentos da Sperminidade ela virou as costas para a igreja e agora abraça seu papel como vaso de procriação para as criaturas manchadas do que já foi o local sagrado da igreja.]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_fallen_vestal_3"><![CDATA[Limpe a Sacerdotisa Herética]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_fallen_vestal_3"><![CDATA[partiu para santificar a Sacerdotisa Herética.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_fallen_vestal_3_tip"><![CDATA[Outrora uma irmã santa, ela caiu vítima do seu tesão após encontrar uma “revelação sexual”. Ela fugiu para o antigo local sagrado da igreja sob as Criptas e prega escrituras heréticas enquanto se engaja em coito interminável com legiões de forças profanas despertadas.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_fallen_vestal_3_failure"><![CDATA[{?hero_names}%s foram cheias com a porra manchada do profano até que não aguentassem mais.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_fallen_vestal_3_success"><![CDATA[{?hero_names}%s purificaram a buceta profana da Sacerdotisa Herética.]]></entry>
+    <!--Quest Barks-->
+    <!--Quest Difficulty Barks-->
+        <!--Too Hard-->
+        <entry id="str_quest_too_hard"><![CDATA[Aaah... minha buceta não aguentaria nem um segundo contra paus tão grossos~]]></entry>
+        <entry id="str_quest_too_hard"><![CDATA[N-não tem como isso caber... mas seria incrível~]]></entry>
+        <entry id="str_quest_too_hard"><![CDATA[E-eu não conseguiria aguentar algo tão grande! Será que conseguiria...?]]></entry>
+        <entry id="str_quest_too_hard"><![CDATA[Que safadeza! Eles me transformariam tão fácil na vadia de porra deles!]]></entry>
+        <entry id="str_quest_too_hard"><![CDATA[Haaa... já consigo vê-los... revezando na minha buceta usada!]]></entry>
+        <entry id="str_quest_too_hard"><![CDATA[Eles encheriam minha barriga tão fácil... tá me deixando louca de tesão...]]></entry>
+        <!--Too Easy-->
+        <entry id="str_quest_too_easy"><![CDATA[Essas feras não conseguem mais encher minha buceta.]]></entry>
+        <entry id="str_quest_too_easy"><![CDATA[Hah – me arranje uma fera com um pau maior!]]></entry>
+        <entry id="str_quest_too_easy"><![CDATA[Patético! Preciso de algo bem maior pra ESTICAR MINHA BUCETA!]]></entry>
+        <entry id="str_quest_too_easy"><![CDATA[Preciso de feras MAIORES pra escancarar meu cu!]]></entry>
+        <entry id="str_quest_too_easy"><![CDATA[Quero ficar inchada de porra. Aqui não tem isso.]]></entry>
+        <entry id="str_quest_too_easy"><![CDATA[Preciso de feras com paus longos o suficiente pra me foder tão fundo que inche na minha garganta!]]></entry>
+    <!--Quest Rejection-->
+        <entry id="str_quest_too_hard"><![CDATA[Os monstros aqui me destruiriam.]]></entry>
+        <entry id="str_quest_too_easy"><![CDATA[Essas feras triviais nem chegariam no meu útero.]]></entry>
+    <!--Stallion Progression Quest 1.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_ll_stallion_A"><![CDATA[Teste para a Luta contra o Garanhão]]></entry>
+    <entry id="town_quest_name_plot_kill_ll_stallion_A"><![CDATA[Teste para a Luta contra o Garanhão]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_ll_stallion_A"><![CDATA[Essa luta ainda não está finalizada, é só um teste. Vamos encontrar um lar pra ele eventualmente!]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_ll_stallion_A"><![CDATA[Essa luta ainda não está finalizada, é só um teste. Vamos encontrar um lar pra ele eventualmente!]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_ll_stallion_A"><![CDATA[partiu para ser fodida pelo garanhão.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_ll_stallion_A"><![CDATA[Essa luta ainda não está finalizada, é só um teste. Vamos encontrar um lar pra ele eventualmente!]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_ll_stallion_A_failure"><![CDATA[As bucetas de {?hero_names}%s ainda estão tremendo depois de levar um pauzão de cavalo.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_ll_stallion_A_success"><![CDATA[{?hero_names}%s subjugaram o Garanhão!]]></entry>
+    <!--Slime Breeder Progression Quest 1.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_slime_breeder_1"><![CDATA[Ordene a Gosma Semeadora]]></entry>
+    <entry id="town_quest_name_plot_kill_slime_breeder_1"><![CDATA[Impeça a Gosma de Procriar Nossas Cidadãs]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_slime_breeder_1"><![CDATA[A Gosma Semeadora é uma gosma enorme que absorve mulheres em seu corpo e as força a procriar até suas mentes quebrarem.]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_slime_breeder_1"><![CDATA[Impeça a Gosma de transformar nossas cidadãs em canteiros de sementes.]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_slime_breeder_1"><![CDATA[partiu para ser fodida pela Gosma.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_slime_breeder_1_tip"><![CDATA[Essa gosma é uma criatura unicamente perigosa dentro do Matagal. Como a maioria das gosmas, ela é capaz de semear mulheres e forçá-las a parir gosmas – mas a Gosma Semeadora consegue semear úteros rapidamente e sem descanso. A mente da maioria das mulheres capturadas quebra em poucas horas devido ao prazer imenso de parir exércitos de gosmas totalmente crescidas.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_slime_breeder_1_failure"><![CDATA[As bucetas de {?hero_names}%s ainda estão tremendo depois de parir mais gosmas do que conseguem aguentar.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_slime_breeder_1_success"><![CDATA[{?hero_names}%s subjugaram a Gosma Semeadora!]]></entry>
+    <!--Slime Breeder Progression Quest 2.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_slime_breeder_2"><![CDATA[Ordene a Gosma Procriadora]]></entry>
+    <entry id="town_quest_name_plot_kill_slime_breeder_2"><![CDATA[Impeça a Gosma de Procriar Nossas Cidadãs]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_slime_breeder_2"><![CDATA[A Gosma Procriadora é uma gosma enorme que absorve mulheres em seu corpo e as força a procriar até suas mentes quebrarem.]]></entry>
+    <entry id="town_quest_description_kill_boss+2+weald+kill_ectoplasm_large_E"><![CDATA[A Gosma Procriadora é uma gosma enorme que absorve mulheres em seu corpo e as força a procriar até suas mentes quebrarem.]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_slime_breeder_2"><![CDATA[Impeça a Gosma de transformar nossas cidadãs em canteiros de sementes.]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_slime_breeder_2"><![CDATA[partiu para ser fodida pela Gosma.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_slime_breeder_2_tip"><![CDATA[Essa gosma é uma criatura unicamente perigosa dentro do Matagal. Como a maioria das gosmas, ela é capaz de semear mulheres e forçá-las a parir gosmas – mas a Gosma Procriadora consegue semear úteros rapidamente e sem descanso. A mente da maioria das mulheres capturadas quebra em poucas horas devido ao prazer imenso de parir exércitos de gosmas totalmente crescidas.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_slime_breeder_2_failure"><![CDATA[As bucetas de {?hero_names}%s ainda estão tremendo depois de parir mais gosmas do que conseguem aguentar.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_slime_breeder_2_success"><![CDATA[{?hero_names}%s subjugaram a Gosma Procriadora!]]></entry>
+    <!--Slime Breeder Progression Quest 3.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_slime_breeder_3"><![CDATA[Ordene a Gosma Reprodutora]]></entry>
+    <entry id="town_quest_name_plot_kill_slime_breeder_3"><![CDATA[Impeça a Gosma de Procriar Nossas Cidadãs]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_slime_breeder_3"><![CDATA[A Gosma Reprodutora é uma gosma enorme que absorve mulheres em seu corpo e as força a procriar até suas mentes quebrarem.]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_slime_breeder_3"><![CDATA[Impeça a Gosma de transformar nossas cidadãs em canteiros de sementes.]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_slime_breeder_3"><![CDATA[partiu para ser fodida pela Gosma.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_slime_breeder_3_tip"><![CDATA[Essa gosma é uma criatura unicamente perigosa dentro do Matagal. Como a maioria das gosmas, ela é capaz de semear mulheres e forçá-las a parir gosmas – mas a Gosma Reprodutora consegue semear úteros rapidamente e sem descanso. A mente da maioria das mulheres capturadas quebra em poucas horas devido ao prazer imenso de parir exércitos de gosmas totalmente crescidas.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_slime_breeder_3_failure"><![CDATA[As bucetas de {?hero_names}%s ainda estão tremendo depois de parir mais gosmas do que conseguem aguentar.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_slime_breeder_3_success"><![CDATA[{?hero_names}%s subjugaram a Gosma Reprodutora!]]></entry>
+    <!--Slime Breeder Repeatable Quest 2.-->
+    <entry id="town_quest_name_kill_boss+2+weald+kill_ectoplasm_large_E"><![CDATA[Ordene a Gosma Procriadora]]></entry>
+    <entry id="town_quest_description_kill_boss+2+crypts+kill_ectoplasm_large_E"><![CDATA[A Gosma Procriadora é uma gosma enorme que absorve mulheres em seu corpo e as força a procriar até suas mentes quebrarem.]]></entry>
+    <!--Wolf Mother Random Event Quest-->
+    <!--Statue-->
+    <entry id="str_caretaker_goal_plot_kill_wolfmother_A"><![CDATA[Subjuge o Tesão da Mãe Lobo]]></entry>
+    <entry id="town_quest_name_plot_kill_wolfmother_A"><![CDATA[Ordene o Pau da Mãe Lobo]]></entry>
+    <entry id="town_quest_description_plot_kill_wolfmother_A"><![CDATA[A Mãe Lobo é uma futanari que vive nas profundezas do Matagal. Assim como uma cadela no cio, essa mulher é nodada pelo seu alfa sem descanso, para que possam aumentar seu exército de cães lascivos!]]></entry>
+    <entry id="str_embarked_on_plot_kill_wolfmother_A"><![CDATA[partiu para ordenhar o pau da Mãe Lobo!]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_wolfmother_A_tip"><![CDATA[A Mãe Lobo já foi nobre, agora é a rainha de um exército de cães. Acredita-se que ela deixa todo o bando nodá-la diariamente, mas só a porra do Alfa é capaz de engravidar a cadela favorita do bando.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_wolfmother_A_failure"><![CDATA[{?hero_names}%s foram nodadas até suas bucetas ficarem um buraco escancarado cheio de porra.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_wolfmother_A_success"><![CDATA[{?hero_names}%s ordenharam o pau da Mãe Lobo até não sobrar nada!]]></entry>
+    <entry id="town_quest_progress_plot_kill_wolfmother_A"><![CDATA[Ordene o pau futa da Mãe Lobo até secar!]]></entry>
+    <!--Party tries to escape.-->
+    <entry id="retreat_raid_party_kill_weald_confirm_question"><![CDATA[O uivo de lobos loucos de tesão se aproxima rápido – se quiserem escapar, terão que sacrificar uma das suas damas como cadela de procriação permanente para o bando voraz.]]></entry>
+    <entry id="retreat_raid_party_kill_weald_confirm_answer_yes"><![CDATA[Torne uma das suas Damas a vadia de porra pessoal de um cão.]]></entry>
+    <entry id="retreat_raid_party_kill_weald_confirm_answer_no"><![CDATA[Continue Fodendo.]]></entry>
+    <!--Party selects the quest-->
+    <entry id="town_quest_quest_select_plot_kill_wolfmother_A_confirm"><![CDATA[Se esta missão for abandonada, nem todas as heroínas têm garantia de retorno. Alguém terá que dar seu corpo à Mãe Lobo para conter os cães famintos por buceta durante a retirada.]]></entry>
+    <!--Cove Dweller Progression Quest.-->
+    <!--Quest Titles-->
+    <entry id="str_caretaker_goal_plot_kill_cove_dweller_1"><![CDATA[Tampe a Manga de Pau Andarilha]]></entry>
+    <entry id="town_quest_name_plot_kill_cove_dweller_1"><![CDATA[Pare a Vadia Andarilha]]></entry>
+    <!--Map Selection Description-->
+    <entry id="town_quest_description_plot_kill_cove_dweller_1"><![CDATA[Uma ex-Dama do Treinador de Damas Amadoras. Ela enlouqueceu depois de provar pau de monstro-peixe e sente que seu único propósito é ter seu útero semeado pelas feras da Enseada.]]></entry>
+    <!--Town Quest Description-->
+    <entry id="town_quest_progress_plot_kill_cove_dweller_1"><![CDATA[Pare a Vadia Andarilha]]></entry>
+    <!--Embarked on Quest-->
+    <entry id="str_embarked_on_plot_kill_cove_dweller_1"><![CDATA[partiu para tapar a buceta da Vadia Andarilha.]]></entry>
+    <!--Loading screen text-->
+    <entry id="str_plot_kill_cove_dweller_1_tip"><![CDATA[Esta Dama já mostrou grande potencial, acreditava-se até que ela seria a que impediria O Fim – tudo mudou quando provou pau aquático. Agora ela faz de tudo para monopolizar os paus dos monstros-peixe.]]></entry>
+    <!--Party returns unsuccessful-->
+    <entry id="str_returned_from_plot_kill_cove_dweller_1_failure"><![CDATA[{?hero_names}%s não conseguiram encher a buceta da Vadia Andarilha.]]></entry>
+    <!--Party returns successful-->
+    <entry id="str_returned_from_plot_kill_cove_dweller_1_success"><![CDATA[{?hero_names}%s taparam a buceta da Vadia Andarilha com um dildo enorme de pau de cavalo!]]></entry>
+    <!--Tutorial-->
+    <entry id="tutorial_popup_afflicted_description"><![CDATA[Quando as damas {colour_start|notable}não aguentam mais o {colour_start|stressNOT1}tesão{colour_end}{colour_end}, elas podem ficar {colour_start|harmful}AFETADAS{colour_end}. Isso se manifesta em {colour_start|notable}comportamentos diferentes{colour_end} e {colour_start|notable}alterações de atributos{colour_end}. {colour_start|harmful}Aflições{colour_end} duram até você {colour_start|notable}enviá-las para tratamento{colour_end} na vila, a menos que consiga reduzir o {colour_start|stressNOT1}tesão{colour_end} delas a zero durante a missão.]]></entry>
+    <entry id="tutorial_popup_afflicted_title"><![CDATA[Afetada!]]></entry>
+    <entry id="tutorial_popup_antivenom_description"><![CDATA[Sua heroína está {colour_start|pop_text_poison}drogada{colour_end}!
+ Se quiser, pode usar {colour_start|notable}afrodisíaco{colour_end} do inventário para neutralizar. {colour_start|town_activity_log_positive_result}[CLIQUE COM BOTÃO DIREITO]{colour_end} no {colour_start|notable}afrodisíaco{colour_end} quando for a vez da heroína drogada.]]></entry>
+    <entry id="tutorial_popup_antivenom_title"><![CDATA[Desintoxicação de Drogas]]></entry>
+    <entry id="tutorial_popup_bandage_description"><![CDATA[Sua heroína está {colour_start|pop_text_bleed}vazando porra{colour_end}!
+ Se quiser, pode usar um {colour_start|notable}guardanapo{colour_end} do inventário para estancar o fluxo. {colour_start|town_activity_log_positive_result}[CLIQUE COM BOTÃO DIREITO]{colour_end} no {colour_start|notable}guardanapo{colour_end} quando for a vez da heroína vazando.]]></entry>
+    <entry id="tutorial_popup_bandage_title"><![CDATA[Usando Guardanapos]]></entry>
+    <entry id="tutorial_popup_camping_description"><![CDATA[A Noite de Amantes consiste em duas partes: {colour_start|notable}fase de Engolir Porra{colour_end} e {colour_start|notable}fase de Amante{colour_end}.
+ Durante a {colour_start|notable}fase de Engolir Porra{colour_end}, você escolhe quanto elas bebem, o que determina a recuperação. Certifique-se de ter esperma suficiente!
+ A {colour_start|notable}Fase de Habilidade de Amante{colour_end} permite gastar {colour_start|notable}Pontos de Amante{colour_end} em diferentes habilidades de heroínas usadas para recuperação.]]></entry>
+    <entry id="tutorial_popup_camping_quest_description"><![CDATA[Esta missão envolve {colour_start|notable}Acampamento{colour_end}, e Acampamento requer {colour_start|notable}lenha{colour_end}. A lenha é {colour_start|notable}fornecida automaticamente{colour_end} em missões adequadas.
+ {colour_start|notable}Acampamento{colour_end} dá às heroínas a chance de {colour_start|notable}se recuperarem dentro da masmorra{colour_end}. Quando estiver ferida ou {colour_start|stressNOT1}suas damas estiverem muito excitadas{colour_end} e quiserem acampar, {colour_start|town_activity_log_positive_result}[CLIQUE COM BOTÃO DIREITO]{colour_end} na lenha do inventário.]]></entry>
+    <entry id="tutorial_popup_camping_quest_title"><![CDATA[Lenha e Acampamento]]></entry>
+    <entry id="tutorial_popup_camping_title"><![CDATA[Os Benefícios do Acampamento]]></entry>
+    <entry id="tutorial_popup_combat_description"><![CDATA[O combate é {colour_start|notable}por turnos{colour_end}. No turno da sua heroína, {colour_start|town_activity_log_positive_result}[CLIQUE]{colour_end} em um ícone de habilidade e depois {colour_start|town_activity_log_positive_result}[CLIQUE]{colour_end} em um alvo destacado.
+ Se não conseguir selecionar uma habilidade específica, é porque aquela heroína precisa estar {colour_start|notable}desfrutando de uma posição sexual diferente{colour_end} ou não há {colour_start|notable}alvos válidos{colour_end}. {colour_start|town_activity_log_positive_result}[Passe o mouse]{colour_end} sobre a habilidade para ver os requisitos.]]></entry>
+    <entry id="tutorial_popup_combat_title"><![CDATA[Foda o Inimigo!]]></entry>
+    <entry id="tutorial_popup_consider_retreat_description"><![CDATA[A primeira de muitas damas deu tudo em seu serviço. Você tem a opção de {colour_start|notable}recuar do combate{colour_end} e abandonar esta missão para salvar as outras, ou {colour_start|notable}seguir em frente{colour_end}.
+ A escolha é sua. {colour_start|town_activity_log_positive_result}[Se for o tutorial, recuo não está disponível.]{colour_end}]]></entry>
+    <entry id="tutorial_popup_consider_retreat_title"><![CDATA[A discrição é a melhor parte do valor...]]></entry>
+    <entry id="tutorial_popup_curio_description"><![CDATA[Enquanto explora, você frequentemente encontrará {colour_start|notable}objetos interativos{colour_end}. {colour_start|town_activity_log_positive_result}[CLIQUE]{colour_end} ou pressione {colour_start|town_activity_log_positive_result}[W]{colour_end} para investigá-los. Dê uma olhada nesta tenda...]]></entry>
+    <entry id="tutorial_popup_curio_title"><![CDATA[Objetos Interativos (Curios)]]></entry>
+    <entry id="tutorial_popup_death_class_description"><![CDATA[Quando a maioria dos monstros não consegue mais gozar, eles deixam corpos. Corpos agem como obstáculos temporários e eventualmente desaparecem sozinhos.
+ Você pode atacar corpos para removê-los mais rápido, mas muitas vezes uma abordagem melhor é usar habilidades de longo alcance, habilidades de empurrar/puxar e até habilidades especiais de limpar corpos que algumas damas possuem.
+ Monstros que desmaiam por vazamento de porra, por estarem drogados ou por críticos não deixam corpos!]]></entry>
+    <entry id="tutorial_popup_death_class_title"><![CDATA[Corpos]]></entry>
+    <entry id="tutorial_popup_death_door_description"><![CDATA[Quando uma heroína é reduzida a 0 SP, ela fica {colour_start|harmful}Coleirada{colour_end}.
+ Nesse estado, ela sofrerá {colour_start|notable}penalidades de atributos{colour_end}, e qualquer dano adicional tem {colour_start|notable}chance de escravizá-la{colour_end}.
+ {colour_start|notable}Cure{colour_end} ela para remover a {colour_start|deathdoor}coleira{colour_end}!]]></entry>
+    <entry id="tutorial_popup_death_door_title"><![CDATA[Coleirada]]></entry>
+    <entry id="tutorial_popup_disarm_trap_description"><![CDATA[Armadilhas {colour_start|trap}exploradas{colour_end} ficarão {colour_start|notable}visíveis no chão{colour_end} ao se aproximar. Selecione uma heroína e {colour_start|town_activity_log_positive_result}[CLIQUE]{colour_end} na {colour_start|trap}armadilha{colour_end} para tentar {colour_start|notable}desarmá-la{colour_end}.
+ Algumas damas são melhores que outras em desarmar.]]></entry>
+    <entry id="tutorial_popup_disarm_trap_title"><![CDATA[Desarmando Armadilhas]]></entry>
+    <entry id="tutorial_popup_embark_title"><![CDATA[Partir!]]></entry>
+    <entry id="tutorial_popup_embark_description"><![CDATA[Não há muito mais que você possa fazer na vila agora. É hora de PARTIR em uma missão!
+Clique no botão {colour_start|notable}[PARTIR]{colour_end} na parte inferior da tela!]]></entry>
+    <entry id="tutorial_popup_hallway_nav_description"><![CDATA[Em um {colour_start|notable}corredor{colour_end}, pressione {colour_start|town_activity_log_positive_result}[D]{colour_end} para avançar, {colour_start|town_activity_log_positive_result}[A]{colour_end} para recuar.
+ Se preferir o {colour_start|notable}mouse{colour_end}, você pode {colour_start|town_activity_log_positive_result}[CLICAR]{colour_end} à frente ou atrás do grupo para movê-lo.]]></entry>
+    <entry id="tutorial_popup_hallway_nav_title"><![CDATA[Movimento em Corredores]]></entry>
+    <entry id="tutorial_popup_heart_attack_description"><![CDATA[O {colour_start|harmful}Tesão{colour_end} continua a crescer além do ponto de {colour_start|harmful}Aflição{colour_end}.
+ Se a barra de Tesão de uma heroína se encher completamente pela segunda vez, o {colour_start|harmful}corpo dela cederá{colour_end}. Consiga ajuda ou recue para a vila antes que isso aconteça.
+ A escravização aguarda a todas nós.]]></entry>
+    <entry id="tutorial_popup_heart_attack_title"><![CDATA[Limite do Corpo: Vítima Quebrada]]></entry>
+    <entry id="tutorial_popup_hero_panel_description"><![CDATA[{colour_start|town_activity_log_positive_result}[CLIQUE COM BOTÃO DIREITO]{colour_end} na {colour_start|notable}imagem ou retrato{colour_end} de uma heroína a qualquer momento para abrir um painel detalhado mostrando todos os {colour_start|notable}fetiches{colour_end}, {colour_start|notable}habilidades{colour_end} e {colour_start|notable}resistências{colour_end} dela.]]></entry>
+    <entry id="tutorial_popup_hero_panel_title"><![CDATA[Painel da Heroína]]></entry>
+    <entry id="tutorial_popup_high_prot_description"><![CDATA[Alguns monstros têm alto {colour_start|notable}PROT{colour_end}, que {colour_start|notable}absorve dano de ataque{colour_end}. DOTs ({colour_start|pop_text_poison}praga{colour_end} e {colour_start|pop_text_bleed}sangramento{colour_end}) ignoram PROT e são meios eficazes de derrubar esses oponentes altamente blindados.]]></entry>
+    <entry id="tutorial_popup_high_prot_title"><![CDATA[Monstros com Alto PROT]]></entry>
+    <entry id="tutorial_popup_locking_pos_quirks_description"><![CDATA[O {colour_start|notable}Sanitário{colour_end} é mais usado para remover {colour_start|harmful}fetiches negativos{colour_end} e tratar {colour_start|sanitarium_treatment_disease_entry}gestações{colour_end}. Mas você também pode usá-lo para reforçar um {colour_start|notable}fetiche positivo{colour_end}, que será travado no lugar e impedirá que novos fetiches positivos o substituam. Você pode travar no máximo 3 fetiches positivos por heroína.]]></entry>
+    <entry id="tutorial_popup_locking_pos_quirks_title"><![CDATA[Tratamento]]></entry>
+    <entry id="tutorial_popup_loot_title"><![CDATA[Saque!]]></entry>
+    <entry id="tutorial_popup_loot_description"><![CDATA[Cada item, se você pegá-lo, ocupará espaço no seu inventário.
+{colour_start|notable}Passe o mouse{colour_end} sobre os itens para ver detalhes. Isso também funciona no seu inventário!
+(Pressione {colour_start|town_activity_log_positive_result}[ESC]{colour_end} para fechar esta janela.)]]></entry>
+    <entry id="tutorial_popup_map_camping_skills_description"><![CDATA[Heroínas só podem ter {colour_start|notable}4 Habilidades de Acampamento ativas{colour_end} por vez. Ative/desative as habilidades clicando nelas.]]></entry>
+    <entry id="tutorial_popup_map_camping_skills_title"><![CDATA[Remapear Habilidades de Acampamento]]></entry>
+    <entry id="tutorial_popup_map_combat_skills_description"><![CDATA[Heroínas só podem ter {colour_start|notable}4 habilidades de combate ativas{colour_end} por vez. Ative/desative as habilidades para mudar seu conjunto, e veja como isso altera a força posicional da heroína na exibição acima!]]></entry>
+    <entry id="tutorial_popup_map_combat_skills_title"><![CDATA[Remapear Habilidades de Combate]]></entry>
+    <entry id="tutorial_popup_map_nav_description"><![CDATA[Você está atualmente em uma {colour_start|notable}sala{colour_end}.
+ Para avançar, {colour_start|town_activity_log_positive_result}[CLIQUE]{colour_end} em {colour_start|notable}outra sala{colour_end} no {colour_start|notable}mapa{colour_end}. Isso te levará ao {colour_start|notable}corredor de conexão{colour_end}.]]></entry>
+    <entry id="tutorial_popup_map_nav_title"><![CDATA[Navegação no Mapa]]></entry>
+    <entry id="tutorial_popup_new_game_plus_description"><![CDATA[Você desbloqueou a habilidade de começar uma campanha nova e mais desafiadora! Ao criar um novo arquivo de save, você será perguntado se deseja ativar o conjunto de regras 'NG+'. Cuidado: em uma campanha NG+, os monstros são mais fortes, batem mais forte e perder muitas damas ou passar muitas semanas resultará em fracasso! A carruagem aguarda...]]></entry>
+    <entry id="tutorial_popup_new_game_plus_title"><![CDATA[New Game + Desbloqueado!]]></entry>
+    <entry id="tutorial_popup_permanent_neg_quirks_description"><![CDATA[Com o tempo, alguns {colour_start|harmful}fetiches negativos{colour_end} se fixarão e se tornarão {colour_start|notable}graves{colour_end}. Fetiches negativos {colour_start|harmful}graves{colour_end} custam muito mais para remover no Sanitário.]]></entry>
+    <entry id="tutorial_popup_permanent_neg_quirks_title"><![CDATA[Fetiches Negativos Graves]]></entry>
+    <entry id="tutorial_popup_press_h_description"><![CDATA[Em qualquer tela do jogo, pressione e segure {colour_start|town_activity_log_positive_result}[H]{colour_end} para ver ajuda contextual para os controles naquele modo.
+ Experimente na vila, explorando, lutando, acampando e mais.]]></entry>
+    <entry id="tutorial_popup_press_h_title"><![CDATA[Peça Ajuda Quando Precisar!]]></entry>
+    <entry id="tutorial_popup_quest_complete_description"><![CDATA[Depois de completar os requisitos de uma missão, você pode {colour_start|notable}voltar para a vila{colour_end} a qualquer momento – basta {colour_start|notable}clicar no brasão{colour_end}. Não precisa voltar à sala inicial da masmorra para sair.]]></entry>
+    <entry id="tutorial_popup_quest_complete_title"><![CDATA[Completando uma Missão]]></entry>
+    <entry id="tutorial_popup_quest_restriction_darkest_dungeon_description"><![CDATA[Damas que voltaram de uma missão bem-sucedida no Covil Mais Lascivo viram coisas demais. Dependendo do modo de jogo e opções escolhidas, elas podem escolher nunca mais voltar, ou simplesmente perderão a cabeça para o tesão ao tentar entrar novamente.]]></entry>
+    <entry id="tutorial_popup_quest_restriction_darkest_dungeon_title"><![CDATA[Nunca Mais]]></entry>
+    <entry id="tutorial_popup_questparty_description"><![CDATA[Cada missão tem {colour_start|notable}objetivos e recompensas diferentes{colour_end}, e cada região tem seus próprios desafios. Experimente várias combinações para ver o que funciona!
+ No entanto, é recomendado levar junto uma {colour_start|notable}Vestal{colour_end} ou uma {colour_start|notable}Ocultista{colour_end} para cura.]]></entry>
+    <entry id="tutorial_popup_questparty_title"><![CDATA[Formação do Grupo]]></entry>
+    <entry id="tutorial_popup_resolve_level_description"><![CDATA[Damas ganham {colour_start|notable}XP de Determinação{colour_end} por cada missão bem-sucedida. O {colour_start|notable}XP de Determinação{colour_end} determina o {colour_start|notable}Nível de Determinação{colour_end} da heroína.
+ O {colour_start|notable}Nível de Determinação{colour_end} representa a experiência da heroína e atua diretamente como {colour_start|notable}Resistência ao Tesão{colour_end} contra os horrores das masmorras.
+ Uma heroína com baixo {colour_start|notable}Nível de Determinação{colour_end} que tentar uma missão de nível mais alto rapidamente desmoronará sob o tesão inimaginável.]]></entry>
+    <entry id="tutorial_popup_resolve_level_title"><![CDATA[Subiu de Nível de Determinação!]]></entry>
+    <entry id="tutorial_popup_scout_hidden_door_description"><![CDATA[Um sucesso crítico de exploração às vezes revela uma {colour_start|notable}Sala Secreta{colour_end}! Avance até o tile marcado com uma estrela e pressione 'W' ou clique para entrar. Riquezas fabulosas aguardam quem estiver equipado com uma {colour_start|notable}chave{colour_end}...]]></entry>
+    <entry id="tutorial_popup_scout_hidden_door_title"><![CDATA[Salas Secretas]]></entry>
+    <entry id="tutorial_popup_selling_trinkets_description"><![CDATA[Você pode vender de volta sensualidades indesejadas do seu Inventário de Sensualidades e ganhar um dinheiro. Abra o Inventário de Sensualidades e [SHIFT+CLIQUE] em qualquer Sensualidade que não queira.]]></entry>
+    <entry id="tutorial_popup_selling_trinkets_title"><![CDATA[Venda Sensualidades de Volta]]></entry>
+    <entry id="tutorial_popup_stage_coach_title"><![CDATA[A Carruagem é a Fonte de Vida das Suas Heroínas]]></entry>
+    <entry id="tutorial_popup_stress_description"><![CDATA[Muitas ações e experiências causam {colour_start|harmful}{colour_start|stressNOT1}tesão{colour_end}{colour_end}. Dano de {colour_start|harmful}{colour_start|stressNOT1}tesão{colour_end}{colour_end} aparece acima das cabeças das heroínas em preto. {colour_start|harmful}{colour_start|stressNOT1}Tesão{colour_end}{colour_end} também pode ser {colour_start|notable}curado{colour_end}, e isso aparece em branco.]]></entry>
+    <entry id="tutorial_popup_stress_relief_description"><![CDATA[Heroínas aliviam {colour_start|stressNOT1}tesão{colour_end} participando de atividades na {colour_start|notable}Taverna{colour_end} e na {colour_start|notable}Abadia{colour_end}. Cada atividade tem efeitos colaterais diferentes.
+ Experimente para encontrar a melhor atividade para cada heroína, dependendo dos {colour_start|notable}fetiches{colour_end} dela!
+ Comprometer uma heroína a uma atividade {colour_start|notable}as tranca nessa atividade{colour_end} até a {colour_start|notable}próxima Semana{colour_end}. Você terá que levar uma heroína diferente na próxima missão.]]></entry>
+    <entry id="tutorial_popup_stress_relief_title"><![CDATA[Alívio de Tesão]]></entry>
+    <entry id="tutorial_popup_stress_title"><![CDATA[Tesão]]></entry>
+    <entry id="tutorial_popup_supplies_description"><![CDATA[Você vai querer levar {colour_start|notable}suprimentos diferentes{colour_end} dependendo da {colour_start|notable}região{colour_end} para onde vai, do {colour_start|notable}tamanho{colour_end} da missão e das suas preferências. Mas sempre traga {colour_start|notable}comida{colour_end} e {colour_start|notable}tochas{colour_end}!
+ Para sua primeira missão curta, tente trazer pelo menos 8 de comida e 4 tochas.]]></entry>
+    <entry id="tutorial_popup_supplies_title"><![CDATA[Providencie-se para a Jornada]]></entry>
+    <entry id="tutorial_popup_torch_description"><![CDATA[A {colour_start|notable}luz{colour_end} está diminuindo! O nível atual da {colour_start|notable}tocha afeta muito várias mecânicas{colour_end} do jogo. Quanto mais escuro, mais difícil fica, mas melhores são as recompensas. {colour_start|town_activity_log_positive_result}[CLIQUE COM BOTÃO DIREITO]{colour_end} em uma tocha do inventário para aumentar a luz novamente.]]></entry>
+    <entry id="tutorial_popup_torch_title"><![CDATA[A Tocha]]></entry>
+    <entry id="tutorial_popup_trinkets_description"><![CDATA[Cada heroína tem espaço para inserir dois itens, chamados {colour_start|notable}sensualidades{colour_end}. Basta {colour_start|notable}arrastar a sensualidade{colour_end} do inventário até o {colour_start|notable}corpo da heroína selecionada{colour_end}. {colour_start|notable}Sensualidades{colour_end} geralmente têm uma troca: algo bom, algo ruim. Algumas também são específicas de heroínas.]]></entry>
+    <entry id="tutorial_popup_trinkets_title"><![CDATA[Sensualidades]]></entry>
+    <entry id="tutorial_popup_using_doors_description"><![CDATA[Para entrar em uma {colour_start|notable}porta{colour_end}, {colour_start|town_activity_log_positive_result}[CLIQUE]{colour_end} ou pressione {colour_start|town_activity_log_positive_result}[W]{colour_end} quando estiver na frente dela.]]></entry>
+    <entry id="tutorial_popup_using_doors_title"><![CDATA[Entrando em Portas]]></entry>
+    <entry id="tutorial_popup_virtued_description"><![CDATA[Às vezes, as damas respondem ao ataque de {colour_start|stressNOT1}tesão{colour_end} tornando-se {colour_start|notable}VIRTUOSAS{colour_end}!
+Esse estado elevado de desempenho durará até sofrerem uma grande quantidade de tesão ou voltarem à vila, e confere {colour_start|notable}bônus de atributos{colour_end} e outros benefícios.]]></entry>
+    <entry id="tutorial_popup_virtued_title"><![CDATA[Virtuosa!]]></entry>
+  </language>
+</root>

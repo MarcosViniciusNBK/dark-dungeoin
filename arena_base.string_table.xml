@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="english">
+    <entry id="menu_options_element_always_show_circus_tutorials"><![CDATA[Always Show Circus Tutorials]]></entry>
+    <entry id="menu_options_element_playfab_sandbox"><![CDATA[Use Sandbox Profile]]></entry>
+    <entry id="menu_options_element_playfab_private_matchmaking"><![CDATA[Use Private Matchmaking Queue]]></entry>
+    <entry id="menu_options_element_trinket_warning"><![CDATA[Circus Trinket Warning]]></entry>
+    <entry id="str_circus_summary"><![CDATA[Fuck in The Ring]]></entry>
+    <entry id="str_glossary_term_2001"><![CDATA[Daze]]></entry>
+    <entry id="str_glossary_term_2002"><![CDATA[Restoration]]></entry>
+    <entry id="str_glossary_term_2003"><![CDATA[Prestige]]></entry>
+    <entry id="str_glossary_term_2004"><![CDATA[Rank]]></entry>
+    <entry id="str_glossary_term_2005"><![CDATA[Tier]]></entry>
+    <entry id="str_glossary_term_2006"><![CDATA[League]]></entry>
+    <entry id="str_glossary_term_2007"><![CDATA[The Circus]]></entry>
+    <entry id="str_glossary_term_2008"><![CDATA[The Ring]]></entry>
+    <entry id="str_glossary_term_2009"><![CDATA[Challenge]]></entry>
+    <entry id="str_glossary_term_2010"><![CDATA[Banner]]></entry>
+    <entry id="str_glossary_term_definition_2001"><![CDATA[{colour_start|notable}The Bimbo's Circus DLC{colour_end}
+An effect that forces a hero to act last in the round. If the hero has already acted this round, they will go last next round.]]></entry>
+    <entry id="str_glossary_term_definition_2002"><![CDATA[{colour_start|notable}The Crimson Court DLC{colour_end}
+{colour_start|notable}The Bimbo's Circus DLC{colour_end}
+An effect that restores sexual power at the beginning of a lady's turn.]]></entry>
+    <entry id="str_glossary_term_definition_2003"><![CDATA[{colour_start|notable}The Bimbo's Circus DLC{colour_end}
+A measurement of popularity in The Circus, used to reward contenders for repeated performance. Current prestige and rewards can be seen in the Prize Box.]]></entry>
+    <entry id="str_glossary_term_definition_2004"><![CDATA[{colour_start|notable}The Bimbo's Circus DLC{colour_end}
+A mark of competitive prowess in The Circus. Contenders increase in rank by gaining skulls through victory, but may lose them in defeat. Rank progress can be found on the Ranking Board.]]></entry>
+    <entry id="str_glossary_term_definition_2005"><![CDATA[{colour_start|notable}The Bimbo's Circus DLC{colour_end}
+Each ranked league in The Circus has several tiers. The lowest numbered tier in a league is the highest.]]></entry>
+    <entry id="str_glossary_term_definition_2006"><![CDATA[{colour_start|notable}The Bimbo's Circus DLC{colour_end}
+A bracket of ranking in The Circus comprised of several tiers. Once a contender enters a new league, they cannot fall into a lower league by losing.]]></entry>
+    <entry id="str_glossary_term_definition_2007"><![CDATA[{colour_start|notable}The Bimbo's Circus DLC{colour_end}
+A place of bloodshed and revelry where you can battle against other contenders. You must be online and logged into Steam to enter The Circus.]]></entry>
+    <entry id="str_glossary_term_definition_2008"><![CDATA[{colour_start|notable}The Bimbo's Circus DLC{colour_end}
+A fighting pit in The Circus where you can find opponents to battle.]]></entry>
+    <entry id="str_glossary_term_definition_2009"><![CDATA[{colour_start|notable}The Bimbo's Circus DLC{colour_end}
+An invitation to battle in the Dueling Grounds. Challenges can be sent to players in your Steam friends list.]]></entry>
+    <entry id="str_glossary_term_definition_2010"><![CDATA[{colour_start|notable}The Bimbo's Circus DLC{colour_end}
+Personal heraldry displayed in The Circus, customized using the banner designer.]]></entry>
+    <entry id="str_open_store_1117860"><![CDATA[Download the Bimbo's Circus DLC]]></entry>
+    <entry id="str_open_store_ans_no"><![CDATA[Cancel]]></entry>
+    <entry id="str_open_store_ans_yes"><![CDATA[Store]]></entry>
+    <entry id="str_start_screen_circus_button"><![CDATA[The Bimbo's Circus]]></entry>
+    <entry id="str_vo_arena_season_ended"><![CDATA[The bleachers are emptied, the arena washed clean - the inexorable cycle of bloodshed begins anew.]]></entry>
+    <entry id="str_vo_pit_town_event_arena_appear_0"><![CDATA[The tents are pitched, banners fly, and the corpse wagons stand at the ready.  The Circus has come to town.]]></entry>
+    <entry id="str_vo_pit_town_event_arena_redirect_0"><![CDATA[Festivity and ferocity - united for the decadent pleasure of a bawdy crowd.]]></entry>
+    <entry id="town_event_description_arena_first"><![CDATA[A traveling circus has arrived on the outskirts of town, bringing with them all manner of lewd sport.]]></entry>
+    <entry id="town_event_description_arena_win"><![CDATA[The jeering crowd demands blood! Only a sacrifice will slake its thirst.]]></entry>
+    <entry id="town_event_info_format_roster_stress_heal"><![CDATA[Enter The Ring this week to relieve %d lust from all heroes.]]></entry>
+    <entry id="town_event_info_format_roster_stress_heal_win"><![CDATA[Win a match in The Ring this week to relieve %d lust from all heroes.]]></entry>
+    <entry id="town_event_title_arena_first"><![CDATA[The Bimbo's Circus]]></entry>
+    <entry id="town_event_title_arena_win"><![CDATA[Bloodthirsty Crowds]]></entry>
+    <entry id="town_event_tooltip_arena_any"><![CDATA[Travel to The Circus]]></entry>
+    <entry id="town_event_tooltip_arena_win"><![CDATA[Travel to The Circus]]></entry>
+    <entry id="town_name_circus"><![CDATA[Bimbo's Circus]]></entry>
+    <entry id="str_circus_unlocked"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s:{colour_end} The %s is now unlocked.]]></entry>
+    <entry id="str_confirm_dlc_arena_mp"><![CDATA[Enable The Bimbo's Circus?]]></entry>
+    <entry id="str_confirm_dlc_arena_mp_yes"><![CDATA[Enable]]></entry>
+    <entry id="str_confirm_dlc_arena_mp_no"><![CDATA[Cancel]]></entry>
+    <entry id="x_unused_allow"><![CDATA[Allow]]></entry>
+    <entry id="x_unused_no_thanks"><![CDATA[No Thanks]]></entry>
+    <entry id="x_unuxed_disable"><![CDATA[Disable]]></entry>
+    <entry id="menu_options_element_allow_analytics_and_multiplayer"><![CDATA[Enable Data Collection and Multiplayer]]></entry>
+    <entry id="allow_analytics_and_multiplayer_query"><![CDATA[In order to access multiplayer features in The Bimbo’s Circus DLC you must enable data collection.
+You can change this setting in the options menu at any time.]]></entry>
+    <entry id="allow_analytics_and_multiplayer_query_yes"><![CDATA[Enable Data Collection]]></entry>
+    <entry id="allow_analytics_and_multiplayer_query_no"><![CDATA[Disable Data Collection]]></entry>
+    <entry id="menu_options_element_tooltip_allow_analytics_and_multiplayer"><![CDATA[See EULA on the Darkest Dungeon Steam store page for our privacy policy.]]></entry>
+    <entry id="str_backend_disabled"><![CDATA[In order to access multiplayer features in The Bimbo’s Circus DLC you must enable data collection.
+You can change this setting in the options menu at any time.]]></entry>
+    <entry id="str_initializing_analytics"><![CDATA[...]]></entry>
+    <entry id="str_ui_guard_break"><![CDATA[Guardbreak!]]></entry>
+  </language>
+</root>
